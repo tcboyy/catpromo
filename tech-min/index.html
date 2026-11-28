@@ -228,8 +228,8 @@ src="https://www.facebook.com/tr?id=1772413697427356&ev=PageView&noscript=1"></n
    engano. A lista e finita e cada nome aparece UMA vez: acabou, para. */
 .aviso{
   position:fixed;left:50%;z-index:55;width:calc(100% - 28px);max-width:330px;
-  /* SEM FOTO. Avatar redondo ao lado de "Matheus R. entrou no grupo" le como
-     sendo a foto DO Matheus. Foto de membro so entra com autorizacao dele —
+  /* SEM FOTO. Avatar redondo ao lado de "Fulano R. entrou no grupo" le como
+     sendo a foto DO Fulano. Foto de membro so entra com autorizacao dele —
      ver 00-estrategia/decisoes.md, decisao 13. */
   display:flex;align-items:center;justify-content:center;gap:9px;padding:10px 14px;
   background:#1C1C1C;border:1px solid rgba(255,255,255,.09);border-radius:14px;
@@ -391,7 +391,7 @@ src="https://www.facebook.com/tr?id=1772413697427356&ev=PageView&noscript=1"></n
 </div>
 
 
-  <!-- aviso de entrada (nomes reais) -->
+  <!-- aviso de entrada (desligado desde 28/11/2026, ver CONFIG.aviso) -->
   <div class="aviso" id="aviso" role="status" aria-live="polite">
     <div class="aviso-txt" id="avisoTxt"></div>
   </div>
@@ -480,14 +480,14 @@ var CONFIG = {
   provaOfertas: false,
 
   /* ---- aviso de entrada ------------------------------------------
-     Nomes REAIS de membros que entraram pelo organico, encurtados pra
-     primeiro nome + inicial. Nao inventar nome aqui: a faixa so vale
-     enquanto for verdade, e o padrao de lista gerada aparece rapido. */
+     DESLIGADO desde 28/11/2026 (pedido do Pedro, revisao de 26/11): a
+     lista tinha nomes reais de membros, mostrados sem autorizacao deles.
+     So volta com o nome de quem autorizou, um por um, como a foto (ver
+     00-estrategia/decisoes.md, decisoes 13 e 16). Nunca nome inventado:
+     a faixa so vale enquanto for verdade. */
   aviso: {
     ativo: false,   // LP MINIMA: nada alem de titulo e botao
-    nomes: ['Matheus R.','Gabriel L.','Guilherme S.','Bruno Z.','Vitor Hugo S.',
-            'Yan B.','Fagner O.','João V.','Artur V.','Ryan C.','Daniel F.',
-            'Felipe N.','Marcelo Y.','Samuel H.'],
+    nomes: [],
     texto:   'entrou no grupo',
     primeiro: 3500,    // espera antes do primeiro
     intervalo: 6500,   // base entre um e outro (sorteia ate +4s)

@@ -403,20 +403,18 @@ var CONFIG = {
   rodape: 'Curadoria tech para quem valoriza economia inteligente',
 
   toast: {
-    ativo: true,
+    /* DESLIGADO desde 28/11/2026 (pedido do Pedro, revisao de 26/11): a
+       lista tinha nomes reais de membros, mostrados sem autorizacao deles.
+       Antes disso eram 12 nomes inventados com "acabou de entrar no Grupo
+       VIP", grupo que nao existe. So volta com o nome de quem autorizou, um
+       por um; nunca nome inventado. Ver 00-estrategia/decisoes.md, decisoes
+       13 e 16. */
+    ativo: false,
     primeiro: 7000,
     intervalo: 18000,
     duracao: 5500,
-    /* Nomes REAIS de quem entrou pelo organico, primeiro nome + inicial.
-       Os 12 anteriores eram inventados ('Rodrigo Vieira', 'Camila Souza'...),
-       com o sufixo "acabou de entrar no Grupo VIP" — grupo que nao existe.
-       Ver 00-estrategia/decisoes.md, decisao 13. */
     sufixo: 'entrou no grupo',
-    nomes: [
-      'Matheus R.', 'Gabriel L.', 'Guilherme S.', 'Bruno Z.', 'Vitor Hugo S.',
-      'Yan B.', 'Fagner O.', 'Jo\u00E3o V.', 'Artur V.', 'Ryan C.',
-      'Daniel F.', 'Felipe N.', 'Marcelo Y.', 'Samuel H.'
-    ]
+    nomes: []
   }
 };
 /* ================= fim da area de edicao ========================= */

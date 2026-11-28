@@ -23,13 +23,14 @@ p,li{color:var(--ink)}
 .sub{color:var(--dim);font-size:14px;margin:0}
 ul{padding-left:20px}
 li+li{margin-top:6px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
 footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Política de privacidade</h1>
-  <p class="sub">CAT TECH PROMO · PXC Serviços de Vendas Online LTDA · CNPJ 58.017.406/0001-67<br>Atualizada em 15/11/2026</p>
+  <p class="sub">CAT TECH PROMO · PXC Serviços de Vendas Online LTDA · CNPJ 58.017.406/0001-67<br>Atualizada em 28/11/2026</p>
 
   <h2>Quem somos</h2>
   <p>A CAT TECH PROMO divulga ofertas de tecnologia neste site, em grupos e canais do WhatsApp e nas redes sociais. Não vendemos produtos nem processamos pagamentos: a compra é feita direto na loja.</p>
@@ -37,29 +38,46 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-si
   <h2>O que coletamos no site</h2>
   <ul>
     <li>Ferramentas de medição de anúncios do Meta (Facebook e Instagram) e do TikTok registram a visita e os cliques nos botões, com cookies e dados técnicos do navegador.</li>
-    <li>Quando você clica num link de oferta ou de grupo, registramos o clique (data, origem do anúncio e página) pra saber qual divulgação funciona.</li>
+    <li>Na primeira visita, o site guarda no seu navegador um código aleatório (<code>cat_vid</code>, no armazenamento local do linkdapromo.com). Ele não tem nome, e-mail nem telefone: serve só pra reconhecer que duas visitas vieram do mesmo navegador.</li>
+    <li>A cada visita e clique, o nosso servidor também envia o evento ao Meta, com esse código criptografado (hash SHA-256), o endereço IP, os dados técnicos do navegador, os cookies de anúncio do Meta e o endereço da página. É a mesma medição do primeiro item, enviada também pelo servidor: por isso ela pode chegar ao Meta mesmo quando o navegador bloqueia a ferramenta dele.</li>
+    <li>Os links de grupo e de oferta passam pelo nosso redirecionador (ir.linkdapromo.com), que registra o clique pra saber qual divulgação funciona: data e hora, campanha e página de origem, o identificador do clique no anúncio, os dados técnicos do navegador, país e estado, e o endereço IP só de forma codificada. Ele grava um cookie com outro código aleatório (<code>cat_v</code>) pra contar visitantes únicos. Quando o clique é pra entrar num grupo, ele avisa o Meta, com esse código criptografado, o identificador do clique no anúncio, os cookies de anúncio do Meta, o IP e os dados técnicos do navegador.</li>
+    <li>O site também guarda marcas técnicas que somem quando você fecha a aba, pra não contar o mesmo clique duas vezes nem repetir um aviso.</li>
     <li>Não pedimos nome, e-mail nem telefone no site.</li>
   </ul>
 
-  <h2>O que coletamos nos grupos do WhatsApp</h2>
-  <p>Ao entrar num grupo, o próprio WhatsApp mostra o seu número aos administradores. Usamos esse número pra duas coisas:</p>
+  <h2>O que coletamos no WhatsApp</h2>
+  <p>Ao entrar num grupo, o próprio WhatsApp mostra o seu número aos administradores. Usamos esse número pra:</p>
   <ul>
     <li><b>Contar entradas e saídas dos grupos.</b> Guardamos o número de forma codificada, sem o número em si.</li>
-    <li><b>Medir quais anúncios trouxeram pessoas ao grupo.</b> Enviamos ao Meta uma versão criptografada do número (hash SHA-256), junto com a data da entrada. O Meta usa isso pra dizer qual anúncio levou cada pessoa ao grupo e pra mostrar nossos anúncios a quem tem interesse parecido. O número sem criptografia não é enviado nem guardado.</li>
+    <li><b>Medir quais anúncios trouxeram pessoas ao grupo.</b> Enviamos ao Meta uma versão criptografada do número (hash SHA-256), junto com a data da entrada. Isso acontece uma vez só por pessoa, até meia hora depois da primeira entrada num grupo nosso. Quando a entrada acontece logo depois de um clique no nosso link do grupo, juntamos a ela os dados daquele clique: o código aleatório do redirecionador (também criptografado), o identificador do clique no anúncio e os dados técnicos do navegador. O Meta usa isso pra dizer qual anúncio levou cada pessoa ao grupo e pra mostrar nossos anúncios a quem tem interesse parecido. Nessa medição, o número sem criptografia não é enviado nem guardado.</li>
+    <li><b>Medir o alcance dos status que postamos nos grupos.</b> O WhatsApp informa quem recebeu e quem viu cada status. Guardamos isso só pra contar, e os registros com mais de 3 dias são apagados quando sai o status seguinte.</li>
+    <li><b>Proteger os grupos</b>, como explicado em "Moderação dos grupos", logo abaixo.</li>
   </ul>
+  <p>Se você manda mensagem pra um número nosso no privado, a conversa (número, nome do perfil e mensagens) fica guardada no nosso sistema pra gente poder responder.</p>
   <p>Não vendemos nem alugamos seus dados.</p>
 
+  <h2>Moderação dos grupos</h2>
+  <p>Pra proteger os grupos de golpe, spam e denúncia em massa:</p>
+  <ul>
+    <li><b>Mensagens nos grupos.</b> Um número nosso participa dos grupos como membro comum e confere as mensagens que chegam, pra pegar golpe que aparece só pra parte dos participantes. A mensagem de quem não é administrador fica guardada (texto, número de quem mandou e hora), e um administrador recebe um aviso com uma cópia. Se o grupo está fechado, em que só os administradores podem postar, a mensagem é apagada e a pessoa é removida, ou o administrador decide.</li>
+    <li><b>Administradores de outros grupos.</b> Nossos números também participam de outros grupos do WhatsApp. Guardamos, de forma codificada, quem é administrador nesses grupos e quem está nos nossos. Se um desses administradores entra num grupo nosso, ou já está em um, o número dele fica guardado pra remoção, um administrador nosso fica sabendo e a pessoa pode ser removida.</li>
+    <li><b>Entradas suspeitas.</b> Quando alguém entra num grupo nosso, olhamos sinais como o nome e o recado do perfil do WhatsApp, se é conta comercial, se o número é de fora do Brasil, em quantos grupos nossos e de outros grupos de ofertas a pessoa entrou e quantas vezes já saiu. Guardamos o resultado com o número codificado, junto com os sinais encontrados, que podem incluir o nome e trechos do perfil. Se os sinais somam muito, um administrador recebe um aviso com o número da pessoa, que fica guardado pra remoção, e decide: ninguém é removido só por isso.</li>
+    <li>Quem foi removido por um desses motivos pode ser removido de novo se voltar.</li>
+  </ul>
+
   <h2>Por que usamos esses dados</h2>
-  <p>Pelo legítimo interesse de medir e melhorar a nossa divulgação (Lei 13.709/2018, LGPD, art. 7º, IX), sempre com o mínimo de dados possível.</p>
+  <p>Pelo legítimo interesse de medir e melhorar a nossa divulgação e de proteger os grupos contra golpe, spam e denúncia em massa (Lei 13.709/2018, LGPD, art. 7º, IX), sempre com o mínimo de dados possível.</p>
 
   <h2>Com quem compartilhamos</h2>
   <ul>
     <li>Meta Platforms (Facebook, Instagram, WhatsApp) e TikTok, pela medição de anúncios descrita acima.</li>
+    <li>Os provedores onde o site e os nossos servidores funcionam: GitHub (o site) e Cloudflare (o redirecionador e o servidor que envia os eventos ao Meta).</li>
     <li>As lojas parceiras recebem só o clique no link de afiliado, como em qualquer link de loja.</li>
   </ul>
 
   <h2>Seus direitos</h2>
-  <p>Você pode pedir informações sobre os seus dados, a correção ou a exclusão deles, e se opor ao uso pra medição de anúncios. Pra isso, fale com a gente pelo Instagram <a href="https://instagram.com/cat.tech1">@cat.tech1</a>. Sair do grupo encerra o uso do seu número dali em diante.</p>
+  <p>Você pode pedir informações sobre os seus dados, a correção ou a exclusão deles, e se opor ao uso pra medição de anúncios. Pra isso, fale com a gente pelo Instagram <a href="https://instagram.com/cat.tech1">@cat.tech1</a>. Sair do grupo não apaga o histórico codificado de entradas e saídas: ele continua na contagem dos grupos e é usado na moderação se você voltar.</p>
+  <p>Pra apagar os códigos guardados no seu navegador, limpe os dados do site linkdapromo.com nas configurações do navegador. O cookie do redirecionador também vence sozinho, 90 dias depois do último clique.</p>
   <p>Nas configurações do Facebook e do Instagram você também controla como o Meta usa as suas informações pra anúncios.</p>
 
   <footer>CAT TECH PROMO · <a href="/">linkdapromo.com</a></footer>
