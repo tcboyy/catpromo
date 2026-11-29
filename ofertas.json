@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-11-28 23:05:41",
+ "atualizado": "2026-11-28 23:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6597",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4 - R$ 1.102",
+   "loja": "",
+   "preco": 1102.0,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 26,
+   "cupom": "MELINAFINAL",
+   "cupomTexto": "",
+   "url": "https://meli.la/13dS6US",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-28 23:24:22"
+  },
+  {
+   "id": "p20697",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16 - R$ 1.112",
+   "loja": "",
+   "preco": 1112.0,
+   "precoDe": 1293.0,
+   "precoComCupom": null,
+   "desconto": 14,
+   "cupom": "MELINAFINAL",
+   "cupomTexto": "",
+   "url": "https://meli.la/26zMKpn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-28 23:12:29"
+  },
   {
    "id": "p22706",
    "plataforma": "mercadolivre",
@@ -771,22 +803,6 @@
    "visto": "2026-11-28 18:53:34"
   },
   {
-   "id": "p6597",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4 - R$ 1.102",
-   "loja": "",
-   "preco": 1102.0,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "BLACKFRIDAY",
-   "cupomTexto": "",
-   "url": "https://meli.la/13dS6US",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-11-28 18:50:22"
-  },
-  {
    "id": "p6566",
    "plataforma": "mercadolivre",
    "produto": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto - R$ 630,66",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-P.webp",
    "emoji": "🎧",
    "visto": "2026-11-28 15:33:46"
-  },
-  {
-   "id": "p15222",
-   "plataforma": "mercadolivre",
-   "produto": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W - R$ 379,05",
-   "loja": "",
-   "preco": 379.05,
-   "precoDe": 499.9,
-   "precoComCupom": null,
-   "desconto": 24,
-   "cupom": "BLACKMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2bLjbxH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948051-MLA119960877876_112026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-11-28 15:24:57"
   }
  ]
 }
