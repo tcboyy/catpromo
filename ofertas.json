@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-11-29 00:06:41",
+ "atualizado": "2026-11-29 07:36:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22708",
+   "plataforma": "mercadolivre",
+   "produto": "Fone De Ouvido AWS-EB-05-W Earbud Branco Aiwa Bivolt Branco - R$ 79,99",
+   "loja": "",
+   "preco": 79.99,
+   "precoDe": 159.0,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Ere2Ei",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756776-MLA99950070853_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-11-29 07:34:22"
+  },
   {
    "id": "p6643",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sf63df4db8b3a436695e8fb9aef7196aaT.jpg",
    "emoji": "📦",
    "visto": "2026-11-28 16:10:52"
-  },
-  {
-   "id": "p19517",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte Cooler Master Mwe Gold 650 V3, 650w, Atx 3.1, 80 Plus Preto - R$ 355,03",
-   "loja": "",
-   "preco": 355.03,
-   "precoDe": 456.98,
-   "precoComCupom": null,
-   "desconto": 22,
-   "cupom": "ZOQMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1ENTkof",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-11-28 16:02:39"
   }
  ]
 }
