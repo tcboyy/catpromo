@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-11-29 16:36:42",
+ "atualizado": "2026-11-29 17:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15240",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v - R$ 465,71",
+   "loja": "",
+   "preco": 465.71,
+   "precoDe": 1099.0,
+   "precoComCupom": null,
+   "desconto": 58,
+   "cupom": "BFMP100",
+   "cupomTexto": "",
+   "url": "https://meli.la/1wwMr5V",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774386-MLA109634002575_032026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-29 17:00:36"
+  },
+  {
+   "id": "p19382",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Alimentacao Preta 650w Gamemax Gp650 80 Plus Bronze Cor Preto - R$ 265,90",
+   "loja": "",
+   "preco": 265.9,
+   "precoDe": 320.0,
+   "precoComCupom": null,
+   "desconto": 17,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ttcVY7",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794059-MLA100018765541_122025-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-11-29 16:52:40"
+  },
+  {
+   "id": "p6566",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto - R$ 611,15",
+   "loja": "",
+   "preco": 611.15,
+   "precoDe": 2099.0,
+   "precoComCupom": null,
+   "desconto": 71,
+   "cupom": "BLACKFRIDAY",
+   "cupomTexto": "",
+   "url": "https://meli.la/2UDUtEP",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846714-MLA99464080574_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-29 16:46:21"
+  },
   {
    "id": "p6479",
    "plataforma": "mercadolivre",
@@ -529,22 +577,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_744927-MLB94021860591_102025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-11-29 12:32:54"
-  },
-  {
-   "id": "p6566",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto - R$ 611,15",
-   "loja": "",
-   "preco": 611.15,
-   "precoDe": 2099.0,
-   "precoComCupom": null,
-   "desconto": 71,
-   "cupom": "BLACKFRIDAY",
-   "cupomTexto": "",
-   "url": "https://meli.la/2UDUtEP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846714-MLA99464080574_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-11-29 12:29:31"
   },
   {
    "id": "p20469",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_804286-MLA121441129223_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-11-28 21:51:01"
-  },
-  {
-   "id": "p22498",
-   "plataforma": "aliexpress",
-   "produto": "Netac sata ssd disco rígido 128gb 256gb 512gb 1tb 2tb sata3 2.5 Polegada discos portátil disco rígido interno hdd disco rígido para computad",
-   "loja": "Netac Official Store",
-   "preco": 112.24,
-   "precoDe": 180.54,
-   "precoComCupom": null,
-   "desconto": 37,
-   "cupom": "BLACKAE2",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c4dQQ9AD",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sad0475f27c7d4379a13d784c615d4bbda.jpg",
-   "emoji": "💾",
-   "visto": "2026-11-28 21:49:14"
-  },
-  {
-   "id": "p20273",
-   "plataforma": "aliexpress",
-   "produto": "Placa gráfica Veineda RX 580 8GB 2048SP Placa De Vídeo PC Gaming GDDR5 256Bit PCI Express 3.0 × 16 Radeon GPU rx580 8g",
-   "loja": "VEINEDA Hardware Store",
-   "preco": 868.34,
-   "precoDe": 1240.49,
-   "precoComCupom": 673.16,
-   "desconto": 30,
-   "cupom": "BLACKAE4",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c2uh3JKp",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S57f8c5e5b6ee4f27b1eb7f7cbecf3d9dd.jpg",
-   "emoji": "🎮",
-   "visto": "2026-11-28 21:48:38"
   }
  ]
 }
