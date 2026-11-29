@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-11-29 07:36:43",
+ "atualizado": "2026-11-29 09:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19784",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Havit Fuxi H7se Sem Fio 2.4ghz/ Bluetooth - R$ 242,89",
+   "loja": "",
+   "preco": 242.89,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "OFFHOJEMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1t7PqtV",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_845503-MLA102610113566_122025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-11-29 09:00:50"
+  },
   {
    "id": "p22708",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_828968-MLA100001080083_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-11-28 16:14:13"
-  },
-  {
-   "id": "p22694",
-   "plataforma": "aliexpress",
-   "produto": "Worx 30 conjuntos de ferramentas elétricas wx242 conjunto de chave de fenda elétrica inteligente sem fio chaves de fenda usb recarregável co",
-   "loja": "Stone's Store",
-   "preco": 238.49,
-   "precoDe": 572.96,
-   "precoComCupom": null,
-   "desconto": 58,
-   "cupom": "AFFBF01",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c3MWK15B",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sf63df4db8b3a436695e8fb9aef7196aaT.jpg",
-   "emoji": "📦",
-   "visto": "2026-11-28 16:10:52"
   }
  ]
 }
