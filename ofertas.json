@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-11-29 18:05:42",
+ "atualizado": "2026-11-29 18:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15661",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.065",
+   "loja": "",
+   "preco": 1065.0,
+   "precoDe": 1225.0,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "ZB9MELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2vo87Wp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-29 18:30:25"
+  },
+  {
+   "id": "p22720",
+   "plataforma": "aliexpress",
+   "produto": "Smart TV 65\" TCL 4K UHD QLED 65T6C Google TV 2026",
+   "loja": "Magalu Store",
+   "preco": 3199.0,
+   "precoDe": 3509.57,
+   "precoComCupom": 2611.0,
+   "desconto": 8,
+   "cupom": "BLACKAE7",
+   "cupomTexto": "",
+   "url": "https://s.click.aliexpress.com/e/_c2wcyljr",
+   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7ad0d5dea394cf39492a5803e934e61y.jpg",
+   "emoji": "🖥️",
+   "visto": "2026-11-29 18:20:13"
+  },
+  {
+   "id": "p22719",
+   "plataforma": "mercadolivre",
+   "produto": "Kit 3 Bermuda Masculina Esportiva Secagem Rápida Ziper Bolso - R$ 94,22",
+   "loja": "",
+   "preco": 94.22,
+   "precoDe": 179.9,
+   "precoComCupom": null,
+   "desconto": 48,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/31m8oyY",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638331-MLB109264240720_042026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-29 18:17:21"
+  },
   {
    "id": "p15457",
    "plataforma": "mercadolivre",
@@ -97,22 +145,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.webp",
    "emoji": "🎮",
    "visto": "2026-11-29 17:30:35"
-  },
-  {
-   "id": "p22388",
-   "plataforma": "aliexpress",
-   "produto": "Smart TV 65\" TCL 4K UHD QLED 65T6C Google TV 2026",
-   "loja": "Magalu Store",
-   "preco": 3199.0,
-   "precoDe": 3509.57,
-   "precoComCupom": 2611.0,
-   "desconto": 8,
-   "cupom": "BLACKAE7",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c4CMliFx",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7ad0d5dea394cf39492a5803e934e61y.jpg",
-   "emoji": "🖥️",
-   "visto": "2026-11-29 17:18:42"
   },
   {
    "id": "p22347",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_668788-MLB120912645801_112026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-11-28 23:37:59"
-  },
-  {
-   "id": "p22707",
-   "plataforma": "mercadolivre",
-   "produto": "Speaker Philco Connection Bluetooth V.5.3 50w Pbs56 - R$ 129",
-   "loja": "",
-   "preco": 129.0,
-   "precoDe": 499.0,
-   "precoComCupom": 116.0,
-   "desconto": 74,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/1p6r1o7",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_673249-MLA92273918118_092025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-11-28 23:36:15"
-  },
-  {
-   "id": "p20697",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16 - R$ 1.112",
-   "loja": "",
-   "preco": 1112.0,
-   "precoDe": 1293.0,
-   "precoComCupom": null,
-   "desconto": 14,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/26zMKpn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-11-28 23:12:29"
   }
  ]
 }
