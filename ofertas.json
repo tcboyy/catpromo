@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-11-29 21:06:42",
+ "atualizado": "2026-11-29 21:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15615",
+   "plataforma": "mercadolivre",
+   "produto": "Placa-mãe Am4 Msi B550m A Pro Msi - R$ 569,05",
+   "loja": "",
+   "preco": 569.05,
+   "precoDe": 599.0,
+   "precoComCupom": null,
+   "desconto": 5,
+   "cupom": "MELIMAISPREDD",
+   "cupomTexto": "",
+   "url": "https://meli.la/2sRVr6V",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_752599-MLA100010456343_122025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-29 21:34:00"
+  },
+  {
+   "id": "p22723",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Ddr4 16gb 3200mhz 1x16gb Up Gamer - R$ 636,65",
+   "loja": "",
+   "preco": 636.65,
+   "precoDe": 899.99,
+   "precoComCupom": null,
+   "desconto": 29,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2gA15s1",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712016-MLA111828890923_052026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-11-29 21:19:35"
+  },
   {
    "id": "p15610",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.webp",
    "emoji": "📱",
    "visto": "2026-11-29 11:09:40"
-  },
-  {
-   "id": "p15519",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Gamer Lancer Preta Healer - R$ 474,05",
-   "loja": "",
-   "preco": 474.05,
-   "precoDe": 1100.0,
-   "precoComCupom": null,
-   "desconto": 57,
-   "cupom": "DESCONTOMELIDEZ",
-   "cupomTexto": "",
-   "url": "https://meli.la/2PYUSBC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-11-29 10:52:31"
-  },
-  {
-   "id": "p15426",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Phillips de 23.8\" Full HD IPS com 200Hz - R$ 659",
-   "loja": "",
-   "preco": 659.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "TECHHOME",
-   "cupomTexto": "",
-   "url": "https://meli.la/342GGVu",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642739-MLA109096803510_042026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-11-29 10:44:24"
   }
  ]
 }
