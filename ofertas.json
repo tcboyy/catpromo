@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-11-29 21:36:42",
+ "atualizado": "2026-11-29 22:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6812",
+   "plataforma": "mercadolivre",
+   "produto": "Filtro de Linha com Protetor de Surto DPS iClamper Energia 5 Tomadas 3 Pinos 10 Amperes com Tecnologia LCF Anti Raio Clamper Cor Preto - R$ ",
+   "loja": "",
+   "preco": 66.49,
+   "precoDe": 78.99,
+   "precoComCupom": null,
+   "desconto": 16,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2RA7Jr2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_866018-MLA99534240446_122025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-29 22:01:26"
+  },
+  {
+   "id": "p20598",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Odyssey G5, 32 , Qhd, 165hz Preto - R$ 852,99",
+   "loja": "",
+   "preco": 852.99,
+   "precoDe": 1049.0,
+   "precoComCupom": null,
+   "desconto": 19,
+   "cupom": "VALETECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1pPgDri",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_744927-MLB94021860591_102025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-29 21:42:35"
+  },
+  {
+   "id": "p21782",
+   "plataforma": "shopee",
+   "produto": "Smart TV 50\" Philco QLED UHD Roku P50CRA",
+   "loja": "Philco Oficial",
+   "preco": 1749.9,
+   "precoDe": 2187.38,
+   "precoComCupom": null,
+   "desconto": 20,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/7VIMYPbh75",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-mw1lf24zq23304",
+   "emoji": "🖥️",
+   "visto": "2026-11-29 21:38:50"
+  },
   {
    "id": "p15615",
    "plataforma": "mercadolivre",
@@ -1091,22 +1139,6 @@
    "visto": "2026-11-29 12:45:24"
   },
   {
-   "id": "p20598",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G5, 32 , Qhd, 165hz Preto - R$ 852,99",
-   "loja": "",
-   "preco": 852.99,
-   "precoDe": 1049.0,
-   "precoComCupom": null,
-   "desconto": 19,
-   "cupom": "VALETECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1pPgDri",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_744927-MLB94021860591_102025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-11-29 12:32:54"
-  },
-  {
    "id": "p20469",
    "plataforma": "mercadolivre",
    "produto": "Relógio Smartwatch Qcy Watch Gs S6 Bluetooth Ipx8 Cor Preto - R$ 193,03",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_726509-MLA115635838320_092026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-11-29 11:14:22"
-  },
-  {
-   "id": "p22713",
-   "plataforma": "mercadolivre",
-   "produto": "Samsung Galaxy Watch8 Smartwatch 44mm BT, Galaxy AI - Prata - R$ 1.250",
-   "loja": "",
-   "preco": 1250.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CC2Aiq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_862665-MLA99990989641_112025-P.webp",
-   "emoji": "📱",
-   "visto": "2026-11-29 11:09:41"
-  },
-  {
-   "id": "p22602",
-   "plataforma": "mercadolivre",
-   "produto": "Relógio inteligente Samsung Galaxy Watch8 (bluetooth, 44 mm) preto grafite preto milanês preto preto - R$ 1.259",
-   "loja": "",
-   "preco": 1259.0,
-   "precoDe": 3199.0,
-   "precoComCupom": null,
-   "desconto": 61,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1SZa1yz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.webp",
-   "emoji": "📱",
-   "visto": "2026-11-29 11:09:40"
   }
  ]
 }
