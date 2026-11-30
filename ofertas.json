@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-11-30 01:35:41",
+ "atualizado": "2026-11-30 07:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22368",
+   "plataforma": "shopee",
+   "produto": "Apple iPad 11 Geração A16 128GB Wi-fi Tela 11pol Original Novo Lacrado",
+   "loja": "DiskPhoneStore",
+   "preco": 3470.0,
+   "precoDe": 5028.99,
+   "precoComCupom": 3100.0,
+   "desconto": 31,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/7VINCpXLmT",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821eu-mggyr7t5064o62",
+   "emoji": "📦",
+   "visto": "2026-11-30 07:27:23"
+  },
+  {
+   "id": "p22531",
+   "plataforma": "shopee",
+   "produto": "Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon, 8GB GDDR6, 128bit - GV-R9050GAMING OC-8GD",
+   "loja": "Kabum",
+   "preco": 1998.57,
+   "precoDe": 2172.36,
+   "precoComCupom": 1746.0,
+   "desconto": 8,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/2LaCfzOfIb",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-muc71766m39f14",
+   "emoji": "🎮",
+   "visto": "2026-11-30 07:15:13"
+  },
+  {
+   "id": "p6582",
+   "plataforma": "mercadolivre",
+   "produto": "Smart Tv 32 Philco P32vik Roku Led Dolby Audio Hdr Wi-fi 110/220v - R$ 999",
+   "loja": "",
+   "preco": 999.0,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 33,
+   "cupom": "BFMP200",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qDqiMN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_904550-MLA100972962937_122025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-30 07:08:50"
+  },
   {
    "id": "p22753",
    "plataforma": "shopee",
@@ -659,22 +707,6 @@
    "visto": "2026-11-30 00:17:23"
   },
   {
-   "id": "p22368",
-   "plataforma": "shopee",
-   "produto": "Apple iPad 11 Geração A16 128GB Wi-fi Tela 11pol Original Novo Lacrado",
-   "loja": "DiskPhoneStore",
-   "preco": 3470.0,
-   "precoDe": 5028.99,
-   "precoComCupom": 3100.0,
-   "desconto": 31,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/20xLPlrD11",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821eu-mggyr7t5064o62",
-   "emoji": "📦",
-   "visto": "2026-11-30 00:17:19"
-  },
-  {
    "id": "p22358",
    "plataforma": "shopee",
    "produto": "Placa de Vídeo Husky Alpha RX 580 AMD 8GB Gddr5 256-bit",
@@ -1155,22 +1187,6 @@
    "visto": "2026-11-30 00:13:55"
   },
   {
-   "id": "p22531",
-   "plataforma": "shopee",
-   "produto": "Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon, 8GB GDDR6, 128bit - GV-R9050GAMING OC-8GD",
-   "loja": "Kabum",
-   "preco": 1998.57,
-   "precoDe": 2172.36,
-   "precoComCupom": 1746.0,
-   "desconto": 8,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/2LaCfzOfIb",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-muc71766m39f14",
-   "emoji": "🎮",
-   "visto": "2026-11-30 00:13:50"
-  },
-  {
    "id": "p22361",
    "plataforma": "shopee",
    "produto": "Water Cooler MSI MAG Coreliquid A12 ARGB 360MM Intel AMD",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-muc48z8etc0699",
    "emoji": "🔌",
    "visto": "2026-11-30 00:13:01"
-  },
-  {
-   "id": "p22724",
-   "plataforma": "shopee",
-   "produto": "Gabinete Gamer Mancer CV100 Purple Edition, Mid-Tower, Com 3 Fans, Branco, MCR-CV100-PEW",
-   "loja": "Pichau",
-   "preco": 209.99,
-   "precoDe": 699.97,
-   "precoComCupom": 159.0,
-   "desconto": 70,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/2Vtglo2rls",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4a-lvkgnw00v9545e",
-   "emoji": "📦",
-   "visto": "2026-11-30 00:12:57"
   }
  ]
 }
