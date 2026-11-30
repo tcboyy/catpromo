@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-11-30 01:06:42",
+ "atualizado": "2026-11-30 01:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22753",
+   "plataforma": "shopee",
+   "produto": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
+   "loja": "NegociuN",
+   "preco": 2137.9,
+   "precoDe": 3054.14,
+   "precoComCupom": 1874.0,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/1W19dUB4hh",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
+   "emoji": "🖥️",
+   "visto": "2026-11-30 01:06:46"
+  },
   {
    "id": "p20359",
    "plataforma": "shopee",
@@ -17,22 +33,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgwea1jp97nrcf",
    "emoji": "🎮",
    "visto": "2026-11-30 01:04:13"
-  },
-  {
-   "id": "p22753",
-   "plataforma": "shopee",
-   "produto": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
-   "loja": "NegociuN",
-   "preco": 2137.9,
-   "precoDe": 3054.14,
-   "precoComCupom": 1874.0,
-   "desconto": 30,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/1W19dUB4hh",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
-   "emoji": "🖥️",
-   "visto": "2026-11-30 01:04:09"
   },
   {
    "id": "p20402",
