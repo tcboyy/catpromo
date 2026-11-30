@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-11-29 22:06:42",
+ "atualizado": "2026-11-29 22:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15773",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Havit Fuxi H3 Bluetooth 5.2 Gamer Sem Fio – Áudio Imersivo, Microfone e Baixa Latência - R$ 199",
+   "loja": "",
+   "preco": 199.0,
+   "precoDe": 399.0,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "HORABLACK",
+   "cupomTexto": "",
+   "url": "https://meli.la/1WT3eFx",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970987-MLA99507080258_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-11-29 22:20:36"
+  },
   {
    "id": "p6812",
    "plataforma": "mercadolivre",
@@ -545,22 +561,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-11-29 17:52:52"
-  },
-  {
-   "id": "p15773",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Havit Fuxi H3 Bluetooth 5.2 Gamer Sem Fio – Áudio Imersivo, Microfone e Baixa Latência - R$ 178,86",
-   "loja": "",
-   "preco": 178.86,
-   "precoDe": 294.0,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "HORABLACK",
-   "cupomTexto": "",
-   "url": "https://meli.la/1WT3eFx",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970987-MLA99507080258_112025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-11-29 17:49:33"
   },
   {
    "id": "p21352",
