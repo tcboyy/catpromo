@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-11-29 22:36:41",
+ "atualizado": "2026-11-29 23:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21136",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer TCL 27 Polegadas DLED Full HD P1AD 300Hz OC HDR400 93% DCI-P3 400 nits 27P1AD - R$ 1.006",
+   "loja": "",
+   "preco": 1006.0,
+   "precoDe": 2699.0,
+   "precoComCupom": null,
+   "desconto": 63,
+   "cupom": "MELINAFINAL",
+   "cupomTexto": "",
+   "url": "https://meli.la/1LbkT5q",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_768513-MLA118347420432_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-29 23:01:30"
+  },
+  {
+   "id": "p21535",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Gamer Mecânico Sem Fio Tri-mode Gasket Abnt2 C/ Tela Preto Português Brasil - R$ 387,90",
+   "loja": "",
+   "preco": 387.9,
+   "precoDe": 499.9,
+   "precoComCupom": 349.0,
+   "desconto": 22,
+   "cupom": "ELETROTECHMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/288cASt",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_825632-MLA110597557924_052026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-11-29 22:40:59"
+  },
   {
    "id": "p15773",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_607057-MLB105263866913_012026-P.webp",
    "emoji": "💻",
    "visto": "2026-11-29 11:21:40"
-  },
-  {
-   "id": "p15688",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc Preto - R$ 269,99",
-   "loja": "",
-   "preco": 269.99,
-   "precoDe": 299.99,
-   "precoComCupom": 221.0,
-   "desconto": 10,
-   "cupom": "CASA2111",
-   "cupomTexto": "",
-   "url": "https://meli.la/2YcjgLH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-11-29 11:15:39"
-  },
-  {
-   "id": "p19555",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer AOC AGON CS2 25\" 310Hz 0.3 ms HDR400 IPS Base Ajustável CS25G - R$ 1.286",
-   "loja": "",
-   "preco": 1286.0,
-   "precoDe": 1429.0,
-   "precoComCupom": 1157.0,
-   "desconto": 10,
-   "cupom": "TECHHOME",
-   "cupomTexto": "",
-   "url": "https://meli.la/236VSxM",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_726509-MLA115635838320_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-11-29 11:14:22"
   }
  ]
 }
