@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-11-29 20:35:42",
+ "atualizado": "2026-11-29 21:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15610",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de Escritório Presidente NR17 120kg Ergonômica Giratória com Tela Mesh Columbus HomeNow Cor Preto - R$ 399",
+   "loja": "",
+   "preco": 399.0,
+   "precoDe": 659.0,
+   "precoComCupom": 379.0,
+   "desconto": 39,
+   "cupom": "MELICASA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1z4t2oC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-11-29 21:00:23"
+  },
+  {
+   "id": "p19378",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Redragon Mitra LED Vermelho Lunar White Switch Azul ABNT2 - R$ 179",
+   "loja": "",
+   "preco": 179.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "PRESENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1dQ2z4y",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_832289-MLA99452036546_112025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-11-29 20:54:45"
+  },
+  {
+   "id": "p6479",
+   "plataforma": "mercadolivre",
+   "produto": "Suporte De Mesa Para Tv/monitor De 17 Até 30 Preto Nb F80 - R$ 99,99",
+   "loja": "",
+   "preco": 99.99,
+   "precoDe": null,
+   "precoComCupom": 86.0,
+   "desconto": null,
+   "cupom": "APROVEITAAGORA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Ubuyvt",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-29 20:46:31"
+  },
   {
    "id": "p19748",
    "plataforma": "mercadolivre",
@@ -563,22 +611,6 @@
    "visto": "2026-11-29 16:46:21"
   },
   {
-   "id": "p6479",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte De Mesa Para Tv/monitor De 17 Até 30 Preto Nb F80 - R$ 99,99",
-   "loja": "",
-   "preco": 99.99,
-   "precoDe": null,
-   "precoComCupom": 86.0,
-   "desconto": null,
-   "cupom": "APROVEITAAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Ubuyvt",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-11-29 16:33:58"
-  },
-  {
    "id": "p19461",
    "plataforma": "mercadolivre",
    "produto": "Ssd Kingston Nv3 500gb M.2 2280 Nvme Pcie 4.0 5000mb/s - R$ 676",
@@ -995,22 +1027,6 @@
    "visto": "2026-11-29 13:10:07"
   },
   {
-   "id": "p15610",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de Escritório Presidente NR17 120kg Ergonômica Giratória com Tela Mesh Columbus HomeNow Cor Preto - R$ 399",
-   "loja": "",
-   "preco": 399.0,
-   "precoDe": 659.0,
-   "precoComCupom": 379.0,
-   "desconto": 39,
-   "cupom": "MELICASA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1z4t2oC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-11-29 13:00:47"
-  },
-  {
    "id": "p6666",
    "plataforma": "mercadolivre",
    "produto": "Fonte Msi Mag 650w 80 Plus Bronze Pfc Ativo A650bnl Preto - R$ 358",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_642739-MLA109096803510_042026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-11-29 10:44:24"
-  },
-  {
-   "id": "p22094",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram Rise Mode Diamond 8gb Ddr4 2666mhz Preto - R$ 386,25",
-   "loja": "",
-   "preco": 386.25,
-   "precoDe": 519.55,
-   "precoComCupom": 356.0,
-   "desconto": 26,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/1gmHE8X",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828956-MLB119664672788_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-11-29 10:30:58"
   }
  ]
 }
