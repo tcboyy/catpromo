@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-11-29 23:36:42",
+ "atualizado": "2026-11-30 00:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22353",
+   "plataforma": "shopee",
+   "produto": "Fonte XPG Core Reactor II VE 850W Modular 80 Plus Gold",
+   "loja": "Kabum",
+   "preco": 544.43,
+   "precoDe": null,
+   "precoComCupom": 422.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/5VXDZ7isjS",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259u-mu2fp6fvr2fe25",
+   "emoji": "🔌",
+   "visto": "2026-11-30 00:02:38"
+  },
+  {
+   "id": "p15643",
+   "plataforma": "mercadolivre",
+   "produto": "Placa-mãe Asus Prime B550m-a Amd Am4 Ddr4 90MB14I0-C1BAY0 Cor Preto - R$ 551,65",
+   "loja": "",
+   "preco": 551.65,
+   "precoDe": 931.33,
+   "precoComCupom": null,
+   "desconto": 41,
+   "cupom": "TECHHOME",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Wj85jq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712708-MLA99494790754_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-29 23:45:48"
+  },
   {
    "id": "p19538",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_761101-MLA114281663137_072026-P.webp",
    "emoji": "🎮",
    "visto": "2026-11-29 12:02:43"
-  },
-  {
-   "id": "p19474",
-   "plataforma": "mercadolivre",
-   "produto": "Placa-mãe Msi A520m-a Pro Am4 Matx Ddr4 Preto - R$ 321,10",
-   "loja": "",
-   "preco": 321.1,
-   "precoDe": 377.77,
-   "precoComCupom": 291.0,
-   "desconto": 15,
-   "cupom": "BLACKFRIDAY",
-   "cupomTexto": "",
-   "url": "https://meli.la/1qS2vs3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_742992-MLB122504826129_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-11-29 11:52:21"
-  },
-  {
-   "id": "p19587",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte Gamer Rise Mode Elektra 650w Full Modular Selo Teclab Preto - R$ 236,10",
-   "loja": "",
-   "preco": 236.1,
-   "precoDe": 277.77,
-   "precoComCupom": null,
-   "desconto": 15,
-   "cupom": "CORREBLACK",
-   "cupomTexto": "",
-   "url": "https://meli.la/33tVYG8",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_969809-MLA99946606947_112025-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-11-29 11:46:25"
   }
  ]
 }
