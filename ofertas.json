@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-11-30 18:36:42",
+ "atualizado": "2026-11-30 19:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21352",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
+   "loja": "",
+   "preco": 546.25,
+   "precoDe": 1399.0,
+   "precoComCupom": 458.0,
+   "desconto": 61,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1RTGtcT",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_776600-MLA120413223042_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-30 19:01:28"
+  },
+  {
+   "id": "p22844",
+   "plataforma": "mercadolivre",
+   "produto": "Mochila Tática Impermeável Militar Reforçada Grande 50litros - R$ 88,27",
+   "loja": "",
+   "preco": 88.27,
+   "precoDe": 179.99,
+   "precoComCupom": 75.0,
+   "desconto": 51,
+   "cupom": "CYBERMODA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1NhmTyH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_640703-MLB78251451200_082024-P.webp",
+   "emoji": "📦",
+   "visto": "2026-11-30 18:48:27"
+  },
   {
    "id": "p20206",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muayb1bkevpf93",
    "emoji": "🖱️",
    "visto": "2026-11-30 14:45:02"
-  },
-  {
-   "id": "p22369",
-   "plataforma": "shopee",
-   "produto": "Water Cooler Gigabyte Eagle 360 ARGB 360MM Preto",
-   "loja": "Kabum",
-   "preco": 339.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/50b2LbceVM",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-muc7416klslma3",
-   "emoji": "📦",
-   "visto": "2026-11-30 14:44:53"
-  },
-  {
-   "id": "p19714",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
-   "loja": "123 Comprou!",
-   "preco": 649.0,
-   "precoDe": 1272.55,
-   "precoComCupom": 505.0,
-   "desconto": 49,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/30pwR7Vgtg",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgmb619lvk098d",
-   "emoji": "🖥️",
-   "visto": "2026-11-30 14:44:49"
   }
  ]
 }
