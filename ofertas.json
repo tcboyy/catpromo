@@ -1,22 +1,70 @@
 {
- "atualizado": "2026-12-01 17:06:42",
+ "atualizado": "2026-12-01 17:35:41",
  "janelaHoras": 24,
  "ofertas": [
   {
+   "id": "p20555",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asrock B450m Steel Legend Amd Am4 Matx Ddr4 Preto - R$ 577,15",
+   "loja": "",
+   "preco": 577.15,
+   "precoDe": 759.0,
+   "precoComCupom": 530.0,
+   "desconto": 24,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1tyLPfP",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_958412-MLB90196173852_082025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-01 17:30:26"
+  },
+  {
+   "id": "p21624",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Aoc 27 Fhd 120hz Adaptive-sync Ips Hdmi Vga Preto Preto 127/220v - R$ 729",
+   "loja": "",
+   "preco": 729.0,
+   "precoDe": 1099.0,
+   "precoComCupom": 670.0,
+   "desconto": 34,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2hztL3d",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_657437-MLB91329801123_082025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-01 17:23:09"
+  },
+  {
+   "id": "p21487",
+   "plataforma": "mercadolivre",
+   "produto": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Azul Marinho - R$ 599",
+   "loja": "",
+   "preco": 599.0,
+   "precoDe": 1299.0,
+   "precoComCupom": null,
+   "desconto": 54,
+   "cupom": "FAVORITO",
+   "cupomTexto": "",
+   "url": "https://meli.la/31ZVdg4",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879828-MLA116321124714_092026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-01 17:15:12"
+  },
+  {
    "id": "p21581",
    "plataforma": "mercadolivre",
-   "produto": "Relógio Smartwatch Fb041 Gps Alexa 5m/ip68 Preto 1 1# - R$ 183,54",
+   "produto": "Relógio Smartwatch Fb041 Gps Alexa 5m/ip68 Preto 1 1# - R$ 187,20",
    "loja": "",
-   "preco": 183.54,
-   "precoDe": 399.0,
+   "preco": 187.2,
+   "precoDe": 208.0,
    "precoComCupom": 172.0,
-   "desconto": 54,
+   "desconto": 10,
    "cupom": "CASAINTELIGENTE",
    "cupomTexto": "",
    "url": "https://meli.la/1baozqe",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_631327-MLA115895643410_092026-P.webp",
    "emoji": "📦",
-   "visto": "2026-12-01 17:06:12"
+   "visto": "2026-12-01 17:14:53"
   },
   {
    "id": "p19461",
@@ -225,22 +273,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-01 15:29:14"
-  },
-  {
-   "id": "p21487",
-   "plataforma": "mercadolivre",
-   "produto": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Azul Marinho - R$ 599",
-   "loja": "",
-   "preco": 599.0,
-   "precoDe": 1299.0,
-   "precoComCupom": null,
-   "desconto": 54,
-   "cupom": "FAVORITO",
-   "cupomTexto": "",
-   "url": "https://meli.la/31ZVdg4",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879828-MLA116321124714_092026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-01 15:25:35"
   },
   {
    "id": "p22564",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_856639-MLA122241548609_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-01 10:43:26"
-  },
-  {
-   "id": "p22854",
-   "plataforma": "mercadolivre",
-   "produto": "Samsung Smart Tv 75 Mini Led 4k M75h + Soundbar Q800h - R$ 6.795",
-   "loja": "",
-   "preco": 6795.0,
-   "precoDe": 7153.0,
-   "precoComCupom": null,
-   "desconto": 5,
-   "cupom": "HOMETECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/22MVCoo",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930677-MLA118554981145_102026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-01 10:42:06"
-  },
-  {
-   "id": "p6690",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto - R$ 1.036",
-   "loja": "",
-   "preco": 1036.0,
-   "precoDe": 2299.0,
-   "precoComCupom": 932.0,
-   "desconto": 55,
-   "cupom": "HOMETECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2t9uft3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-01 10:40:16"
   }
  ]
 }
