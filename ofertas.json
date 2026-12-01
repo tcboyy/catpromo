@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-11-30 21:05:42",
+ "atualizado": "2026-11-30 21:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p18427",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor PC Gamer LG 27” - IPS, 100Hz Full HD, HDMI 2x, Preto-27MS500 - R$ 593,10",
+   "loja": "",
+   "preco": 593.1,
+   "precoDe": 887.77,
+   "precoComCupom": null,
+   "desconto": 33,
+   "cupom": "MELIGARANTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/24AZVrc",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762062-MLA99992079481_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-11-30 21:17:58"
+  },
+  {
+   "id": "p22849",
+   "plataforma": "shopee",
+   "produto": "Rack para TV até 80 Polegadas 180cm 3 Portas Retrô Multimóveis MP1103",
+   "loja": "Multimóveis Oficial",
+   "preco": 342.99,
+   "precoDe": 553.21,
+   "precoComCupom": 287.0,
+   "desconto": 38,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/1W1AyQx6qO",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-821eg-mgxy9tpq524u4f",
+   "emoji": "🖥️",
+   "visto": "2026-11-30 21:12:00"
+  },
   {
    "id": "p21581",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_922246-MLA99988034526_122025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-11-30 17:36:30"
-  },
-  {
-   "id": "p20748",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer H510-pro Zeus Pro Sem Fio Preto Redragon Preto - R$ 286,87",
-   "loja": "",
-   "preco": 286.87,
-   "precoDe": 489.66,
-   "precoComCupom": null,
-   "desconto": 41,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1pE4vVk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_951844-MLA80794876187_112024-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-11-30 17:24:21"
-  },
-  {
-   "id": "p6643",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível - R$ 133,43",
-   "loja": "",
-   "preco": 133.43,
-   "precoDe": 209.0,
-   "precoComCupom": null,
-   "desconto": 36,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Dqv1ef",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-11-30 17:15:08"
   }
  ]
 }
