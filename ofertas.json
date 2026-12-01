@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-01 20:06:43",
+ "atualizado": "2026-12-01 20:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20619",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto - R$ 430,99",
+   "loja": "",
+   "preco": 430.99,
+   "precoDe": 600.0,
+   "precoComCupom": null,
+   "desconto": 28,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1zmW2RL",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_807217-MLA99527550222_122025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-01 20:31:18"
+  },
+  {
+   "id": "p6415",
+   "plataforma": "mercadolivre",
+   "produto": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto - R$ 94,31",
+   "loja": "",
+   "preco": 94.31,
+   "precoDe": 199.0,
+   "precoComCupom": null,
+   "desconto": 53,
+   "cupom": "MELINAFINAL",
+   "cupomTexto": "",
+   "url": "https://meli.la/1vHjK3c",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-01 20:22:17"
+  },
+  {
+   "id": "p15286",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Kingston Fury Beast 8gb 3200mhz Ddr4 Cl16 Preto - R$ 499,89",
+   "loja": "",
+   "preco": 499.89,
+   "precoDe": null,
+   "precoComCupom": 460.0,
+   "desconto": null,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Q1MZoz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929013-MLA117045808355_092026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-01 20:14:21"
+  },
+  {
+   "id": "p22564",
+   "plataforma": "mercadolivre",
+   "produto": "Esrb Grand Theft Auto Vi Gta Vi Ps5 Físico - R$ 418,41",
+   "loja": "",
+   "preco": 418.41,
+   "precoDe": 511.7,
+   "precoComCupom": 384.0,
+   "desconto": 18,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2UpNNk7",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704686-MLA112582852938_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-01 20:12:20"
+  },
   {
    "id": "p15518",
    "plataforma": "mercadolivre",
@@ -225,22 +289,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-01 18:42:28"
-  },
-  {
-   "id": "p6415",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto - R$ 94,31",
-   "loja": "",
-   "preco": 94.31,
-   "precoDe": 199.0,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vHjK3c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-01 18:39:08"
   },
   {
    "id": "p20337",
@@ -673,22 +721,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-01 15:29:14"
-  },
-  {
-   "id": "p22564",
-   "plataforma": "mercadolivre",
-   "produto": "Esrb Grand Theft Auto Vi Gta Vi Ps5 Físico - R$ 418,41",
-   "loja": "",
-   "preco": 418.41,
-   "precoDe": 511.7,
-   "precoComCupom": 384.0,
-   "desconto": 18,
-   "cupom": "CASAINTELIGENTE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2UpNNk7",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704686-MLA112582852938_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-01 15:19:16"
   },
   {
    "id": "p22869",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-01 12:23:07"
-  },
-  {
-   "id": "p22861",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 661,60",
-   "loja": "",
-   "preco": 661.6,
-   "precoDe": 950.39,
-   "precoComCupom": 595.0,
-   "desconto": 30,
-   "cupom": "HOMETECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XaXNsw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-01 12:07:04"
-  },
-  {
-   "id": "p22862",
-   "plataforma": "mercadolivre",
-   "produto": "Ponteira Reta Bmw 320i 2.0 2024 Prateado - R$ 1,50",
-   "loja": "",
-   "preco": 1.5,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1DuPaaG",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636359-MLB109481112212_042026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-01 12:06:29"
   }
  ]
 }
