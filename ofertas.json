@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-02 07:06:42",
+ "atualizado": "2026-12-02 07:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22184",
+   "plataforma": "shopee",
+   "produto": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122",
+   "loja": "Kabum",
+   "preco": 1599.0,
+   "precoDe": null,
+   "precoComCupom": 1333.0,
+   "desconto": null,
+   "cupom": "3SQU3NT41212",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/4VeoOOAIOu",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
+   "emoji": "🎮",
+   "visto": "2026-12-02 07:26:48"
+  },
+  {
+   "id": "p21227",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16",
+   "loja": "Belmicro Oficial",
+   "preco": 1304.21,
+   "precoDe": 1863.16,
+   "precoComCupom": 1061.0,
+   "desconto": 30,
+   "cupom": "3SQU3NT41212",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/3g5hoeaAy6",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8226q-mhi4rsliaupu11",
+   "emoji": "🖥️",
+   "visto": "2026-12-02 07:14:05"
+  },
+  {
+   "id": "p22091",
+   "plataforma": "mercadolivre",
+   "produto": "Smart TV Hisense HI-QLED 4K 75\" Polegadas com Dolby Atmos, Dolby Gaming e Alexa - 75Q6QV - R$ 3.800",
+   "loja": "",
+   "preco": 3800.0,
+   "precoDe": 5699.0,
+   "precoComCupom": null,
+   "desconto": 33,
+   "cupom": "OFFSEMPRE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2fRNKPn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953016-MLA117368101332_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-02 07:09:14"
+  },
   {
    "id": "p22922",
    "plataforma": "mercadolivre",
@@ -97,22 +145,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-msmwwza1qebpc7",
    "emoji": "🖥️",
    "visto": "2026-12-02 01:30:34"
-  },
-  {
-   "id": "p22184",
-   "plataforma": "shopee",
-   "produto": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC - 941-000122",
-   "loja": "Kabum",
-   "preco": 1599.0,
-   "precoDe": null,
-   "precoComCupom": 1333.0,
-   "desconto": null,
-   "cupom": "3SQU3NT41212",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/4VeoOOAIOu",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
-   "emoji": "🎮",
-   "visto": "2026-12-02 01:28:57"
   },
   {
    "id": "p22914",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-muc495or5s015c",
    "emoji": "🔌",
    "visto": "2026-12-02 00:13:20"
-  },
-  {
-   "id": "p22891",
-   "plataforma": "shopee",
-   "produto": "Caixa de Som Bluetooth Jbl Partybox Stage 320 240w Rms Preta Bivolt",
-   "loja": "Engage Eletro",
-   "preco": 2390.22,
-   "precoDe": 4509.85,
-   "precoComCupom": 2061.0,
-   "desconto": 47,
-   "cupom": "3SQU3NT41212",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/50b4wCgDgx",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259x-mtqxs8gehiwy82",
-   "emoji": "🎧",
-   "visto": "2026-12-02 00:13:15"
-  },
-  {
-   "id": "p22889",
-   "plataforma": "shopee",
-   "produto": "Lava Louças HQ Digital 10 Serviços Branca HQ-LL10SD",
-   "loja": "Belmicro Oficial",
-   "preco": 1629.35,
-   "precoDe": 4937.42,
-   "precoComCupom": 1361.0,
-   "desconto": 67,
-   "cupom": "3SQU3NT41212",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/9zzktNERjd",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv3-mn36ud8r29kwec",
-   "emoji": "📦",
-   "visto": "2026-12-02 00:12:59"
   }
  ]
 }
