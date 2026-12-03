@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-03 01:06:42",
+ "atualizado": "2026-12-03 07:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21301",
+   "plataforma": "shopee",
+   "produto": "Smart Tv Toshiba 50\" Qled Full Hd 60hz Vidaa com Wi-fi Dual Band e Bluetooth 50V45SS Bivolt",
+   "loja": "Engage Eletro",
+   "preco": 1808.57,
+   "precoDe": 3412.4,
+   "precoComCupom": 1580.0,
+   "desconto": 47,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/114yEjHweX",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mui0shs68qv788",
+   "emoji": "🖥️",
+   "visto": "2026-12-03 07:15:20"
+  },
   {
    "id": "p22985",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_678593-MLA118524401067_092026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-02 18:34:52"
-  },
-  {
-   "id": "p19780",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 8",
-   "loja": "",
-   "preco": 844.0,
-   "precoDe": 1039.0,
-   "precoComCupom": 776.0,
-   "desconto": 19,
-   "cupom": "UPGRADEHOME",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nNMa1M",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-02 18:31:17"
   }
  ]
 }
