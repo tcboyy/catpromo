@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-02 22:05:42",
+ "atualizado": "2026-12-02 22:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6697",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto - R$ 379,05",
+   "loja": "",
+   "preco": 379.05,
+   "precoDe": 499.9,
+   "precoComCupom": 309.0,
+   "desconto": 24,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1J2ijGh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-02 22:31:06"
+  },
+  {
+   "id": "p15470",
+   "plataforma": "mercadolivre",
+   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 288",
+   "loja": "",
+   "preco": 288.0,
+   "precoDe": 450.0,
+   "precoComCupom": 264.0,
+   "desconto": 36,
+   "cupom": "UPGRADEHOME",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CyAnr2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-02 22:20:06"
+  },
+  {
+   "id": "p15301",
+   "plataforma": "mercadolivre",
+   "produto": "SSD SanDisk SN3000 500GB WDS500G4G0E - Western Digital - R$ 639,89",
+   "loja": "",
+   "preco": 639.89,
+   "precoDe": null,
+   "precoComCupom": 588.0,
+   "desconto": null,
+   "cupom": "UPGRADEHOME",
+   "cupomTexto": "",
+   "url": "https://meli.la/119W87e",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-02 22:09:07"
+  },
   {
    "id": "p22481",
    "plataforma": "mercadolivre",
@@ -65,22 +113,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_849604-MLA98071628424_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-02 21:40:06"
-  },
-  {
-   "id": "p15301",
-   "plataforma": "mercadolivre",
-   "produto": "SSD SanDisk SN3000 500GB WDS500G4G0E - Western Digital - R$ 639,89",
-   "loja": "",
-   "preco": 639.89,
-   "precoDe": null,
-   "precoComCupom": 588.0,
-   "desconto": null,
-   "cupom": "UPGRADEHOME",
-   "cupomTexto": "",
-   "url": "https://meli.la/119W87e",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-02 21:37:02"
   },
   {
    "id": "p22977",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_759351-MLU77118311686_062024-P.webp",
    "emoji": "💻",
    "visto": "2026-12-02 16:35:21"
-  },
-  {
-   "id": "p22966",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Gamer Attackshark X66 Tri-mode 65% Hot Swap Preto Estrelado Português Brasil - R$ 274,55",
-   "loja": "",
-   "preco": 274.55,
-   "precoDe": 425.34,
-   "precoComCupom": 252.0,
-   "desconto": 35,
-   "cupom": "UPGRADEHOME",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vGYrDS",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985254-MLB114514652431_072026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-02 16:30:15"
-  },
-  {
-   "id": "p22268",
-   "plataforma": "mercadolivre",
-   "produto": "iPhone 17e 512GB Branco - R$ 5.098",
-   "loja": "",
-   "preco": 5098.0,
-   "precoDe": 5665.0,
-   "precoComCupom": 4829.0,
-   "desconto": 10,
-   "cupom": "TECHMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1dpGaxT",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789505-MLA107970974897_032026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-02 16:26:26"
   }
  ]
 }
