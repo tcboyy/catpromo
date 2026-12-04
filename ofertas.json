@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-04 00:35:41",
+ "atualizado": "2026-12-04 01:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15398",
+   "plataforma": "mercadolivre",
+   "produto": "Basike Fone De Ouvido Sem Fio Bluetooth 5.3 Com Microfone Branco - R$ 65,80",
+   "loja": "",
+   "preco": 65.8,
+   "precoDe": 99.7,
+   "precoComCupom": null,
+   "desconto": 34,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1toMqnA",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-04 00:41:13"
+  },
   {
    "id": "p22896",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-03 15:38:04"
-  },
-  {
-   "id": "p23023",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Curvo Samsung Odyssey 34 G5 Ultrawide Preto Preto 127/220v - R$ 1.683",
-   "loja": "",
-   "preco": 1683.0,
-   "precoDe": 2799.0,
-   "precoComCupom": 1583.0,
-   "desconto": 40,
-   "cupom": "CONECTAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Cjv52F",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616237-MLB92317046029_092025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-03 15:31:39"
   }
  ]
 }
