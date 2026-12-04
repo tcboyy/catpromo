@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-04 01:06:42",
+ "atualizado": "2026-12-04 03:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22684",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd Portátil Sdssde30-2t00-g26 2 Tb Preto Sandisk - R$ 1.042",
+   "loja": "",
+   "preco": 1042.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1NzAffJ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_997071-MLA118064793460_102026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-04 03:07:25"
+  },
   {
    "id": "p15398",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.webp",
    "emoji": "💻",
    "visto": "2026-12-03 15:41:15"
-  },
-  {
-   "id": "p23024",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto - R$ 94,31",
-   "loja": "",
-   "preco": 94.31,
-   "precoDe": 199.0,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vHjK3c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-03 15:38:04"
   }
  ]
 }
