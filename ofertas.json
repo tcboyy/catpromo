@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-04 18:06:42",
+ "atualizado": "2026-12-04 18:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15257",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth C",
+   "loja": "",
+   "preco": 52.35,
+   "precoDe": 114.9,
+   "precoComCupom": null,
+   "desconto": 54,
+   "cupom": "TODOSITE2709",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Xjhhwa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-04 18:25:18"
+  },
+  {
+   "id": "p23080",
+   "plataforma": "shopee",
+   "produto": "Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon, 8GB GDDR6, 128bit - GV-R9050GAMING OC-8GD",
+   "loja": "Kabum",
+   "preco": 2235.28,
+   "precoDe": null,
+   "precoComCupom": 1964.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/3LSsXz1U8L",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-muc71766m39f14",
+   "emoji": "🎮",
+   "visto": "2026-12-04 18:12:58"
+  },
+  {
+   "id": "p23028",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Setup Gamer 150cm Industrial Escritório Pés Aço Preto - R$ 252,29",
+   "loja": "",
+   "preco": 252.29,
+   "precoDe": 289.99,
+   "precoComCupom": 237.0,
+   "desconto": 13,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1hn2J7p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_605050-MLA114688410424_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-04 18:11:14"
+  },
   {
    "id": "p6479",
    "plataforma": "mercadolivre",
@@ -225,22 +273,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_988275-MLA99995954413_112025-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-04 17:10:44"
-  },
-  {
-   "id": "p15257",
-   "plataforma": "mercadolivre",
-   "produto": "Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth C",
-   "loja": "",
-   "preco": 52.35,
-   "precoDe": 114.9,
-   "precoComCupom": null,
-   "desconto": 54,
-   "cupom": "TODOSITE2709",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Xjhhwa",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-04 17:06:34"
   },
   {
    "id": "p19375",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-04 11:35:34"
-  },
-  {
-   "id": "p19986",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Asus B650m Ayw Wi-fi B650 Amd Am5 Ddr5 Matx Preto Cinza-escuro - R$ 809",
-   "loja": "",
-   "preco": 809.0,
-   "precoDe": 919.0,
-   "precoComCupom": 728.0,
-   "desconto": 12,
-   "cupom": "PROMOTECHCASA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1KwPRqB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_711855-MLA100039534581_122025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-04 11:31:15"
-  },
-  {
-   "id": "p15534",
-   "plataforma": "mercadolivre",
-   "produto": "Smart TVHisense FHD 40\" Polegadas 40A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa - R$ 1.328",
-   "loja": "",
-   "preco": 1328.0,
-   "precoDe": 2599.0,
-   "precoComCupom": 1235.0,
-   "desconto": 49,
-   "cupom": "6OMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2UUXhtd",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-04 11:29:42"
   }
  ]
 }
