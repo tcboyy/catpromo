@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-03 23:05:42",
+ "atualizado": "2026-12-03 23:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23045",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Gamer 8gb Ddr4 3200mhz Udimm Para Pc - R$ 510,47",
+   "loja": "",
+   "preco": 510.47,
+   "precoDe": 548.9,
+   "precoComCupom": 454.0,
+   "desconto": 7,
+   "cupom": "CONECTAMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1wKPsat",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-03 23:24:15"
+  },
+  {
+   "id": "p23044",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asrock B450m Steel Legend Amd Am4 Matx Ddr4 Preto - R$ 590,73",
+   "loja": "",
+   "preco": 590.73,
+   "precoDe": 759.0,
+   "precoComCupom": 543.0,
+   "desconto": 22,
+   "cupom": "CONECTAMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1tyLPfP",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_958412-MLB90196173852_082025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-03 23:12:44"
+  },
   {
    "id": "p19496",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_740969-MLB118013361521_092026-P.webp",
    "emoji": "📷",
    "visto": "2026-12-03 14:42:14"
-  },
-  {
-   "id": "p23017",
-   "plataforma": "mercadolivre",
-   "produto": "Controle sem fio DualSense Chroma Teal PS5 Sony CFI-ZCT1W cor verde - R$ 426,55",
-   "loja": "",
-   "preco": 426.55,
-   "precoDe": 549.9,
-   "precoComCupom": null,
-   "desconto": 22,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2rEk7dW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967644-MLA99968758165_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-03 14:40:26"
-  },
-  {
-   "id": "p15661",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.065",
-   "loja": "",
-   "preco": 1065.0,
-   "precoDe": 1225.0,
-   "precoComCupom": 980.0,
-   "desconto": 13,
-   "cupom": "CONECTAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2vo87Wp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-03 14:38:42"
   }
  ]
 }
