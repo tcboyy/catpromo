@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-05 12:36:42",
+ "atualizado": "2026-12-05 13:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6615",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer LG UltraGear 24”IPS Full HD 180Hz 1ms (GtG) NVIDIA G-SYNC AMD FreeSync HDR10 sRGB 99% HDMI DisplayPort, Preto- 24GS60F - R$ 89",
+   "loja": "",
+   "preco": 899.9,
+   "precoDe": 1199.0,
+   "precoComCupom": null,
+   "desconto": 25,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2L87j5P",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-05 13:04:26"
+  },
+  {
+   "id": "p15661",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.061",
+   "loja": "",
+   "preco": 1061.0,
+   "precoDe": 1249.0,
+   "precoComCupom": 976.0,
+   "desconto": 15,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2vo87Wp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-05 13:00:08"
+  },
+  {
+   "id": "p6438",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus Prime A520m-r Am4 Ddr4 M.2 Chipset A520 Hdmi Preto - R$ 422,81",
+   "loja": "",
+   "preco": 422.81,
+   "precoDe": 679.66,
+   "precoComCupom": 388.0,
+   "desconto": 38,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1iK7vtT",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_993698-MLA99471255500_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-05 12:46:09"
+  },
+  {
+   "id": "p15301",
+   "plataforma": "mercadolivre",
+   "produto": "SSD SanDisk SN3000 500GB WDS500G4G0E - Western Digital - R$ 639,89",
+   "loja": "",
+   "preco": 639.89,
+   "precoDe": null,
+   "precoComCupom": 588.0,
+   "desconto": null,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/119W87e",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-05 12:43:21"
+  },
   {
    "id": "p23108",
    "plataforma": "shopee",
@@ -483,22 +547,6 @@
    "visto": "2026-12-05 10:20:50"
   },
   {
-   "id": "p6615",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer LG UltraGear 24”IPS Full HD 180Hz 1ms (GtG) NVIDIA G-SYNC AMD FreeSync HDR10 sRGB 99% HDMI DisplayPort, Preto- 24GS60F - R$ 71",
-   "loja": "",
-   "preco": 718.1,
-   "precoDe": 1058.0,
-   "precoComCupom": null,
-   "desconto": 32,
-   "cupom": "CONECTAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2L87j5P",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 10:17:50"
-  },
-  {
    "id": "p15651",
    "plataforma": "mercadolivre",
    "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Red Girl - R$ 69,99",
@@ -513,22 +561,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_908667-MLA112780553692_062026-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-05 10:16:22"
-  },
-  {
-   "id": "p15661",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.061",
-   "loja": "",
-   "preco": 1061.0,
-   "precoDe": 1249.0,
-   "precoComCupom": 977.0,
-   "desconto": 15,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2vo87Wp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 10:14:40"
   },
   {
    "id": "p21516",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_869332-MLA112982637901_062026-P.webp",
    "emoji": "🔌",
    "visto": "2026-12-04 22:12:18"
-  },
-  {
-   "id": "p16331",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG FHD Home & Office 22”, 1ms (MBR), 120Hz (O/C), Modo leitura, Flicker Safe, HDMI, LG Switch, Black Stabilizer, Dynamic Action Sync",
-   "loja": "",
-   "preco": 359.91,
-   "precoDe": 639.9,
-   "precoComCupom": null,
-   "desconto": 44,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2rA1nkr",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_740315-MLA111037770979_042026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-04 22:00:18"
-  },
-  {
-   "id": "p15258",
-   "plataforma": "mercadolivre",
-   "produto": "Fone De Ouvido Gamer Headset Havit H2015d - R$ 126,39",
-   "loja": "",
-   "preco": 126.39,
-   "precoDe": 169.0,
-   "precoComCupom": null,
-   "desconto": 25,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/2GL5hgq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925886-MLA112213424652_062026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-04 21:46:45"
   }
  ]
 }
