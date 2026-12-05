@@ -1,9 +1,41 @@
 {
- "atualizado": "2026-12-05 16:35:42",
+ "atualizado": "2026-12-05 17:05:42",
  "janelaHoras": 24,
  "ofertas": [
   {
-   "id": "p6549",
+   "id": "p16011",
+   "plataforma": "mercadolivre",
+   "produto": "Celular Smartphone Realme C73 256gb 8gb Ram Dual Sim 120hz 6000mAh Verde - R$ 1.044",
+   "loja": "",
+   "preco": 1044.0,
+   "precoDe": 1699.0,
+   "precoComCupom": null,
+   "desconto": 39,
+   "cupom": "ULTIMACHANCE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1ABE48p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_999325-MLA102615422841_122025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-05 17:01:06"
+  },
+  {
+   "id": "p6611",
+   "plataforma": "mercadolivre",
+   "produto": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s - R$ 1.099",
+   "loja": "",
+   "preco": 1099.0,
+   "precoDe": null,
+   "precoComCupom": 1011.0,
+   "desconto": null,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2x5KqEW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-05 16:44:08"
+  },
+  {
+   "id": "p23116",
    "plataforma": "mercadolivre",
    "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 949,90",
    "loja": "",
@@ -16,7 +48,7 @@
    "url": "https://meli.la/1DTQKiz",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
    "emoji": "💾",
-   "visto": "2026-12-05 16:35:35"
+   "visto": "2026-12-05 16:35:58"
   },
   {
    "id": "p15724",
@@ -209,22 +241,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-05 15:02:34"
-  },
-  {
-   "id": "p6611",
-   "plataforma": "mercadolivre",
-   "produto": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s - R$ 1.099",
-   "loja": "",
-   "preco": 1099.0,
-   "precoDe": null,
-   "precoComCupom": 1012.0,
-   "desconto": null,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2x5KqEW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-05 15:02:30"
   },
   {
    "id": "p23114",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_679831-MLA115961491550_092026-P.webp",
    "emoji": "📱",
    "visto": "2026-12-05 09:31:41"
-  },
-  {
-   "id": "p21611",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Gigabyte B550m Aorus Elite, Ddr4, Amd Am4 Preto - R$ 691,42",
-   "loja": "",
-   "preco": 691.42,
-   "precoDe": 2099.0,
-   "precoComCupom": 636.0,
-   "desconto": 67,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/33oc125",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_802354-MLB116335652232_092026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 09:30:30"
   }
  ]
 }
