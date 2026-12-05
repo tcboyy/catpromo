@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-04 23:05:42",
+ "atualizado": "2026-12-04 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23095",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Python Fly B07 Cinza Com Suporte Lombar - R$ 414,13",
+   "loja": "",
+   "preco": 414.13,
+   "precoDe": 699.0,
+   "precoComCupom": 374.0,
+   "desconto": 41,
+   "cupom": "6OMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1HTfJyp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_655101-MLA114169346640_082026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-04 23:25:26"
+  },
+  {
+   "id": "p23094",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível - R$ 130,47",
+   "loja": "",
+   "preco": 130.47,
+   "precoDe": 209.0,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Dqv1ef",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-04 23:13:16"
+  },
   {
    "id": "p16112",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_685096-MLA119647913390_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-04 15:20:25"
-  },
-  {
-   "id": "p19290",
-   "plataforma": "mercadolivre",
-   "produto": "Mousepad Gamer Antiderrapante 80x30cm Jogos Dragão Chinês - R$ 23,18",
-   "loja": "",
-   "preco": 23.18,
-   "precoDe": 59.9,
-   "precoComCupom": null,
-   "desconto": 61,
-   "cupom": "SEMPREML",
-   "cupomTexto": "",
-   "url": "https://meli.la/1EbgR3o",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820496-MLB94542866797_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-04 15:16:20"
-  },
-  {
-   "id": "p6617",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto - R$ 629,39",
-   "loja": "",
-   "preco": 629.39,
-   "precoDe": 1299.0,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "CASAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/27VkGvq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-04 15:11:14"
   }
  ]
 }
