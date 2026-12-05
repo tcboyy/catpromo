@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-05 19:05:41",
+ "atualizado": "2026-12-05 19:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19785",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd 1tb Western Digital Green Sn350 Nvme, Gen3, M.2 2280 Azul - R$ 973,69",
+   "loja": "",
+   "preco": 973.69,
+   "precoDe": 1106.0,
+   "precoComCupom": 896.0,
+   "desconto": 12,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KPvuaL",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-05 19:30:33"
+  },
+  {
+   "id": "p23121",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Gamer Redragon 60% Branco Amarelo Switch Brown LED Idioma Português Brasil - R$ 158,81",
+   "loja": "",
+   "preco": 158.81,
+   "precoDe": 227.36,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2eZKiFh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712935-MLU72750081050_112023-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-05 19:30:06"
+  },
+  {
+   "id": "p23120",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 363,31",
+   "loja": "",
+   "preco": 363.31,
+   "precoDe": 569.9,
+   "precoComCupom": null,
+   "desconto": 36,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2G8USia",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-05 19:15:28"
+  },
   {
    "id": "p19277",
    "plataforma": "mercadolivre",
@@ -787,22 +835,6 @@
    "visto": "2026-12-05 12:30:13"
   },
   {
-   "id": "p6414",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 359,99",
-   "loja": "",
-   "preco": 359.99,
-   "precoDe": 449.9,
-   "precoComCupom": 288.0,
-   "desconto": 20,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2G8USia",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 12:18:11"
-  },
-  {
    "id": "p23106",
    "plataforma": "mercadolivre",
    "produto": "Processador Amd Ryzen 5 5500 3.6ghz 4.2ghz Max Turbo - R$ 584,10",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_632896-MLB121384761157_112026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-05 10:00:06"
-  },
-  {
-   "id": "p15722",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte",
-   "loja": "",
-   "preco": 439.9,
-   "precoDe": 799.9,
-   "precoComCupom": 399.0,
-   "desconto": 45,
-   "cupom": "MELI2E",
-   "cupomTexto": "",
-   "url": "https://meli.la/2DzYKvf",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-05 09:59:22"
-  },
-  {
-   "id": "p23101",
-   "plataforma": "mercadolivre",
-   "produto": "Smart Tv 43 Philips Full Hd Led Titan Os Preto Bivolt - R$ 1.503",
-   "loja": "",
-   "preco": 1503.0,
-   "precoDe": 1850.0,
-   "precoComCupom": 1413.0,
-   "desconto": 19,
-   "cupom": "VOLTAAQUI25",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Vi7EuU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642796-MLB115645907100_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 09:56:18"
   }
  ]
 }
