@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-05 00:35:42",
+ "atualizado": "2026-12-05 01:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15270",
+   "plataforma": "mercadolivre",
+   "produto": "Fone de Ouvido Bluetooth Dapon H02D, Bluetooth 5.1, Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fon",
+   "loja": "",
+   "preco": 71.01,
+   "precoDe": 149.0,
+   "precoComCupom": null,
+   "desconto": 52,
+   "cupom": "FULL2509",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Cysy1X",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-05 00:57:30"
+  },
   {
    "id": "p23014",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-04 15:56:21"
-  },
-  {
-   "id": "p23066",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4 - R$ 1.130",
-   "loja": "",
-   "preco": 1130.0,
-   "precoDe": 1932.0,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "MELIQJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/13dS6US",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-04 15:50:41"
   }
  ]
 }
