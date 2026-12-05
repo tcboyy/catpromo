@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-05 14:05:42",
+ "atualizado": "2026-12-05 14:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19277",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 989,90",
+   "loja": "",
+   "preco": 989.9,
+   "precoDe": 1199.0,
+   "precoComCupom": 910.0,
+   "desconto": 17,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/11ppCR2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-05 14:29:07"
+  },
+  {
+   "id": "p20471",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor 21.4 Acer 100hz Led Mk221q Bi - R$ 447,98",
+   "loja": "",
+   "preco": 447.98,
+   "precoDe": 699.98,
+   "precoComCupom": 412.0,
+   "desconto": 36,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1dZihbd",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_826608-MLA106672479893_022026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-05 14:14:08"
+  },
   {
    "id": "p23113",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-muc71766m39f14",
    "emoji": "🎮",
    "visto": "2026-12-05 00:03:25"
-  },
-  {
-   "id": "p6458",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 165 Hz 1ms Ultrawide Preto - R$ 1.683",
-   "loja": "",
-   "preco": 1683.0,
-   "precoDe": 2999.0,
-   "precoComCupom": null,
-   "desconto": 44,
-   "cupom": "SITETODO2511",
-   "cupomTexto": "",
-   "url": "https://meli.la/2pQ99XY",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929605-MLA99901220681_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-04 23:51:46"
-  },
-  {
-   "id": "p20725",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Mousepad - Onda Degradê - R$ 69,90",
-   "loja": "",
-   "preco": 69.9,
-   "precoDe": 99.9,
-   "precoComCupom": 62.0,
-   "desconto": 30,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2qTwkAm",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_816699-MLA97463289171_112025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-04 23:36:15"
   }
  ]
 }
