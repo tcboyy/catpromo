@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-05 01:05:42",
+ "atualizado": "2026-12-05 08:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19809",
+   "plataforma": "mercadolivre",
+   "produto": "Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular - R$ 58,46",
+   "loja": "",
+   "preco": 58.46,
+   "precoDe": 79.0,
+   "precoComCupom": null,
+   "desconto": 26,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2T7yzt1",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704435-MLB117685120160_102026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-05 07:57:15"
+  },
   {
    "id": "p15270",
    "plataforma": "mercadolivre",
@@ -97,22 +113,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929605-MLA99901220681_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-04 23:51:46"
-  },
-  {
-   "id": "p19809",
-   "plataforma": "mercadolivre",
-   "produto": "Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular - R$ 58,46",
-   "loja": "",
-   "preco": 58.46,
-   "precoDe": 79.0,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2T7yzt1",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704435-MLB117685120160_102026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-04 23:47:16"
   },
   {
    "id": "p20725",
