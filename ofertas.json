@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-04 21:05:42",
+ "atualizado": "2026-12-04 21:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23089",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Odyssey G40 27\", 240 Hz, 1ms, ajuste de altura, Gsync, Freesync,HDMI, DP, FHD, Preto - R$ 975,57",
+   "loja": "",
+   "preco": 975.57,
+   "precoDe": 1819.0,
+   "precoComCupom": null,
+   "desconto": 46,
+   "cupom": "INOVATECHML",
+   "cupomTexto": "",
+   "url": "https://meli.la/2nUGfEU",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953794-MLA121685511273_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-04 21:31:40"
+  },
+  {
+   "id": "p21526",
+   "plataforma": "mercadolivre",
+   "produto": "Mochila para Notebook Feminina Expansível de 25L a 40L, com USB e Impermeável - R$ 68,66",
+   "loja": "",
+   "preco": 68.66,
+   "precoDe": 268.0,
+   "precoComCupom": null,
+   "desconto": 74,
+   "cupom": "OFERTANOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1PX5aqS",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_735472-MLA113420778066_072026-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-04 21:24:48"
+  },
+  {
+   "id": "p23088",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 566,58",
+   "loja": "",
+   "preco": 566.58,
+   "precoDe": 1389.0,
+   "precoComCupom": null,
+   "desconto": 59,
+   "cupom": "MELIMAIS274G",
+   "cupomTexto": "",
+   "url": "https://meli.la/2xDghU6",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-04 21:20:40"
+  },
+  {
+   "id": "p20489",
+   "plataforma": "mercadolivre",
+   "produto": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby Audio Wi-Fi HDR10 - R$ 2.649",
+   "loja": "",
+   "preco": 2649.0,
+   "precoDe": 4999.0,
+   "precoComCupom": null,
+   "desconto": 47,
+   "cupom": "MELIMAIS250",
+   "cupomTexto": "",
+   "url": "https://meli.la/2DpC2Bd",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-04 21:11:16"
+  },
   {
    "id": "p23087",
    "plataforma": "mercadolivre",
@@ -1107,22 +1171,6 @@
    "visto": "2026-12-04 14:29:14"
   },
   {
-   "id": "p20272",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 566,58",
-   "loja": "",
-   "preco": 566.58,
-   "precoDe": 1389.0,
-   "precoComCupom": null,
-   "desconto": 59,
-   "cupom": "MELIMAIS274G",
-   "cupomTexto": "",
-   "url": "https://meli.la/2xDghU6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-04 14:23:24"
-  },
-  {
    "id": "p23064",
    "plataforma": "shopee",
    "produto": "Memória RAM Fury preto 8GB 1 HyperX HX424C15FB/8 UDIMM",
@@ -1219,22 +1267,6 @@
    "visto": "2026-12-04 13:41:18"
   },
   {
-   "id": "p15428",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G40 27\", 240 Hz, 1ms, ajuste de altura, Gsync, Freesync,HDMI, DP, FHD, Preto - R$ 975,57",
-   "loja": "",
-   "preco": 975.57,
-   "precoDe": 1819.0,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "INOVATECHML",
-   "cupomTexto": "",
-   "url": "https://meli.la/2nUGfEU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953794-MLA121685511273_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-04 13:30:52"
-  },
-  {
    "id": "p15270",
    "plataforma": "mercadolivre",
    "produto": "Fone de Ouvido Bluetooth Dapon H02D, Bluetooth 5.1, Modo Sem Fio e P2 3,5mm, Dobrável, Almofadas Macias,Microfone Integrado, Controle no Fon",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-04 13:24:06"
-  },
-  {
-   "id": "p21855",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte Msi Mag Bn65a, 650w, 80 Plus Bronze - R$ 279,99",
-   "loja": "",
-   "preco": 279.99,
-   "precoDe": 311.1,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "BLACKMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/32r2vSV",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_782267-MLB122125985265_112026-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-04 13:20:16"
-  },
-  {
-   "id": "p15661",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.350",
-   "loja": "",
-   "preco": 1350.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "PROMOTECHCASA",
-   "cupomTexto": "",
-   "url": "https://meli.la/2vo87Wp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-04 13:11:17"
   }
  ]
 }
