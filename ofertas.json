@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-05 18:36:41",
+ "atualizado": "2026-12-05 19:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19277",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 989,90",
+   "loja": "",
+   "preco": 989.9,
+   "precoDe": 1199.0,
+   "precoComCupom": 910.0,
+   "desconto": 17,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/11ppCR2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-05 19:00:06"
+  },
+  {
+   "id": "p19748",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte",
+   "loja": "",
+   "preco": 439.9,
+   "precoDe": 799.9,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "1XMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2UYYbJa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-05 18:53:31"
+  },
+  {
+   "id": "p15227",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra G500 NR-17 Luvinco Cor Cinza Com Suporte Lombar Estofado Mesh - R$ 529,90",
+   "loja": "",
+   "preco": 529.9,
+   "precoDe": 705.77,
+   "precoComCupom": null,
+   "desconto": 25,
+   "cupom": "MELICE8",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nFUmcu",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980291-MLA97021306639_112025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-05 18:44:06"
+  },
   {
    "id": "p6692",
    "plataforma": "mercadolivre",
@@ -225,22 +273,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_892824-MLB122833660119_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-05 16:28:07"
-  },
-  {
-   "id": "p19277",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 989,90",
-   "loja": "",
-   "preco": 989.9,
-   "precoDe": 1199.0,
-   "precoComCupom": 910.0,
-   "desconto": 17,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/11ppCR2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 16:16:43"
   },
   {
    "id": "p20467",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_642796-MLB115645907100_092026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-05 09:56:18"
-  },
-  {
-   "id": "p22251",
-   "plataforma": "mercadolivre",
-   "produto": "Ar Condicionado Inverter 12k Hisense Eco Plus Ii Frio 220v Branco 220v - R$ 1.829",
-   "loja": "",
-   "preco": 1829.0,
-   "precoDe": 2377.0,
-   "precoComCupom": 1737.0,
-   "desconto": 23,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/27T5GuA",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_901710-MLB119355699687_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 09:53:05"
-  },
-  {
-   "id": "p22344",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer Curvo ASUS TUF 34\", WQHD, 250Hz, 0.5ms, Fast VA, FreeSync Premium, Altura Ajustável, Preto - VG34WQML5A",
-   "loja": "Kabum",
-   "preco": 1859.99,
-   "precoDe": 2113.63,
-   "precoComCupom": 1625.0,
-   "desconto": 12,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/6q2lKclwkj",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ah-mu41v1w598g466",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 09:50:40"
   }
  ]
 }
