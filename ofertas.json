@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-05 17:35:42",
+ "atualizado": "2026-12-05 18:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23119",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer LG Ultragear 25g523b 25 Pol 200hz Full Hd Preto Bivolt - R$ 740,05",
+   "loja": "",
+   "preco": 740.05,
+   "precoDe": null,
+   "precoComCupom": 680.0,
+   "desconto": null,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1BDjHMe",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_848417-MLB121741229663_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-05 17:59:31"
+  },
+  {
+   "id": "p20670",
+   "plataforma": "mercadolivre",
+   "produto": "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 101,21",
+   "loja": "",
+   "preco": 101.21,
+   "precoDe": 349.0,
+   "precoComCupom": 86.0,
+   "desconto": 71,
+   "cupom": "CYBERMODA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1MPtVHJ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709215-MLB113318768262_072026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-05 17:46:09"
+  },
   {
    "id": "p19543",
    "plataforma": "mercadolivre",
@@ -963,22 +995,6 @@
    "visto": "2026-12-05 10:43:06"
   },
   {
-   "id": "p22877",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer LG Ultragear 25g523b 25 Pol 200hz Full Hd Preto Bivolt - R$ 740,05",
-   "loja": "",
-   "preco": 740.05,
-   "precoDe": null,
-   "precoComCupom": 680.0,
-   "desconto": null,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1BDjHMe",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_848417-MLB121741229663_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 10:37:52"
-  },
-  {
    "id": "p15428",
    "plataforma": "mercadolivre",
    "produto": "Monitor Gamer Samsung Odyssey G40 27\", 240 Hz, 1ms, ajuste de altura, Gsync, Freesync,HDMI, DP, FHD, Preto - R$ 975,57",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-05 09:40:07"
-  },
-  {
-   "id": "p22861",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 661,60",
-   "loja": "",
-   "preco": 661.6,
-   "precoDe": 950.39,
-   "precoComCupom": 608.0,
-   "desconto": 30,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XaXNsw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 09:38:07"
   }
  ]
 }
