@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-05 22:05:42",
+ "atualizado": "2026-12-05 22:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23064",
+   "plataforma": "shopee",
+   "produto": "Memória RAM Fury preto 8GB 1 HyperX HX424C15FB/8 UDIMM",
+   "loja": "KEYNES IMPORT",
+   "preco": 369.0,
+   "precoDe": 380.41,
+   "precoComCupom": null,
+   "desconto": 3,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/3qPBfwzlA7",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu3-ml51964t998me4",
+   "emoji": "💾",
+   "visto": "2026-12-05 22:28:08"
+  },
+  {
+   "id": "p22051",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% Tela Tft Preto Estrelado Português Brasil - R$ 294,88",
+   "loja": "",
+   "preco": 294.88,
+   "precoDe": 388.0,
+   "precoComCupom": 271.0,
+   "desconto": 24,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1EGyh9M",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957382-MLB111382086944_052026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-05 22:20:17"
+  },
   {
    "id": "p23123",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_784663-MLA117801956087_092026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-05 11:00:36"
-  },
-  {
-   "id": "p6690",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G5, 32 ,qhd, 165hz,1ms,hdmi,dp Preto - R$ 1.066",
-   "loja": "",
-   "preco": 1066.0,
-   "precoDe": 1699.0,
-   "precoComCupom": 927.0,
-   "desconto": 37,
-   "cupom": "UPGRADEHOME",
-   "cupomTexto": "",
-   "url": "https://meli.la/2t9uft3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 11:00:07"
-  },
-  {
-   "id": "p6566",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mae Gigabyte B550m Aorus Elite Am4 Ddr4 Hdmi M-atx Cor Preto - R$ 859,98",
-   "loja": "",
-   "preco": 859.98,
-   "precoDe": null,
-   "precoComCupom": 691.0,
-   "desconto": null,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2UDUtEP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_846714-MLA99464080574_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 10:49:03"
   }
  ]
 }
