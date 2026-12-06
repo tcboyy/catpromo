@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-06 01:05:41",
+ "atualizado": "2026-12-06 02:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23135",
+   "plataforma": "shopee",
+   "produto": "Placa-Mãe ASRock B650M PG Lightning, Ryzen AM5 B650, Micro ATX , DDR5 - 90-MXBMV0-A0UAYZ",
+   "loja": "Kabum",
+   "preco": 976.66,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/2gDGfobGql",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc5uosfvtvmdf",
+   "emoji": "📦",
+   "visto": "2026-12-06 02:14:39"
+  },
+  {
+   "id": "p23131",
+   "plataforma": "shopee",
+   "produto": "Smart TV 4K UHD Hisense 100 Polegadas Qled Vidaa 100Q7QG",
+   "loja": "Zema Oficial",
+   "preco": 16334.9,
+   "precoDe": 17755.33,
+   "precoComCupom": null,
+   "desconto": 8,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/9fN10UxT08",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7req4-mdul449wdws342",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 02:12:01"
+  },
   {
    "id": "p22979",
    "plataforma": "shopee",
@@ -16,7 +48,7 @@
    "url": "https://s.shopee.com.br/AKchh7ODzk",
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mw0py6wrgefc06",
    "emoji": "🖥️",
-   "visto": "2026-12-06 00:35:50"
+   "visto": "2026-12-06 02:09:58"
   },
   {
    "id": "p23063",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7qtrb4a10zmfa",
    "emoji": "📦",
    "visto": "2026-12-05 12:33:55"
-  },
-  {
-   "id": "p23107",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Ergonômica De Escritorio Giratoria Suporte Lombar Branco Malha - R$ 449,04",
-   "loja": "",
-   "preco": 449.04,
-   "precoDe": 499.0,
-   "precoComCupom": 409.0,
-   "desconto": 10,
-   "cupom": "MELI2E",
-   "cupomTexto": "",
-   "url": "https://meli.la/1r43Wc5",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860512-MLB117639923831_092026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-05 12:30:42"
-  },
-  {
-   "id": "p20345",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram Puskill Para Pc Ddr4 16gb 3200 Mhz Preto Amd Intel Computador Desktop - Psk-d4d16m3200b-16gb - R$ 959,54",
-   "loja": "",
-   "preco": 959.54,
-   "precoDe": 1149.0,
-   "precoComCupom": 882.0,
-   "desconto": 16,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1dUdzk6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_730016-MLA116943934726_092026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-05 12:30:13"
   }
  ]
 }
