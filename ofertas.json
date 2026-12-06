@@ -1,22 +1,54 @@
 {
- "atualizado": "2026-12-06 15:06:42",
+ "atualizado": "2026-12-06 15:36:42",
  "janelaHoras": 24,
  "ofertas": [
   {
-   "id": "p21487",
+   "id": "p15784",
    "plataforma": "mercadolivre",
-   "produto": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Azul Marinho - R$ 599",
+   "produto": "Monitor Gamer Samsung 27\" FHD,120 Hz, HDMI, Preto, S3 - R$ 649,46",
    "loja": "",
-   "preco": 599.0,
-   "precoDe": 1299.0,
-   "precoComCupom": null,
-   "desconto": 54,
-   "cupom": "FAVORITO",
+   "preco": 649.46,
+   "precoDe": 1099.0,
+   "precoComCupom": 597.0,
+   "desconto": 41,
+   "cupom": "PROMOTECH",
    "cupomTexto": "",
-   "url": "https://meli.la/31ZVdg4",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879828-MLA116321124714_092026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-06 15:01:57"
+   "url": "https://meli.la/1K13i9c",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_942580-MLA121686673285_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 15:31:15"
+  },
+  {
+   "id": "p19785",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd 1tb Western Digital Green Sn350 Nvme, Gen3, M.2 2280 Azul - R$ 1.157",
+   "loja": "",
+   "preco": 1157.0,
+   "precoDe": null,
+   "precoComCupom": 1064.0,
+   "desconto": null,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KPvuaL",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-06 15:22:00"
+  },
+  {
+   "id": "p23146",
+   "plataforma": "mercadolivre",
+   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 269,10",
+   "loja": "",
+   "preco": 269.1,
+   "precoDe": 489.66,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "CASAMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CyAnr2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-06 15:17:37"
   },
   {
    "id": "p21955",
@@ -32,7 +64,23 @@
    "url": "https://meli.la/1HbLmku",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_675745-MLA111332756891_052026-P.webp",
    "emoji": "📱",
-   "visto": "2026-12-06 14:56:05"
+   "visto": "2026-12-06 15:10:38"
+  },
+  {
+   "id": "p21487",
+   "plataforma": "mercadolivre",
+   "produto": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Azul Marinho - R$ 599",
+   "loja": "",
+   "preco": 599.0,
+   "precoDe": 1299.0,
+   "precoComCupom": null,
+   "desconto": 54,
+   "cupom": "FAVORITO",
+   "cupomTexto": "",
+   "url": "https://meli.la/31ZVdg4",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879828-MLA116321124714_092026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-06 15:01:57"
   },
   {
    "id": "p15887",
@@ -947,22 +995,6 @@
    "visto": "2026-12-06 09:16:39"
   },
   {
-   "id": "p15470",
-   "plataforma": "mercadolivre",
-   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 269,10",
-   "loja": "",
-   "preco": 269.1,
-   "precoDe": 489.66,
-   "precoComCupom": null,
-   "desconto": 45,
-   "cupom": "CASAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CyAnr2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-06 09:00:16"
-  },
-  {
    "id": "p21043",
    "plataforma": "mercadolivre",
    "produto": "Mouse Gamer Delux M800 Mini Sem Fio Paw3311 48g Vermelho - R$ 164,45",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_666806-MLA95495408288_102025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-05 23:06:29"
-  },
-  {
-   "id": "p23125",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram Xpg Spectrix D35g 16gb Ddr4 3200mhz Rgb - R$ 1.405",
-   "loja": "",
-   "preco": 1405.0,
-   "precoDe": 1668.0,
-   "precoComCupom": 1305.0,
-   "desconto": 16,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XU8Ccw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_681399-MLA109768502347_032026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-05 23:00:21"
-  },
-  {
-   "id": "p19886",
-   "plataforma": "shopee",
-   "produto": "Mousepad Gamer P/ Desktop Estampa Mapa Mundi 70X35CM Preto",
-   "loja": "MousePadStore",
-   "preco": 24.99,
-   "precoDe": 41.65,
-   "precoComCupom": null,
-   "desconto": 40,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/1152SYtypz",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
-   "emoji": "🖱️",
-   "visto": "2026-12-05 22:48:01"
   }
  ]
 }
