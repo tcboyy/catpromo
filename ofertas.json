@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-05 23:05:42",
+ "atualizado": "2026-12-05 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23127",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 461,01",
+   "loja": "",
+   "preco": 461.01,
+   "precoDe": 906.53,
+   "precoComCupom": 421.0,
+   "desconto": 49,
+   "cupom": "MELI2E",
+   "cupomTexto": "",
+   "url": "https://meli.la/1ZDMAXC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-05 23:20:53"
+  },
+  {
+   "id": "p23126",
+   "plataforma": "mercadolivre",
+   "produto": "Apple iPhone 15 (128 GB) - Verde - R$ 3.899",
+   "loja": "",
+   "preco": 3899.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Z9bQAQ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_666806-MLA95495408288_102025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-05 23:06:29"
+  },
   {
    "id": "p23125",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_682821-MLA101424826295_122025-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-05 11:29:06"
-  },
-  {
-   "id": "p19806",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer 27\" Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisio",
-   "loja": "",
-   "preco": 636.65,
-   "precoDe": 749.0,
-   "precoComCupom": 585.0,
-   "desconto": 15,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1dvDc4k",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774819-MLA118112177575_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 11:17:36"
-  },
-  {
-   "id": "p6686",
-   "plataforma": "mercadolivre",
-   "produto": "Filtro de Linha Clamper iClamper Energia 5 Tomadas, com DPS e Proteção contra Raios e Surtos Elétricos - R$ 88,34",
-   "loja": "",
-   "preco": 88.34,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2V398QN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_670747-MLA100186033229_122025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 11:17:11"
   }
  ]
 }
