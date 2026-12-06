@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-06 02:35:42",
+ "atualizado": "2026-12-06 07:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15563",
+   "plataforma": "mercadolivre",
+   "produto": "Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Branco 127/220v - R$ 165,51",
+   "loja": "",
+   "preco": 165.51,
+   "precoDe": 349.9,
+   "precoComCupom": 148.0,
+   "desconto": 53,
+   "cupom": "MELINAFINAL",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qKJoKH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828936-MLB88748640584_082025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-06 07:17:48"
+  },
   {
    "id": "p23135",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mvfasm3wc2khb3",
    "emoji": "💾",
    "visto": "2026-12-05 12:34:25"
-  },
-  {
-   "id": "p19276",
-   "plataforma": "shopee",
-   "produto": "Kit Upgrade Gamer, Processador AMD Ryzen 5 5500F, A520M, 16GB DDR4",
-   "loja": "Pichau",
-   "preco": 1700.91,
-   "precoDe": 2298.53,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/4LLTkVzHQ4",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7qtrb4a10zmfa",
-   "emoji": "📦",
-   "visto": "2026-12-05 12:33:55"
   }
  ]
 }
