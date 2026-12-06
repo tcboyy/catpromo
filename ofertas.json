@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-06 16:05:42",
+ "atualizado": "2026-12-06 16:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23149",
+   "plataforma": "mercadolivre",
+   "produto": "Memória RAM CryoStorm Core S3200 8GB DDR4 3200MHz CL19 Desktop Preto - R$ 499,99",
+   "loja": "",
+   "preco": 499.99,
+   "precoDe": 788.46,
+   "precoComCupom": 459.0,
+   "desconto": 37,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Zzbxpa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685563-MLA120883122904_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-06 16:29:13"
+  },
+  {
+   "id": "p22975",
+   "plataforma": "mercadolivre",
+   "produto": "Parafusadeira/furadeira 2 Baterias 12v Bivolt Lith - R$ 99,90",
+   "loja": "",
+   "preco": 99.9,
+   "precoDe": 395.99,
+   "precoComCupom": null,
+   "desconto": 75,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2E989gq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-06 16:22:02"
+  },
+  {
+   "id": "p6597",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4 - R$ 1.167",
+   "loja": "",
+   "preco": 1167.0,
+   "precoDe": 1669.0,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "MELIQJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/13dS6US",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-06 16:15:32"
+  },
   {
    "id": "p22861",
    "plataforma": "mercadolivre",
@@ -16,7 +64,7 @@
    "url": "https://meli.la/1XaXNsw",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
    "emoji": "🖥️",
-   "visto": "2026-12-06 16:00:13"
+   "visto": "2026-12-06 16:06:26"
   },
   {
    "id": "p19543",
@@ -1233,54 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_757244-MLA113983369788_072026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-06 00:15:35"
-  },
-  {
-   "id": "p21872",
-   "plataforma": "mercadolivre",
-   "produto": "Invincible Vs Ps5 Midia Fisica - R$ 249,97",
-   "loja": "",
-   "preco": 249.97,
-   "precoDe": 360.62,
-   "precoComCupom": null,
-   "desconto": 31,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2LyDCbe",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_758708-MLA107984310536_032026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-06 00:15:33"
-  },
-  {
-   "id": "p21870",
-   "plataforma": "mercadolivre",
-   "produto": "Saros Ps5 Br Midia Fisica - R$ 199,97",
-   "loja": "",
-   "preco": 199.97,
-   "precoDe": 480.88,
-   "precoComCupom": null,
-   "desconto": 58,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2RrPiiq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_603281-MLB120478558351_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-06 00:15:32"
-  },
-  {
-   "id": "p15291",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60% - R$ 170,52",
-   "loja": "",
-   "preco": 170.52,
-   "precoDe": 400.0,
-   "precoComCupom": null,
-   "desconto": 57,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2yUdHmK",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-06 00:10:56"
   }
  ]
 }
