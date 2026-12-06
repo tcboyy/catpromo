@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-06 12:35:42",
+ "atualizado": "2026-12-06 13:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20697",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16 - R$ 1.083",
+   "loja": "",
+   "preco": 1083.0,
+   "precoDe": 1873.0,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "PROMOTECHCASA",
+   "cupomTexto": "",
+   "url": "https://meli.la/26zMKpn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 13:00:45"
+  },
+  {
+   "id": "p6414",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 359,99",
+   "loja": "",
+   "preco": 359.99,
+   "precoDe": 449.9,
+   "precoComCupom": 331.0,
+   "desconto": 20,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2G8USia",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 12:45:59"
+  },
+  {
+   "id": "p6549",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 949,90",
+   "loja": "",
+   "preco": 949.9,
+   "precoDe": 999.89,
+   "precoComCupom": 873.0,
+   "desconto": 5,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DTQKiz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-06 12:45:15"
+  },
+  {
+   "id": "p23141",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Gamer Preta Encosto Reclinável Ergometrica Ajustavel Cor Preto Material Do Estofamento Couro - R$ 372,09",
+   "loja": "",
+   "preco": 372.09,
+   "precoDe": 516.8,
+   "precoComCupom": 342.0,
+   "desconto": 28,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Uiivq2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794435-MLA114257274862_082026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-06 12:43:03"
+  },
   {
    "id": "p6553",
    "plataforma": "mercadolivre",
@@ -561,22 +625,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_605050-MLA114688410424_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-06 09:16:39"
-  },
-  {
-   "id": "p6549",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 949,90",
-   "loja": "",
-   "preco": 949.9,
-   "precoDe": 999.89,
-   "precoComCupom": 874.0,
-   "desconto": 5,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1DTQKiz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-06 09:12:12"
   },
   {
    "id": "p15470",
@@ -1203,22 +1251,6 @@
    "visto": "2026-12-05 19:30:06"
   },
   {
-   "id": "p23120",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 363,31",
-   "loja": "",
-   "preco": 363.31,
-   "precoDe": 569.9,
-   "precoComCupom": null,
-   "desconto": 36,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2G8USia",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-05 19:15:28"
-  },
-  {
    "id": "p19277",
    "plataforma": "mercadolivre",
    "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 989,90",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-05 18:53:31"
-  },
-  {
-   "id": "p15227",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra G500 NR-17 Luvinco Cor Cinza Com Suporte Lombar Estofado Mesh - R$ 529,90",
-   "loja": "",
-   "preco": 529.9,
-   "precoDe": 705.77,
-   "precoComCupom": null,
-   "desconto": 25,
-   "cupom": "MELICE8",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nFUmcu",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980291-MLA97021306639_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-05 18:44:06"
-  },
-  {
-   "id": "p6692",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4 - R$ 597,90",
-   "loja": "",
-   "preco": 597.9,
-   "precoDe": 999.0,
-   "precoComCupom": null,
-   "desconto": 40,
-   "cupom": "CONECTAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/15Wgjyk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 18:33:33"
   }
  ]
 }
