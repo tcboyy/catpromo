@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-06 08:05:41",
+ "atualizado": "2026-12-06 08:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21043",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Delux M800 Mini Sem Fio Paw3311 48g Vermelho - R$ 164,45",
+   "loja": "",
+   "preco": 164.45,
+   "precoDe": 299.0,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "BORTODEZ",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Ersjwh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_671883-MLA116752440799_082026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-06 08:30:31"
+  },
+  {
+   "id": "p23137",
+   "plataforma": "shopee",
+   "produto": "Smart TV HQ 43\" Full HD tela sem bordas Android 11 design Slim HQS43NKHM",
+   "loja": "Belmicro Oficial",
+   "preco": 1313.12,
+   "precoDe": 1526.88,
+   "precoComCupom": null,
+   "desconto": 14,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/9zzpflwAiJ",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasx-mb430qhs6wdya6",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 08:15:09"
+  },
   {
    "id": "p23136",
    "plataforma": "mercadolivre",
@@ -97,22 +129,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mpw95s979m9veb",
    "emoji": "💾",
    "visto": "2026-12-06 00:31:40"
-  },
-  {
-   "id": "p23096",
-   "plataforma": "shopee",
-   "produto": "Smart TV HQ 43\" Full HD tela sem bordas Android 11 design Slim HQS43NKHM",
-   "loja": "Belmicro Oficial",
-   "preco": 1313.12,
-   "precoDe": 1526.88,
-   "precoComCupom": null,
-   "desconto": 14,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/9zzpflwAiJ",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasx-mb430qhs6wdya6",
-   "emoji": "🖥️",
-   "visto": "2026-12-06 00:28:02"
   },
   {
    "id": "p20390",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_993698-MLA99471255500_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-05 12:46:09"
-  },
-  {
-   "id": "p15301",
-   "plataforma": "mercadolivre",
-   "produto": "SSD SanDisk SN3000 500GB WDS500G4G0E - Western Digital - R$ 639,89",
-   "loja": "",
-   "preco": 639.89,
-   "precoDe": null,
-   "precoComCupom": 588.0,
-   "desconto": null,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/119W87e",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-05 12:43:21"
   }
  ]
 }
