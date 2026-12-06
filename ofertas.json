@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-06 08:35:41",
+ "atualizado": "2026-12-06 09:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15470",
+   "plataforma": "mercadolivre",
+   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 269,10",
+   "loja": "",
+   "preco": 269.1,
+   "precoDe": 489.66,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "CASAMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CyAnr2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-06 09:00:16"
+  },
   {
    "id": "p21043",
    "plataforma": "mercadolivre",
@@ -593,22 +609,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_799296-MLA99423243546_112025-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-05 20:01:06"
-  },
-  {
-   "id": "p15470",
-   "plataforma": "mercadolivre",
-   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 269,10",
-   "loja": "",
-   "preco": 269.1,
-   "precoDe": 489.66,
-   "precoComCupom": null,
-   "desconto": 45,
-   "cupom": "CASAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CyAnr2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-05 19:57:20"
   },
   {
    "id": "p6666",
