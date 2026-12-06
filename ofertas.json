@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-06 07:35:41",
+ "atualizado": "2026-12-06 08:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23136",
+   "plataforma": "mercadolivre",
+   "produto": "Carregador Turbo Para iPhone Modelos Compatíveis 6 7 8 X Xr 11 12 13 14 Cabo Reforçado Alta Qualidade Personalized View - R$ 19,99",
+   "loja": "",
+   "preco": 19.99,
+   "precoDe": 59.99,
+   "precoComCupom": null,
+   "desconto": 67,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1ZKUxd1",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_862309-MLA113300750227_062026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-06 07:48:00"
+  },
   {
    "id": "p15563",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-05 12:43:21"
-  },
-  {
-   "id": "p23108",
-   "plataforma": "shopee",
-   "produto": "SSD M.2 1TB NVME PCI NV3 DNV3S/1000G Kingston",
-   "loja": "Level UP Store_",
-   "preco": 999.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/5qAHXJ1Yor",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mvfasm3wc2khb3",
-   "emoji": "💾",
-   "visto": "2026-12-05 12:34:25"
   }
  ]
 }
