@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-05 21:05:41",
+ "atualizado": "2026-12-05 21:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6549",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 949,90",
+   "loja": "",
+   "preco": 949.9,
+   "precoDe": 999.89,
+   "precoComCupom": 873.0,
+   "desconto": 5,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DTQKiz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-05 21:30:06"
+  },
+  {
+   "id": "p19381",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 694,26",
+   "loja": "",
+   "preco": 694.26,
+   "precoDe": 1096.0,
+   "precoComCupom": null,
+   "desconto": 37,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CGnL35",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-05 21:15:07"
+  },
   {
    "id": "p22272",
    "plataforma": "mercadolivre",
@@ -339,22 +371,6 @@
    "visto": "2026-12-05 18:18:05"
   },
   {
-   "id": "p19381",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 799",
-   "loja": "",
-   "preco": 799.0,
-   "precoDe": 1321.0,
-   "precoComCupom": 672.0,
-   "desconto": 40,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CGnL35",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-05 18:10:30"
-  },
-  {
    "id": "p23119",
    "plataforma": "mercadolivre",
    "produto": "Monitor Gamer LG Ultragear 25g523b 25 Pol 200hz Full Hd Preto Bivolt - R$ 740,05",
@@ -401,22 +417,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_853389-MLA109742326149_032026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-05 17:30:32"
-  },
-  {
-   "id": "p6549",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 949,90",
-   "loja": "",
-   "preco": 949.9,
-   "precoDe": 999.89,
-   "precoComCupom": 874.0,
-   "desconto": 5,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1DTQKiz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-05 17:29:08"
   },
   {
    "id": "p23118",
