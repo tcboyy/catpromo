@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-07 08:06:42",
+ "atualizado": "2026-12-07 08:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19999",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
+   "loja": "",
+   "preco": 679.0,
+   "precoDe": 799.0,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "DESCONTOSMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2YkgE3H",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-07 08:32:51"
+  },
+  {
+   "id": "p23177",
+   "plataforma": "shopee",
+   "produto": "Smart Tv Hisense 75\" 4k Hi-qled Aipq Dolby Vision e Atmos 75q6qv Bivolt",
+   "loja": "Engage Eletro",
+   "preco": 3907.61,
+   "precoDe": 7514.63,
+   "precoComCupom": 3503.0,
+   "desconto": 48,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/3qPFWQt0gq",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mw0pxdz189og1d",
+   "emoji": "🖥️",
+   "visto": "2026-12-07 08:28:51"
+  },
+  {
+   "id": "p20377",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 7 5700, 8-cores 16-threads 3.7ghz Am4 - R$ 836,72",
+   "loja": "",
+   "preco": 836.72,
+   "precoDe": 2999.0,
+   "precoComCupom": null,
+   "desconto": 72,
+   "cupom": "MELIMAIS274G",
+   "cupomTexto": "",
+   "url": "https://meli.la/1pEeTav",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_686695-MLB112974394362_072026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-07 08:14:18"
+  },
   {
    "id": "p19276",
    "plataforma": "shopee",
@@ -481,22 +529,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sfb33cbfa33e3476da22b2c8e4424eb24s.jpg",
    "emoji": "💾",
    "visto": "2026-12-07 00:16:41"
-  },
-  {
-   "id": "p22982",
-   "plataforma": "shopee",
-   "produto": "Smart Tv Hisense 75\" 4k Hi-qled Aipq Dolby Vision e Atmos 75q6qv Bivolt",
-   "loja": "Engage Eletro",
-   "preco": 3907.61,
-   "precoDe": 7514.63,
-   "precoComCupom": 3503.0,
-   "desconto": 48,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/3qPFWQt0gq",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mw0pxdz189og1d",
-   "emoji": "🖥️",
-   "visto": "2026-12-07 00:16:35"
   },
   {
    "id": "p19996",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_854704-MLA117690883825_092026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-06 18:53:43"
-  },
-  {
-   "id": "p15308",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 461,01",
-   "loja": "",
-   "preco": 461.01,
-   "precoDe": 906.53,
-   "precoComCupom": 431.0,
-   "desconto": 49,
-   "cupom": "ZTMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1ZDMAXC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-06 18:49:44"
-  },
-  {
-   "id": "p20377",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 7 5700, 8-cores 16-threads 3.7ghz Am4 - R$ 836,72",
-   "loja": "",
-   "preco": 836.72,
-   "precoDe": 2999.0,
-   "precoComCupom": null,
-   "desconto": 72,
-   "cupom": "MELIMAIS274G",
-   "cupomTexto": "",
-   "url": "https://meli.la/1pEeTav",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_686695-MLB112974394362_072026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-06 18:45:14"
   }
  ]
 }
