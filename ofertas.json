@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-06 22:36:42",
+ "atualizado": "2026-12-06 23:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23162",
+   "plataforma": "mercadolivre",
+   "produto": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s - R$ 1.110",
+   "loja": "",
+   "preco": 1110.0,
+   "precoDe": null,
+   "precoComCupom": 1021.0,
+   "desconto": null,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2x5KqEW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-06 23:01:17"
+  },
+  {
+   "id": "p23161",
+   "plataforma": "mercadolivre",
+   "produto": "Gabinete Gamer Liketec Cube Kirra Black RGB 4x Fan Vidro Temperado - R$ 304",
+   "loja": "",
+   "preco": 304.0,
+   "precoDe": 329.9,
+   "precoComCupom": 279.0,
+   "desconto": 8,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2CuSRUi",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925047-MLU71527557896_092023-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-06 22:46:11"
+  },
+  {
+   "id": "p23160",
+   "plataforma": "mercadolivre",
+   "produto": "Memória RAM para Notebook Kingston Fury Impact KF426S15IB 8R DDR4 SODIMM 8GB 2666MHz - R$ 307,72",
+   "loja": "",
+   "preco": 307.72,
+   "precoDe": null,
+   "precoComCupom": 283.0,
+   "desconto": null,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/32Vi6rh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_893919-MLA99373391560_112025-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-06 22:45:12"
+  },
   {
    "id": "p21575",
    "plataforma": "mercadolivre",
@@ -1027,22 +1075,6 @@
    "visto": "2026-12-06 14:47:22"
   },
   {
-   "id": "p6611",
-   "plataforma": "mercadolivre",
-   "produto": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s - R$ 1.110",
-   "loja": "",
-   "preco": 1110.0,
-   "precoDe": null,
-   "precoComCupom": 1021.0,
-   "desconto": null,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2x5KqEW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-06 14:39:14"
-  },
-  {
    "id": "p23145",
    "plataforma": "shopee",
    "produto": "Kit De Limpeza Para Teclado Gamer 8 Em 1 Escova Macia Removedor De Keycaps Portátil",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_875875-MLA116500622925_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-06 13:29:36"
-  },
-  {
-   "id": "p15258",
-   "plataforma": "mercadolivre",
-   "produto": "Fone De Ouvido Gamer Headset Havit H2015d - R$ 126,39",
-   "loja": "",
-   "preco": 126.39,
-   "precoDe": 169.0,
-   "precoComCupom": null,
-   "desconto": 25,
-   "cupom": "MELINAFINAL",
-   "cupomTexto": "",
-   "url": "https://meli.la/2GL5hgq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925886-MLA112213424652_062026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-06 13:19:06"
-  },
-  {
-   "id": "p21401",
-   "plataforma": "mercadolivre",
-   "produto": "Smart TV Hisense FHD 43\" Polegadas 43A4NV com HDR10, DTS Virtual X, Compatibilidade Alexa - R$ 1.485",
-   "loja": "",
-   "preco": 1485.0,
-   "precoDe": 2999.0,
-   "precoComCupom": 1204.0,
-   "desconto": 50,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2fBFHbk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_915141-MLA117714821183_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-06 13:11:12"
   }
  ]
 }
