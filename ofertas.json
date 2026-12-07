@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-06 21:06:42",
+ "atualizado": "2026-12-06 21:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21855",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Msi Mag Bn65a, 650w, 80 Plus Bronze - R$ 299,99",
+   "loja": "",
+   "preco": 299.99,
+   "precoDe": 333.32,
+   "precoComCupom": 275.0,
+   "desconto": 10,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/32r2vSV",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_782267-MLB122125985265_112026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-06 21:30:12"
+  },
+  {
+   "id": "p23157",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd 1tb Western Digital Green Sn350 Nvme, Gen3, M.2 2280 Azul - R$ 1.157",
+   "loja": "",
+   "preco": 1157.0,
+   "precoDe": null,
+   "precoComCupom": 893.0,
+   "desconto": null,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KPvuaL",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-06 21:15:45"
+  },
   {
    "id": "p19511",
    "plataforma": "mercadolivre",
@@ -883,22 +915,6 @@
    "visto": "2026-12-06 15:31:15"
   },
   {
-   "id": "p19785",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd 1tb Western Digital Green Sn350 Nvme, Gen3, M.2 2280 Azul - R$ 1.157",
-   "loja": "",
-   "preco": 1157.0,
-   "precoDe": null,
-   "precoComCupom": 1064.0,
-   "desconto": null,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1KPvuaL",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-06 15:22:00"
-  },
-  {
    "id": "p21955",
    "plataforma": "mercadolivre",
    "produto": "Smartphone Motorola Edge 70 Fusion 5g Fifa World Cup Collection - 256gb 8gb Ram + 16gb Ram Boost, Camera 50mp Sony Lytia 710, Tela 1.5k Extr",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-06 12:45:59"
-  },
-  {
-   "id": "p23141",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Gamer Preta Encosto Reclinável Ergometrica Ajustavel Cor Preto Material Do Estofamento Couro - R$ 372,09",
-   "loja": "",
-   "preco": 372.09,
-   "precoDe": 516.8,
-   "precoComCupom": 342.0,
-   "desconto": 28,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Uiivq2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794435-MLA114257274862_082026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-06 12:43:03"
   }
  ]
 }
