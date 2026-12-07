@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-06 21:36:42",
+ "atualizado": "2026-12-06 22:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23158",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.309",
+   "loja": "",
+   "preco": 1309.0,
+   "precoDe": null,
+   "precoComCupom": 988.0,
+   "desconto": null,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2vo87Wp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-06 22:03:38"
+  },
+  {
+   "id": "p20467",
+   "plataforma": "mercadolivre",
+   "produto": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 500g - R$ 69,90",
+   "loja": "",
+   "preco": 69.9,
+   "precoDe": 104.9,
+   "precoComCupom": null,
+   "desconto": 33,
+   "cupom": "COMPRANOML",
+   "cupomTexto": "",
+   "url": "https://meli.la/2VPREc8",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_870227-MLA116260093488_092026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-06 21:55:11"
+  },
+  {
+   "id": "p16190",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E Preto - R$ 1.189",
+   "loja": "",
+   "preco": 1189.0,
+   "precoDe": 1399.0,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "VEMPROMP",
+   "cupomTexto": "",
+   "url": "https://meli.la/2atGdYf",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_847859-MLA94128239876_102025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 21:46:31"
+  },
   {
    "id": "p21855",
    "plataforma": "mercadolivre",
@@ -995,22 +1043,6 @@
    "visto": "2026-12-06 14:34:45"
   },
   {
-   "id": "p15661",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 7 5700x Oem Sem Cooler - R$ 1.309",
-   "loja": "",
-   "preco": 1309.0,
-   "precoDe": null,
-   "precoComCupom": 988.0,
-   "desconto": null,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2vo87Wp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-06 14:30:13"
-  },
-  {
    "id": "p22251",
    "plataforma": "mercadolivre",
    "produto": "Ar Condicionado Inverter 12k Hisense Eco Plus Ii Frio 220v Branco 220v - R$ 1.829",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_714205-MLA120725726433_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-06 13:07:27"
-  },
-  {
-   "id": "p20697",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16 - R$ 1.083",
-   "loja": "",
-   "preco": 1083.0,
-   "precoDe": 1873.0,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "PROMOTECHCASA",
-   "cupomTexto": "",
-   "url": "https://meli.la/26zMKpn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-06 13:00:45"
-  },
-  {
-   "id": "p6414",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 359,99",
-   "loja": "",
-   "preco": 359.99,
-   "precoDe": 449.9,
-   "precoComCupom": 331.0,
-   "desconto": 20,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2G8USia",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-06 12:45:59"
   }
  ]
 }
