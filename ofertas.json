@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-06 23:05:42",
+ "atualizado": "2026-12-06 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6616",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 32\"- VA 165Hz 1ms (MBR) QHD 2K (2560x1440) HDR10 AMD FreeSync, Preto - 32GN600 - R$ 1.069",
+   "loja": "",
+   "preco": 1069.0,
+   "precoDe": 2310.0,
+   "precoComCupom": 1005.0,
+   "desconto": 54,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/33m7bnh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638172-MLA119028250988_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-06 23:29:12"
+  },
+  {
+   "id": "p21535",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Gamer Mecânico Sem Fio Tri-mode Gasket Abnt2 C/ Tela Preto Português Brasil - R$ 387,90",
+   "loja": "",
+   "preco": 387.9,
+   "precoDe": 499.9,
+   "precoComCupom": 356.0,
+   "desconto": 22,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/288cASt",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_825632-MLA110597557924_052026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-06 23:17:14"
+  },
   {
    "id": "p23162",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_729158-MLA99912319605_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-06 13:33:17"
-  },
-  {
-   "id": "p21469",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram 16gb 3200mhz Pro Gamer Para Pc Desktop - R$ 700,20",
-   "loja": "",
-   "preco": 700.2,
-   "precoDe": null,
-   "precoComCupom": 644.0,
-   "desconto": null,
-   "cupom": "PROMOTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1k2xnPL",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879402-MLA120879412115_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-06 13:30:36"
-  },
-  {
-   "id": "p23143",
-   "plataforma": "mercadolivre",
-   "produto": "Apple iPad mini A17 Pro Wi-Fi 512 GB Cinza-espacial - Distribuidor Autorizado - R$ 9.506",
-   "loja": "",
-   "preco": 9506.0,
-   "precoDe": 9899.0,
-   "precoComCupom": null,
-   "desconto": 4,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YTSaK8",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875875-MLA116500622925_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-06 13:29:36"
   }
  ]
 }
