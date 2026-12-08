@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-07 23:05:43",
+ "atualizado": "2026-12-07 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22455",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR - R$ 587",
+   "loja": "",
+   "preco": 587.0,
+   "precoDe": 1121.0,
+   "precoComCupom": null,
+   "desconto": 48,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ugYBoB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-07 23:24:16"
+  },
+  {
+   "id": "p19614",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Rise Mode Elektra 650w Rm-psu-elk-650-b Para Pc Preto - R$ 263",
+   "loja": "",
+   "preco": 263.0,
+   "precoDe": 519.0,
+   "precoComCupom": 241.0,
+   "desconto": 49,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1xii6te",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_604192-MLA99991317979_112025-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-07 23:12:13"
+  },
   {
    "id": "p15506",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_662855-MLB121702286877_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-07 15:52:11"
-  },
-  {
-   "id": "p23206",
-   "plataforma": "mercadolivre",
-   "produto": "Tablet Lenovo Idea Tab, 8GB RAM, 128GB, 11” 2.5K 90Hz, Android 15, Wi-Fi, com Caneta e Capa, ZAFR0856BR - R$ 1.648",
-   "loja": "",
-   "preco": 1648.0,
-   "precoDe": 1832.0,
-   "precoComCupom": 1468.0,
-   "desconto": 10,
-   "cupom": "KFMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2BTvnhY",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_786165-MLA104009600019_012026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-07 15:47:43"
-  },
-  {
-   "id": "p23017",
-   "plataforma": "mercadolivre",
-   "produto": "Controle sem fio DualSense Chroma Teal PS5 Sony CFI-ZCT1W cor verde - R$ 417,51",
-   "loja": "",
-   "preco": 417.51,
-   "precoDe": 479.9,
-   "precoComCupom": null,
-   "desconto": 13,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2rEk7dW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967644-MLA99968758165_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-07 15:43:18"
   }
  ]
 }
