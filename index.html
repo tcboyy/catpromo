@@ -333,8 +333,10 @@ footer b{color:var(--dim)}
   // virava botao "IR PRA LOJA". Foto continua no urlSegura (CDN das lojas).
   // DOMINIOS_DAS_LOJAS e nao LOJAS: LOJAS ja e o objeto das plataformas mais
   // abaixo, e o `var` de la passava por cima deste (Codex, 27/11/2026).
+  // Magalu (08/12/2026): o site, o link curto do app e a loja antiga do divulgador.
   var DOMINIOS_DAS_LOJAS = ['meli.la', 'mercadolivre.com.br', 'mercadolibre.com', 'shopee.com.br',
-                            'aliexpress.com', 'amazon.com.br', 'amzn.to', 'linkdapromo.com'];
+                            'aliexpress.com', 'amazon.com.br', 'amzn.to', 'linkdapromo.com',
+                            'magazineluiza.com.br', 'magazineluiza.onelink.me', 'magazinevoce.com.br'];
   function lojaSegura(u) {
     var bom = urlSegura(u);
     if (!bom) return '';
@@ -362,7 +364,8 @@ footer b{color:var(--dim)}
     mercadolivre: { nome: 'Mercado Livre', botao: 'VER NO MERCADO LIVRE' },
     shopee:       { nome: 'Shopee',        botao: 'VER NA SHOPEE' },
     aliexpress:   { nome: 'AliExpress',    botao: 'VER NO ALIEXPRESS' },
-    kabum:        { nome: 'KaBuM!',        botao: 'VER NA KABUM!' }
+    kabum:        { nome: 'KaBuM!',        botao: 'VER NA KABUM!' },
+    magalu:       { nome: 'Magalu',        botao: 'VER NO MAGALU' }
   };
 
   function vazio() {
@@ -393,7 +396,9 @@ footer b{color:var(--dim)}
 
     var bs = '';
     if (loja.nome) bs += '<span class="b mkt">' + esc(loja.nome).toUpperCase() + '</span>';
-    if (o.loja && o.loja.toLowerCase() !== loja.nome.toLowerCase())
+    // No Magalu a "loja" e o codigo do lojista do marketplace (kabum, philcooficial):
+    // ao lado do selo MAGALU so confundiria quem compra (08/12/2026).
+    if (o.loja && o.plataforma !== 'magalu' && o.loja.toLowerCase() !== loja.nome.toLowerCase())
       bs += '<span class="b loja">' + esc(o.loja).toUpperCase() + '</span>';
     if (o.cupom || o.cupomTexto) bs += '<span class="b cup">COM CUPOM</span>';
 
