@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-07 20:36:42",
+ "atualizado": "2026-12-07 21:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23124",
+   "plataforma": "mercadolivre",
+   "produto": "Mid tower Gamer Branco K-Mex Aquario CG-W8KI Cyberpunk c/ Display Digital - R$ 449",
+   "loja": "",
+   "preco": 449.0,
+   "precoDe": null,
+   "precoComCupom": 413.0,
+   "desconto": null,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/233jHZy",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986202-MLA99502017630_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-07 21:00:15"
+  },
+  {
+   "id": "p15426",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Phillips de 23.8\" Full HD IPS com 200Hz - R$ 697",
+   "loja": "",
+   "preco": 697.0,
+   "precoDe": 1559.0,
+   "precoComCupom": 586.0,
+   "desconto": 55,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/342GGVu",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_642739-MLA109096803510_042026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-07 20:48:07"
+  },
   {
    "id": "p23224",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_826608-MLA106672479893_022026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-07 15:11:10"
-  },
-  {
-   "id": "p20482",
-   "plataforma": "mercadolivre",
-   "produto": "Controle Dualsense Cfi-zct1 Sem Fio Ps5 Galactic Purple - R$ 459,90",
-   "loja": "",
-   "preco": 459.9,
-   "precoDe": null,
-   "precoComCupom": 423.0,
-   "desconto": null,
-   "cupom": "PROMOMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1fZbBxv",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_988275-MLA99995954413_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-07 15:01:09"
-  },
-  {
-   "id": "p23202",
-   "plataforma": "shopee",
-   "produto": "CELULAR REALME C85 5G 256GB + 8GB RAM DUAL SIM NFC 7000mAh",
-   "loja": "Rainbow Tech",
-   "preco": 1970.0,
-   "precoDe": 2984.85,
-   "precoComCupom": 1720.0,
-   "desconto": 34,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/2qWjJTC5Ax",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpe3yterf3sz81",
-   "emoji": "📱",
-   "visto": "2026-12-07 14:58:31"
   }
  ]
 }
