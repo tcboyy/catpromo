@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-08 01:35:41",
+ "atualizado": "2026-12-08 07:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22774",
+   "plataforma": "mercadolivre",
+   "produto": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Laranja - R$ 599",
+   "loja": "",
+   "preco": 599.0,
+   "precoDe": 1299.0,
+   "precoComCupom": null,
+   "desconto": 54,
+   "cupom": "OFERTABF20",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DKaCaz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_770686-MLA116321303142_092026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-08 07:25:58"
+  },
+  {
+   "id": "p15222",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W - R$ 319,20",
+   "loja": "",
+   "preco": 319.2,
+   "precoDe": 519.9,
+   "precoComCupom": 287.0,
+   "desconto": 39,
+   "cupom": "MELIXY",
+   "cupomTexto": "",
+   "url": "https://meli.la/2bLjbxH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948051-MLA119960877876_112026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-08 07:16:06"
+  },
+  {
+   "id": "p23232",
+   "plataforma": "shopee",
+   "produto": "Xiaomi Redmi Note 15 Pro 5G 256GB 8GB Ram BR hip Dimensity 7400-Ultra Original Envio Imediato",
+   "loja": "Arca Oficial",
+   "preco": 2118.0,
+   "precoDe": 2302.17,
+   "precoComCupom": 1856.0,
+   "desconto": 8,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/7fc098xIUy",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262f-mmapufgtcqv5e7",
+   "emoji": "📱",
+   "visto": "2026-12-08 07:11:06"
+  },
   {
    "id": "p23231",
    "plataforma": "shopee",
@@ -177,22 +225,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
    "emoji": "🎮",
    "visto": "2026-12-08 00:18:39"
-  },
-  {
-   "id": "p15222",
-   "plataforma": "mercadolivre",
-   "produto": "Controle Sem Fio Sony DualSense para PlayStation 5 Cor Branco CFI-ZCT1W - R$ 319,20",
-   "loja": "",
-   "preco": 319.2,
-   "precoDe": 519.9,
-   "precoComCupom": 287.0,
-   "desconto": 39,
-   "cupom": "MELIXY",
-   "cupomTexto": "",
-   "url": "https://meli.la/2bLjbxH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948051-MLA119960877876_112026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-08 00:18:05"
   },
   {
    "id": "p22894",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_699201-MLA99502700228_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-07 16:28:54"
-  },
-  {
-   "id": "p22010",
-   "plataforma": "mercadolivre",
-   "produto": "Webcam 4k Microfone Foco Automático 120° Usb Camera Para Pc Preto - R$ 133,59",
-   "loja": "",
-   "preco": 133.59,
-   "precoDe": 199.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "FULL2011ENTREGAS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1FZEHgj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_994544-MLB111312862178_052026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-07 16:23:24"
-  },
-  {
-   "id": "p23210",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Tcl 24 Mini Led 24g54 Fhd 100hz branco - R$ 899",
-   "loja": "",
-   "preco": 899.0,
-   "precoDe": 1899.0,
-   "precoComCupom": 827.0,
-   "desconto": 53,
-   "cupom": "PROMOMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2rQeeoQ",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_655276-MLA107340950895_022026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-07 16:20:33"
   }
  ]
 }
