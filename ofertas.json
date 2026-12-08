@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-08 07:35:42",
+ "atualizado": "2026-12-08 08:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20792",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Giratória Oficial Begonia Mesh Preto Espuma - R$ 102,99",
+   "loja": "",
+   "preco": 102.99,
+   "precoDe": 299.9,
+   "precoComCupom": null,
+   "desconto": 66,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2ryZKQR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_700512-MLB119356118709_102026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-08 08:02:27"
+  },
+  {
+   "id": "p15257",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Sem Fio Joystick REDFIN Bluetooth Compatível Para Ps4 Videogame Tv Samsung Pc P4 Ps 4 Manete Pc Gamer Tv Smart Controle Bluetooth C",
+   "loja": "",
+   "preco": 56.9,
+   "precoDe": 114.9,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "TODOSITE2709",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Xjhhwa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762912-MLA105696431793_012026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-08 07:46:21"
+  },
   {
    "id": "p22774",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-07 16:47:48"
-  },
-  {
-   "id": "p23211",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ddr4 Spectrum Blitz S, 8gb, 3200mhz, Preto - R$ 489,91",
-   "loja": "",
-   "preco": 489.91,
-   "precoDe": 640.57,
-   "precoComCupom": 450.0,
-   "desconto": 24,
-   "cupom": "PROMOMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1gZMtWh",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896822-MLB118435893790_102026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-07 16:29:27"
-  },
-  {
-   "id": "p19535",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor AOC 23,8\" 100Hz 1ms Gaming HDMI 24B30HM2 - R$ 449,37",
-   "loja": "",
-   "preco": 449.37,
-   "precoDe": 698.0,
-   "precoComCupom": null,
-   "desconto": 36,
-   "cupom": "PROMOMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2TbgrAY",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_699201-MLA99502700228_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-07 16:28:54"
   }
  ]
 }
