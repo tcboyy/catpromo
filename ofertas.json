@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-08 01:06:41",
+ "atualizado": "2026-12-08 01:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23231",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM",
+   "loja": "Inpower",
+   "preco": 636.03,
+   "precoDe": 993.8,
+   "precoComCupom": 539.0,
+   "desconto": 36,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/40ihK0RWO7",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mtpchbktnxu251",
+   "emoji": "🖥️",
+   "visto": "2026-12-08 01:13:29"
+  },
   {
    "id": "p19979",
    "plataforma": "shopee",
@@ -177,22 +193,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_948051-MLA119960877876_112026-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-08 00:18:05"
-  },
-  {
-   "id": "p23231",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM",
-   "loja": "Inpower",
-   "preco": 636.03,
-   "precoDe": 993.8,
-   "precoComCupom": 557.0,
-   "desconto": 36,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/40ihK0RWO7",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mtpchbktnxu251",
-   "emoji": "🖥️",
-   "visto": "2026-12-08 00:17:34"
   },
   {
    "id": "p22894",
