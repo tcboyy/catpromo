@@ -344,6 +344,16 @@ footer b{color:var(--dim)}
     return DOMINIOS_DAS_LOJAS.some(function (d) { return h === d || h.slice(-(d.length + 1)) === '.' + d; }) ? bom : '';
   }
 
+  // A FOTO DO MAGALU (mlcdn.com.br) da 403 a pedido sem Referer fora do navegador
+  // (medido em 08/12/2026). No navegador carregou sem, mas pra ela vai a origem
+  // (https://linkdapromo.com/) por garantia. As outras lojas seguem sem Referer.
+  function politicaDaFoto(u) {
+    try {
+      var h = new URL(u).hostname.toLowerCase();
+      return (h === 'mlcdn.com.br' || h.slice(-13) === '.mlcdn.com.br') ? 'origin' : 'no-referrer';
+    } catch (e) { return 'no-referrer'; }
+  }
+
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -391,7 +401,7 @@ footer b{color:var(--dim)}
     var destino = lojaSegura(o.url);
 
     var foto = o.imagem && urlSegura(o.imagem)
-      ? '<img src="' + esc(urlSegura(o.imagem)) + '" alt="" loading="lazy" referrerpolicy="no-referrer">'
+      ? '<img src="' + esc(urlSegura(o.imagem)) + '" alt="" loading="lazy" referrerpolicy="' + politicaDaFoto(o.imagem) + '">'
       : esc(o.emoji || '📦');
 
     var bs = '';
