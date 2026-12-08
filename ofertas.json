@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-07 22:06:42",
+ "atualizado": "2026-12-07 22:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p18427",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor PC Gamer LG 27” - IPS, 100Hz Full HD, HDMI 2x, Preto-27MS500 - R$ 702,61",
+   "loja": "",
+   "preco": 702.61,
+   "precoDe": 1158.0,
+   "precoComCupom": 645.0,
+   "desconto": 39,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/24AZVrc",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762062-MLA99992079481_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-07 22:31:50"
+  },
+  {
+   "id": "p21966",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Sem Fio Logitech G703 Lightspeed Hero 25k Rgb - R$ 319,99",
+   "loja": "",
+   "preco": 319.99,
+   "precoDe": null,
+   "precoComCupom": 294.0,
+   "desconto": null,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/23He1qH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803140-MLB120819187724_112026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-07 22:20:12"
+  },
+  {
+   "id": "p19810",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Com Fio Ajazz Ak820, Interruptor Vermelho, Chave Pbt - R$ 238,99",
+   "loja": "",
+   "preco": 238.99,
+   "precoDe": 319.99,
+   "precoComCupom": 210.0,
+   "desconto": 25,
+   "cupom": "PROMOMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/12udECD",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_776275-MLA106925855971_022026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-07 22:11:15"
+  },
   {
    "id": "p23149",
    "plataforma": "mercadolivre",
@@ -81,22 +129,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_920544-MLB118209493588_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-07 21:39:46"
-  },
-  {
-   "id": "p19810",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Com Fio Ajazz Ak820, Interruptor Vermelho, Chave Pbt - R$ 229",
-   "loja": "",
-   "preco": 229.0,
-   "precoDe": null,
-   "precoComCupom": 210.0,
-   "desconto": null,
-   "cupom": "PROMOMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/12udECD",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_776275-MLA106925855971_022026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-07 21:35:17"
   },
   {
    "id": "p23226",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ar-mw5txck1sx6q10",
    "emoji": "💻",
    "visto": "2026-12-07 15:33:29"
-  },
-  {
-   "id": "p23205",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd Nvme M.2 2tb Gen 4.0 7000 Mb/s Darkplayer Pro Gamer Preto - R$ 1.683",
-   "loja": "",
-   "preco": 1683.0,
-   "precoDe": null,
-   "precoComCupom": 1483.0,
-   "desconto": null,
-   "cupom": "KFMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2u2uoHn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_938397-MLB119472480584_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-07 15:32:57"
-  },
-  {
-   "id": "p23204",
-   "plataforma": "mercadolivre",
-   "produto": "Smart TV Semp 65 Polegadas LED 4K S62R Roku TV Wi-Fi HDR10 Dolby Audio Brilho até 280 Nits 65S62R - R$ 3.399",
-   "loja": "",
-   "preco": 3399.0,
-   "precoDe": 5499.0,
-   "precoComCupom": 3199.0,
-   "desconto": 38,
-   "cupom": "KFMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2EcbHon",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729619-MLA115949763048_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-07 15:29:47"
   }
  ]
 }
