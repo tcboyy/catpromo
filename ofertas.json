@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-08 22:05:42",
+ "atualizado": "2026-12-08 22:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22873",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Gamer 16gb Ddr4 3200mhz Udimm Para Pc - R$ 759,05",
+   "loja": "",
+   "preco": 759.05,
+   "precoDe": 799.0,
+   "precoComCupom": 698.0,
+   "desconto": 5,
+   "cupom": "OFFPRATECHCASA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1US1h9r",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632896-MLB121384761157_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-08 22:24:13"
+  },
+  {
+   "id": "p21378",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira De Escritório Ergonômica Giratória B100 Boston Cinza Laudo NR-17 Com Estofado Mesh Com Ajuste Lombar Luvinco - R$ 469,90",
+   "loja": "",
+   "preco": 469.9,
+   "precoDe": 746.12,
+   "precoComCupom": null,
+   "desconto": 37,
+   "cupom": "CANTONOVO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2cuD7rP",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_709765-MLA105292090682_012026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-08 22:12:53"
+  },
   {
    "id": "p23279",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_908667-MLA112780553692_062026-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-08 14:41:35"
-  },
-  {
-   "id": "p23255",
-   "plataforma": "mercadolivre",
-   "produto": "Silicone Acético Vedação Construção Vidro Box Profissional - R$ 39,97",
-   "loja": "",
-   "preco": 39.97,
-   "precoDe": 199.9,
-   "precoComCupom": null,
-   "desconto": 80,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1pQMwgA",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_602741-MLB117422486532_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-08 14:37:37"
-  },
-  {
-   "id": "p22983",
-   "plataforma": "mercadolivre",
-   "produto": "Power Bank Aurafit Pb0201 20000mah Preto, Carga Rápida 65w Preto - R$ 218,27",
-   "loja": "",
-   "preco": 218.27,
-   "precoDe": 299.0,
-   "precoComCupom": null,
-   "desconto": 27,
-   "cupom": "SUPERPROMO35",
-   "cupomTexto": "",
-   "url": "https://meli.la/2yAMTp6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-08 14:33:39"
   }
  ]
 }
