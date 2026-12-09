@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-08 23:05:42",
+ "atualizado": "2026-12-08 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23284",
+   "plataforma": "mercadolivre",
+   "produto": "SSD Puskill M.2 NVMe 256GB PCIe 3.0x4 - Leitura 3300MB/s - Para Notebook e PC - R$ 386,93",
+   "loja": "",
+   "preco": 386.93,
+   "precoDe": 419.9,
+   "precoComCupom": null,
+   "desconto": 8,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2opCzJg",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_666016-MLA99448397714_112025-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-08 23:24:13"
+  },
+  {
+   "id": "p19518",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira De Escritório Gamer Nitro Ergonômica Estofado Couro Sintético Reclinável Altura Ajustável Apoio Para Pés Cor Preto Luvinco - R$ 472,",
+   "loja": "",
+   "preco": 472.91,
+   "precoDe": 899.9,
+   "precoComCupom": null,
+   "desconto": 47,
+   "cupom": "CANTONOVO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ysVnAB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_682821-MLA101424826295_122025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-08 23:12:33"
+  },
   {
    "id": "p23283",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_922246-MLA99988034526_122025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-08 15:30:19"
-  },
-  {
-   "id": "p23258",
-   "plataforma": "shopee",
-   "produto": "Ar Condicionado Split Inverter Tcl Semp 12000 Btus Frio Sac-12czgv 220v",
-   "loja": "Engage Eletro",
-   "preco": 1842.39,
-   "precoDe": 3349.8,
-   "precoComCupom": 1612.0,
-   "desconto": 45,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/40iiJs4by6",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mw1kecxyo7wj0e",
-   "emoji": "📦",
-   "visto": "2026-12-08 15:18:25"
-  },
-  {
-   "id": "p15284",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Gamer Titorion TM-002 60% com Switch Vermelho para PC - R$ 144",
-   "loja": "",
-   "preco": 144.0,
-   "precoDe": 249.9,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "PROMODEZ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1wZccnb",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_738186-MLA99518020132_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-08 15:13:00"
   }
  ]
 }
