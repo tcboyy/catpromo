@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-09 18:05:42",
+ "atualizado": "2026-12-09 18:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p18880",
+   "plataforma": "mercadolivre",
+   "produto": "Smartwatch QCY GT S8 Tela Amoled, Chamadas Bluetooth, 100 Modos Esportivos Corrida Academia Treino, IPX8 a Prova Dagua, Bateria 4 Dias, Comp",
+   "loja": "",
+   "preco": 201.81,
+   "precoDe": 349.0,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2oniHvi",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919648-MLA99871222133_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-09 18:31:15"
+  },
+  {
+   "id": "p21481",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Asus Tuf 27 255hz 0.3ms Fast Ips Hdr10 Preto - R$ 1.169",
+   "loja": "",
+   "preco": 1169.0,
+   "precoDe": 1299.0,
+   "precoComCupom": null,
+   "desconto": 10,
+   "cupom": "7HCMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Akkzm9",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_901026-MLB119724297672_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-09 18:20:14"
+  },
+  {
+   "id": "p21442",
+   "plataforma": "mercadolivre",
+   "produto": "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72",
+   "loja": "",
+   "preco": 97.72,
+   "precoDe": 349.0,
+   "precoComCupom": null,
+   "desconto": 72,
+   "cupom": "SEMPREMODA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1vvsHSL",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963872-MLB113955789959_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-09 18:13:59"
+  },
+  {
+   "id": "p15244",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F Preto - R$ 633,72",
+   "loja": "",
+   "preco": 633.72,
+   "precoDe": 749.0,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "VEMPROMP",
+   "cupomTexto": "",
+   "url": "https://meli.la/2jbPC3u",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748152-MLA96322082514_102025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-09 18:09:51"
+  },
   {
    "id": "p22877",
    "plataforma": "mercadolivre",
@@ -419,22 +483,6 @@
    "visto": "2026-12-09 15:59:34"
   },
   {
-   "id": "p21481",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Asus Tuf 27 255hz 0.3ms Fast Ips Hdr10 Preto - R$ 1.169",
-   "loja": "",
-   "preco": 1169.0,
-   "precoDe": 1299.0,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "7HCMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Akkzm9",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_901026-MLB119724297672_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-09 15:55:16"
-  },
-  {
    "id": "p15563",
    "plataforma": "mercadolivre",
    "produto": "Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Branco 127/220v - R$ 165,51",
@@ -529,22 +577,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_657681-MLB92378976218_092025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-09 15:12:40"
-  },
-  {
-   "id": "p18880",
-   "plataforma": "mercadolivre",
-   "produto": "Smartwatch QCY GT S8 Tela Amoled, Chamadas Bluetooth, 100 Modos Esportivos Corrida Academia Treino, IPX8 a Prova Dagua, Bateria 4 Dias, Comp",
-   "loja": "",
-   "preco": 201.81,
-   "precoDe": 349.0,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2oniHvi",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919648-MLA99871222133_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-09 15:09:34"
   },
   {
    "id": "p23011",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258y-muao10t38ttude",
    "emoji": "🎮",
    "visto": "2026-12-09 11:11:12"
-  },
-  {
-   "id": "p23304",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor PC 4K UHD 27 Polegadas 60Hz Painel 178°, HDR Ready, Adaptive Sync, Conexão HDMI e DisplayPort, Inclinação Ajustável,Compatível com N",
-   "loja": "",
-   "preco": 772.09,
-   "precoDe": 959.0,
-   "precoComCupom": 694.88,
-   "desconto": 19,
-   "cupom": "AQUITEMPROMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/31EgPMx",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_843569-MLA123078571947_122026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-09 11:10:41"
-  },
-  {
-   "id": "p22201",
-   "plataforma": "mercadolivre",
-   "produto": "Nintendo Switch Oled + Mario Wonder + 3 Meses Online Branco - R$ 1.999",
-   "loja": "",
-   "preco": 1999.0,
-   "precoDe": null,
-   "precoComCupom": 1849.0,
-   "desconto": null,
-   "cupom": "AQUITEMPROMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2vFhy9u",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_792185-MLB121692228755_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-09 11:06:23"
   }
  ]
 }
