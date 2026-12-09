@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-09 08:05:42",
+ "atualizado": "2026-12-09 08:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23161",
+   "plataforma": "mercadolivre",
+   "produto": "Gabinete Gamer Liketec Cube Kirra Black RGB 4x Fan Vidro Temperado - R$ 304",
+   "loja": "",
+   "preco": 304.0,
+   "precoDe": 329.9,
+   "precoComCupom": 279.0,
+   "desconto": 8,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2CuSRUi",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925047-MLU71527557896_092023-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-09 08:29:19"
+  },
   {
    "id": "p19614",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_662776-MLA96607684177_102025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-08 16:47:12"
-  },
-  {
-   "id": "p19225",
-   "plataforma": "shopee",
-   "produto": "MEMÓRIA RAM DDR4 8G HYPERX FURY 2666MHZ UDIMM HX426C16FB3/8",
-   "loja": "BYTEBOX ACESSORIOS LTDA",
-   "preco": 366.0,
-   "precoDe": null,
-   "precoComCupom": 339.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/6AnCzIiboD",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztz-ml51964tc2dic0",
-   "emoji": "💾",
-   "visto": "2026-12-08 16:37:45"
   }
  ]
 }
