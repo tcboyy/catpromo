@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-08 23:35:42",
+ "atualizado": "2026-12-09 00:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23285",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer H510-pro Zeus Pro Sem Fio Preto Redragon Preto - R$ 273,15",
+   "loja": "",
+   "preco": 273.15,
+   "precoDe": 489.66,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1pE4vVk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_951844-MLA80794876187_112024-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-08 23:37:24"
+  },
   {
    "id": "p23284",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_869568-MLA121576831694_122026-P.webp",
    "emoji": "💻",
    "visto": "2026-12-08 15:31:27"
-  },
-  {
-   "id": "p15306",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F - R$ 727,67",
-   "loja": "",
-   "preco": 727.67,
-   "precoDe": 899.0,
-   "precoComCupom": null,
-   "desconto": 19,
-   "cupom": "BFMP200",
-   "cupomTexto": "",
-   "url": "https://meli.la/2qHZaoU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_922246-MLA99988034526_122025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-08 15:30:19"
   }
  ]
 }
