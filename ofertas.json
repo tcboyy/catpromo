@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-09 01:05:42",
+ "atualizado": "2026-12-09 07:35:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22045",
+   "plataforma": "mercadolivre",
+   "produto": "Filtro De Linha Extensão Régua Elétrica Bivolt Usb Tipo C Preto 127/220v - R$ 32,90",
+   "loja": "",
+   "preco": 32.9,
+   "precoDe": 59.99,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2HLvRbM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_966957-MLB114597126661_072026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-09 07:30:50"
+  },
   {
    "id": "p20375",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-08 16:23:07"
-  },
-  {
-   "id": "p19266",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Attack Shark X11 Branco 22000 Dpi Usb Bluetooth Branco - R$ 180,53",
-   "loja": "",
-   "preco": 180.53,
-   "precoDe": 329.0,
-   "precoComCupom": 153.0,
-   "desconto": 45,
-   "cupom": "MELIUM",
-   "cupomTexto": "",
-   "url": "https://meli.la/29v5ydR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-08 16:12:13"
   }
  ]
 }
