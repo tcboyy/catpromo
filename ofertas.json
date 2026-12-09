@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-08 21:05:42",
+ "atualizado": "2026-12-08 21:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23278",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
+   "loja": "",
+   "preco": 521.55,
+   "precoDe": 1399.0,
+   "precoComCupom": null,
+   "desconto": 63,
+   "cupom": "OFFPRATECHCASA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1PtK2Qz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-08 21:24:38"
+  },
+  {
+   "id": "p19627",
+   "plataforma": "shopee",
+   "produto": "Teclado Mecânico Gamer Titorion 60% Teclado Preto Computador ABNT2 Hot Swap RGB Switch Red Brown USB LED Titorion",
+   "loja": "Shop Borges",
+   "preco": 151.73,
+   "precoDe": 297.51,
+   "precoComCupom": null,
+   "desconto": 49,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/6AnDIVuH9O",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mt6ul6vosop203",
+   "emoji": "⌨️",
+   "visto": "2026-12-08 21:17:31"
+  },
+  {
+   "id": "p20651",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 500gb Wd Green Sn350 2280 Nvme Pcie Gen 3.0 Wds500g2g0c Velocidade De Leitura 2400mb/s Para Pc E Notebook Cor Verde - R$ 579,50",
+   "loja": "",
+   "preco": 579.5,
+   "precoDe": 629.89,
+   "precoComCupom": 533.0,
+   "desconto": 8,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/16Qskj2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-08 21:12:13"
+  },
   {
    "id": "p21402",
    "plataforma": "mercadolivre",
@@ -97,22 +145,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_919783-MLA99989975911_112025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-08 20:42:39"
-  },
-  {
-   "id": "p20651",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 500gb Wd Green Sn350 2280 Nvme Pcie Gen 3.0 Wds500g2g0c Velocidade De Leitura 2400mb/s Para Pc E Notebook Cor Verde - R$ 579,50",
-   "loja": "",
-   "preco": 579.5,
-   "precoDe": 629.89,
-   "precoComCupom": 533.0,
-   "desconto": 8,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/16Qskj2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-08 20:38:51"
   },
   {
    "id": "p15258",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-08 14:17:53"
-  },
-  {
-   "id": "p6635",
-   "plataforma": "shopee",
-   "produto": "Cadeira Gamer Profissional Escritório Ergonômica Reclinável Confortável Com Rodinha E Apoio Para Pés",
-   "loja": "Led Tools Oficial",
-   "preco": 469.0,
-   "precoDe": 700.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/3B9bFsIPqM",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-ml58omzds5j8cd",
-   "emoji": "🪑",
-   "visto": "2026-12-08 14:13:24"
-  },
-  {
-   "id": "p22932",
-   "plataforma": "mercadolivre",
-   "produto": "Smart TV Philips, 50, QLED 4K, 50PQG7811/78, sem bordas, HDR10+, Dolby Atmos e Comando de Voz - R$ 2.099",
-   "loja": "",
-   "preco": 2099.0,
-   "precoDe": 2849.0,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2w9ZiF5",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_807273-MLA121776774769_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-08 13:56:54"
   }
  ]
 }
