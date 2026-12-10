@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-10 07:06:43",
+ "atualizado": "2026-12-10 07:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23349",
+   "plataforma": "shopee",
+   "produto": "Smartwatch Samsung Galaxy Watch8 40mm Grafite 32GB Bluetooth",
+   "loja": "Magalu",
+   "preco": 999.0,
+   "precoDe": 1218.29,
+   "precoComCupom": 836.0,
+   "desconto": 18,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/1BOZcBebna",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mu9oqztovuh142",
+   "emoji": "📱",
+   "visto": "2026-12-10 07:28:41"
+  },
+  {
+   "id": "p23348",
+   "plataforma": "shopee",
+   "produto": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
+   "loja": "Kabum",
+   "preco": 1699.0,
+   "precoDe": null,
+   "precoComCupom": 1480.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/BW1vkARF1",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
+   "emoji": "🎮",
+   "visto": "2026-12-10 07:23:55"
+  },
+  {
+   "id": "p23347",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado magnético gamer Tavaro MG68 preto, português brasileiro ABNT2 com Ç, USB com fio, 8000 Hz, Rapid Trigger, RGB com barra de luz e swi",
+   "loja": "",
+   "preco": 237.97,
+   "precoDe": 449.0,
+   "precoComCupom": null,
+   "desconto": 47,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2N63VN5",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962833-MLA121330484193_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-10 07:08:13"
+  },
   {
    "id": "p21140",
    "plataforma": "shopee",
@@ -433,22 +481,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mw0ghirobl6p41",
    "emoji": "🖥️",
    "visto": "2026-12-10 00:13:32"
-  },
-  {
-   "id": "p23305",
-   "plataforma": "shopee",
-   "produto": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
-   "loja": "Kabum",
-   "preco": 1699.0,
-   "precoDe": null,
-   "precoComCupom": 1480.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/BW1vkARF1",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
-   "emoji": "🎮",
-   "visto": "2026-12-10 00:03:01"
   },
   {
    "id": "p23342",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_848417-MLB121741229663_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-09 18:00:19"
-  },
-  {
-   "id": "p19517",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte Cooler Master Mwe Gold 650 V3, 650w, Atx 3.1, 80 Plus Preto - R$ 365,41",
-   "loja": "",
-   "preco": 365.41,
-   "precoDe": 550.0,
-   "precoComCupom": null,
-   "desconto": 34,
-   "cupom": "ZOQMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1ENTkof",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-09 17:52:38"
-  },
-  {
-   "id": "p15308",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 473",
-   "loja": "",
-   "preco": 473.0,
-   "precoDe": 906.53,
-   "precoComCupom": null,
-   "desconto": 48,
-   "cupom": "CANTONOVO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1ZDMAXC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-09 17:48:19"
   }
  ]
 }
