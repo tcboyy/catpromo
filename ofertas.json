@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-10 08:05:42",
+ "atualizado": "2026-12-10 08:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22753",
+   "plataforma": "shopee",
+   "produto": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
+   "loja": "NegociuN",
+   "preco": 2377.9,
+   "precoDe": 3088.18,
+   "precoComCupom": 2095.0,
+   "desconto": 23,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/7KzCTubE6V",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
+   "emoji": "🖥️",
+   "visto": "2026-12-10 08:35:32"
+  },
+  {
+   "id": "p19277",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 929,69",
+   "loja": "",
+   "preco": 929.69,
+   "precoDe": 2999.0,
+   "precoComCupom": null,
+   "desconto": 69,
+   "cupom": "AQUITEMPROMO",
+   "cupomTexto": "",
+   "url": "https://meli.la/11ppCR2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-10 08:20:17"
+  },
+  {
+   "id": "p19759",
+   "plataforma": "mercadolivre",
+   "produto": "Console PlayStation 5 Slim Digital - Pacote Astro Bot e Gran Turismo 7 - Branco - R$ 4.369",
+   "loja": "",
+   "preco": 4369.0,
+   "precoDe": 4599.0,
+   "precoComCupom": 3399.0,
+   "desconto": 5,
+   "cupom": "BFIN2711XX",
+   "cupomTexto": "",
+   "url": "https://meli.la/2FmASV8",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_780995-MLA92558015066_092025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-10 08:11:13"
+  },
   {
    "id": "p15457",
    "plataforma": "mercadolivre",
@@ -417,22 +465,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mutv2jk63uo14c",
    "emoji": "🖥️",
    "visto": "2026-12-10 00:18:01"
-  },
-  {
-   "id": "p22753",
-   "plataforma": "shopee",
-   "produto": "Smart TV Hisense 55\" UHD 4K QLED 55Q6QV com HDR10+",
-   "loja": "NegociuN",
-   "preco": 2377.9,
-   "precoDe": 3088.18,
-   "precoComCupom": 2095.0,
-   "desconto": 23,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/7KzCTubE6V",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
-   "emoji": "🖥️",
-   "visto": "2026-12-10 00:17:33"
   },
   {
    "id": "p15711",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_919648-MLA99871222133_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-09 18:31:15"
-  },
-  {
-   "id": "p21481",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Asus Tuf 27 255hz 0.3ms Fast Ips Hdr10 Preto - R$ 1.169",
-   "loja": "",
-   "preco": 1169.0,
-   "precoDe": 1299.0,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "7HCMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Akkzm9",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_901026-MLB119724297672_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-09 18:20:14"
-  },
-  {
-   "id": "p21442",
-   "plataforma": "mercadolivre",
-   "produto": "Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72",
-   "loja": "",
-   "preco": 97.72,
-   "precoDe": 349.0,
-   "precoComCupom": null,
-   "desconto": 72,
-   "cupom": "SEMPREMODA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vvsHSL",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963872-MLB113955789959_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-09 18:13:59"
   }
  ]
 }
