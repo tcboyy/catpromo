@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-10 01:06:42",
+ "atualizado": "2026-12-10 07:06:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21140",
+   "plataforma": "shopee",
+   "produto": "Placa-Mãe MSI B550M Gaming Plus WiFi6E, AMD AM4, DDR4, Wi-Fi 6E, Bluetooth 5.2, Preto e Prata - B550M GAMING PLUS WIFI6E",
+   "loja": "Kabum",
+   "preco": 777.77,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "P1XDAY15AF",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/30qDlyY6Hm",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-muc71n4mtf5w63",
+   "emoji": "📦",
+   "visto": "2026-12-10 07:05:40"
+  },
   {
    "id": "p19772",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-09 17:48:19"
-  },
-  {
-   "id": "p23322",
-   "plataforma": "mercadolivre",
-   "produto": "Motorola VM34 Cor Branco Babá Eletrônica Tela Lcd 4.3 - R$ 200,37",
-   "loja": "",
-   "preco": 200.37,
-   "precoDe": 210.92,
-   "precoComCupom": null,
-   "desconto": 5,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2EtNG5c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_727688-MLU74859767650_032024-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-09 17:44:27"
   }
  ]
 }
