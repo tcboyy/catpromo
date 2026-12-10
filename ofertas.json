@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-09 22:06:42",
+ "atualizado": "2026-12-09 22:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23338",
+   "plataforma": "mercadolivre",
+   "produto": "Fone De Ouvido Wave Buds 2 Jbl Bluetooth - Preto Preto - R$ 242,73",
+   "loja": "",
+   "preco": 242.73,
+   "precoDe": 279.0,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2wLzkbM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_705864-MLA99523953334_122025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-09 22:32:15"
+  },
+  {
+   "id": "p23337",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram 16gb Ddr4 Dissipador De Calor 3200mhz Ioway Pro - R$ 780,77",
+   "loja": "",
+   "preco": 780.77,
+   "precoDe": null,
+   "precoComCupom": 702.0,
+   "desconto": null,
+   "cupom": "AQUITEMPROMO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1hGhucU",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704407-MLA99937526435_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-09 22:21:48"
+  },
   {
    "id": "p21596",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_712708-MLA99494790754_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-09 14:45:01"
-  },
-  {
-   "id": "p21450",
-   "plataforma": "mercadolivre",
-   "produto": "Relógio inteligente smartwatch ultra Bazik Prime S35 Ultra Max masculino e feminino cor preto para android ios 123 modos esporte ip67 47mm -",
-   "loja": "",
-   "preco": 141.74,
-   "precoDe": 269.7,
-   "precoComCupom": null,
-   "desconto": 47,
-   "cupom": "MELIOFF35",
-   "cupomTexto": "",
-   "url": "https://meli.la/18V99Rk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_933472-MLA99451552556_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-09 14:41:06"
-  },
-  {
-   "id": "p15442",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor 27 Aoc Gamer 27b30h3/57, Full Hd, Ips, 120hz, 1ms Cor Preto - R$ 619",
-   "loja": "",
-   "preco": 619.0,
-   "precoDe": 999.0,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "CONECTAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1qngL9h",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828968-MLA100001080083_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-09 14:30:29"
   }
  ]
 }
