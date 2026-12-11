@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-10 23:05:42",
+ "atualizado": "2026-12-10 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20040",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 7 5700x 100-100000926wof - R$ 1.195",
+   "loja": "",
+   "preco": 1195.0,
+   "precoDe": 1932.0,
+   "precoComCupom": 1099.0,
+   "desconto": 38,
+   "cupom": "HORADAPROMO",
+   "cupomTexto": "",
+   "url": "https://meli.la/289AAHc",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908514-MLB97998587128_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-10 23:24:07"
+  },
+  {
+   "id": "p23224",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram 16gb Ddr4 Dissipador De Calor 3200mhz Ioway Pro - R$ 741,73",
+   "loja": "",
+   "preco": 741.73,
+   "precoDe": 780.77,
+   "precoComCupom": 682.0,
+   "desconto": 5,
+   "cupom": "HORADAPROMO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1hGhucU",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704407-MLA99937526435_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-10 23:12:08"
+  },
   {
    "id": "p20250",
    "plataforma": "mercadolivre",
@@ -305,22 +337,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_985254-MLB114514652431_072026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-10 21:01:13"
-  },
-  {
-   "id": "p20040",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 7 5700x 100-100000926wof - R$ 1.195",
-   "loja": "",
-   "preco": 1195.0,
-   "precoDe": 1932.0,
-   "precoComCupom": 1099.0,
-   "desconto": 38,
-   "cupom": "HORADAPROMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/289AAHc",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908514-MLB97998587128_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-10 20:50:34"
   },
   {
    "id": "p19345",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_831199-MLB123469637103_122026-P.webp",
    "emoji": "🔌",
    "visto": "2026-12-10 15:21:53"
-  },
-  {
-   "id": "p21611",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Gigabyte B550m Aorus Elite, Ddr4, Amd Am4 Preto - R$ 691,42",
-   "loja": "",
-   "preco": 691.42,
-   "precoDe": 2099.0,
-   "precoComCupom": 636.0,
-   "desconto": 67,
-   "cupom": "HORADAPROMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/33oc125",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_802354-MLB116335652232_092026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-10 15:10:15"
   }
  ]
 }
