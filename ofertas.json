@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-11 00:36:42",
+ "atualizado": "2026-12-11 01:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21680",
+   "plataforma": "shopee",
+   "produto": "Console Nintendo Switch OLED Bundle Super Mario Bros Wonder",
+   "loja": "Kabum",
+   "preco": 1999.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/9pgY6Zrq2O",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mu2foh6h3f2c82",
+   "emoji": "🎮",
+   "visto": "2026-12-11 01:28:01"
+  },
+  {
+   "id": "p23305",
+   "plataforma": "shopee",
+   "produto": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online - NT000054NSW",
+   "loja": "Kabum",
+   "preco": 1699.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/BW1vkARF1",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259m-muaxxiam3chx4c",
+   "emoji": "🎮",
+   "visto": "2026-12-11 01:27:59"
+  },
   {
    "id": "p6697",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_904968-MLA96149501299_102025-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-10 17:02:18"
-  },
-  {
-   "id": "p23375",
-   "plataforma": "mercadolivre",
-   "produto": "Câmera De Segurança Dome 1mp 720p Hd 25mts Lente 2.8mm Agl - R$ 48,90",
-   "loja": "",
-   "preco": 48.9,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YABiLJ",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_714318-MLA112534535094_062026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-10 17:01:42"
-  },
-  {
-   "id": "p6616",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 32\"- VA 165Hz 1ms (MBR) QHD 2K (2560x1440) HDR10 AMD FreeSync, Preto - 32GN600 - R$ 1.195",
-   "loja": "",
-   "preco": 1195.0,
-   "precoDe": 2180.0,
-   "precoComCupom": 1099.0,
-   "desconto": 45,
-   "cupom": "HORADAPROMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/33m7bnh",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638172-MLA119028250988_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-10 16:51:45"
   }
  ]
 }
