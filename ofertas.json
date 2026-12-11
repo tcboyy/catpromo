@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-11 20:05:42",
+ "atualizado": "2026-12-11 20:35:56",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22455",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR - R$ 628,46",
+   "loja": "",
+   "preco": 628.46,
+   "precoDe": 1999.0,
+   "precoComCupom": 582.0,
+   "desconto": 69,
+   "cupom": "TECHMELIHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ugYBoB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-11 20:30:36"
+  },
+  {
+   "id": "p23477",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 7",
+   "loja": "",
+   "preco": 707.48,
+   "precoDe": 1039.0,
+   "precoComCupom": 569.0,
+   "desconto": 32,
+   "cupom": "GAMESELLER11",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nNMa1M",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-11 20:20:27"
+  },
+  {
+   "id": "p23476",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Escrivaninha 1,35m C/ Gaveteiro 3 Gavetas P/ Escritório Freijó Com Preto Fosco - R$ 775",
+   "loja": "",
+   "preco": 775.0,
+   "precoDe": 898.74,
+   "precoComCupom": 675.0,
+   "desconto": 14,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1EyGWTN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872399-MLB105287340268_012026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-11 20:20:21"
+  },
+  {
+   "id": "p15610",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de Escritório Presidente NR17 120kg Ergonômica Giratória com Tela Mesh Columbus HomeNow Cor Preto - R$ 399",
+   "loja": "",
+   "preco": 399.0,
+   "precoDe": 659.0,
+   "precoComCupom": 319.0,
+   "desconto": 39,
+   "cupom": "FXMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1z4t2oC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-11 20:13:04"
+  },
   {
    "id": "p15301",
    "plataforma": "mercadolivre",
@@ -9,14 +73,14 @@
    "loja": "",
    "preco": 649.89,
    "precoDe": null,
-   "precoComCupom": null,
+   "precoComCupom": 584.0,
    "desconto": null,
-   "cupom": "APROVEITAHJ",
+   "cupom": "TECHMELIHJ",
    "cupomTexto": "",
    "url": "https://meli.la/119W87e",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
    "emoji": "💾",
-   "visto": "2026-12-11 19:57:39"
+   "visto": "2026-12-11 20:08:42"
   },
   {
    "id": "p23368",
@@ -65,22 +129,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_769113-MLA99553656972_122025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-11 19:30:16"
-  },
-  {
-   "id": "p15610",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de Escritório Presidente NR17 120kg Ergonômica Giratória com Tela Mesh Columbus HomeNow Cor Preto - R$ 399",
-   "loja": "",
-   "preco": 399.0,
-   "precoDe": 659.0,
-   "precoComCupom": 319.0,
-   "desconto": 39,
-   "cupom": "FXMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1z4t2oC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-11 19:19:15"
   },
   {
    "id": "p23475",
@@ -417,22 +465,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_819250-MLA115270163627_072026-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-11 18:00:05"
-  },
-  {
-   "id": "p19780",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 7",
-   "loja": "",
-   "preco": 707.48,
-   "precoDe": 1039.0,
-   "precoComCupom": 636.0,
-   "desconto": 32,
-   "cupom": "TECHMELIHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nNMa1M",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-11 17:48:07"
   },
   {
    "id": "p16948",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_712708-MLA99494790754_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-11 15:24:06"
-  },
-  {
-   "id": "p23451",
-   "plataforma": "mercadolivre",
-   "produto": "Celular Realme 15t 5g 8gb 256gb Smartphone Dual Sim Nfc Preto - R$ 1.999",
-   "loja": "",
-   "preco": 1999.0,
-   "precoDe": 3199.0,
-   "precoComCupom": 1769.0,
-   "desconto": 38,
-   "cupom": "GBMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/14Ng9kf",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_974738-MLA97653923753_112025-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-11 15:21:15"
-  },
-  {
-   "id": "p23450",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de Escritório Gamer Alpha Racer Ergonômica Couro Sintético Reclinável Altura Ajustável com Apoio para Pés Preta Vincere Brasil - R$ ",
-   "loja": "",
-   "preco": 461.1,
-   "precoDe": 838.0,
-   "precoComCupom": 414.0,
-   "desconto": 45,
-   "cupom": "APROVEITAHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1ZdJnEC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616056-MLA111238600781_052026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-11 15:19:12"
   }
  ]
 }
