@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-11 23:06:42",
+ "atualizado": "2026-12-11 23:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23483",
+   "plataforma": "mercadolivre",
+   "produto": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 1.614",
+   "loja": "",
+   "preco": 1614.0,
+   "precoDe": 2299.0,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1HpXPKB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850395-MLA99853055748_122025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-11 23:24:28"
+  },
+  {
+   "id": "p23482",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 929,69",
+   "loja": "",
+   "preco": 929.69,
+   "precoDe": 2999.0,
+   "precoComCupom": 829.0,
+   "desconto": 69,
+   "cupom": "TECHMELIHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/11ppCR2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-11 23:12:13"
+  },
   {
    "id": "p20651",
    "plataforma": "mercadolivre",
@@ -385,22 +417,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_684711-MLB120483000561_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-11 19:54:44"
-  },
-  {
-   "id": "p19277",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 929,69",
-   "loja": "",
-   "preco": 929.69,
-   "precoDe": 2999.0,
-   "precoComCupom": 829.0,
-   "desconto": 69,
-   "cupom": "TECHMELIHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/11ppCR2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-11 19:40:20"
   },
   {
    "id": "p20104",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_856396-MLA99996841071_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-11 16:22:10"
-  },
-  {
-   "id": "p23453",
-   "plataforma": "mercadolivre",
-   "produto": "Kit Starlink Minix Internet Via Satélite Antena Mini E Rotea - R$ 412,16",
-   "loja": "",
-   "preco": 412.16,
-   "precoDe": 899.99,
-   "precoComCupom": 338.0,
-   "desconto": 54,
-   "cupom": "FXMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2RNurfS",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_906463-MLA118742749100_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-11 16:19:18"
   }
  ]
 }
