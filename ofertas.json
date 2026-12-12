@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-11 21:05:42",
+ "atualizado": "2026-12-11 21:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23480",
+   "plataforma": "mercadolivre",
+   "produto": "Playstation 5 Slim Disk 1tb 1 Controle Branco Sony Branco - R$ 4.895",
+   "loja": "",
+   "preco": 4895.0,
+   "precoDe": 5099.0,
+   "precoComCupom": 4559.0,
+   "desconto": 4,
+   "cupom": "FALEIQUEIAAUMENTAR",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Gj4c5Y",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_751612-MLB123634035147_122026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-11 21:35:54"
+  },
+  {
+   "id": "p23479",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Acer Nitro KG243Y P1bip 23,8″ | Full HD • 144Hz • 1ms VRB • IPS • HDMI • DisplayPort • ZeroFrame - R$ 541,88",
+   "loja": "",
+   "preco": 541.88,
+   "precoDe": 659.0,
+   "precoComCupom": 487.0,
+   "desconto": 18,
+   "cupom": "TECHMELIHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/2y9dG4j",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-11 21:31:30"
+  },
+  {
+   "id": "p23442",
+   "plataforma": "mercadolivre",
+   "produto": "Placa De Video Gamer Ninja Rtx 2060 Super 8gb Gddr6 Nvidia - R$ 1.799",
+   "loja": "",
+   "preco": 1799.0,
+   "precoDe": 4071.0,
+   "precoComCupom": 1619.0,
+   "desconto": 56,
+   "cupom": "TECHMELIHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/1eVbVin",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_965342-MLB123039971361_122026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-11 21:12:11"
+  },
   {
    "id": "p15331",
    "plataforma": "shopee",
@@ -723,22 +771,6 @@
    "visto": "2026-12-11 17:07:18"
   },
   {
-   "id": "p19369",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Acer Nitro KG243Y P1bip 23,8″ | Full HD • 144Hz • 1ms VRB • IPS • HDMI • DisplayPort • ZeroFrame - R$ 541,88",
-   "loja": "",
-   "preco": 541.88,
-   "precoDe": 659.0,
-   "precoComCupom": 461.0,
-   "desconto": 18,
-   "cupom": "FXMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2y9dG4j",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-11 17:04:23"
-  },
-  {
    "id": "p15724",
    "plataforma": "mercadolivre",
    "produto": "Water Cooler Msi Mag Coreliquid A12 Argb 360mm Intel Amd - R$ 355,54",
@@ -865,22 +897,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_875629-MLA84217866904_052025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-11 16:49:04"
-  },
-  {
-   "id": "p23442",
-   "plataforma": "mercadolivre",
-   "produto": "Placa De Video Gamer Ninja Rtx 2060 Super 8gb Gddr6 Nvidia - R$ 1.799",
-   "loja": "",
-   "preco": 1799.0,
-   "precoDe": 4071.0,
-   "precoComCupom": 1619.0,
-   "desconto": 56,
-   "cupom": "TECHMELIHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1eVbVin",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_965342-MLB123039971361_122026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-11 16:48:39"
   },
   {
    "id": "p22365",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_612652-MLB117221094586_102026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-11 16:05:39"
-  },
-  {
-   "id": "p22878",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte Mancer Thunder 500w Bronze 80 Plus, Mcr-thr500-bl01 Cor Preto - R$ 223,25",
-   "loja": "",
-   "preco": 223.25,
-   "precoDe": 458.81,
-   "precoComCupom": 201.0,
-   "desconto": 51,
-   "cupom": "APROVEITAHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1LuQA31",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_751867-MLA99514777726_112025-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-11 16:01:19"
   }
  ]
 }
