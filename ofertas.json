@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-12 03:35:42",
+ "atualizado": "2026-12-12 04:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19392",
+   "plataforma": "shopee",
+   "produto": "Cadeira Escritório Ergonômica Mônaco BT07/WT07 Luvinco Malha Respirável Lombar Adaptável Apoio Pés",
+   "loja": "LuvinCo",
+   "preco": 989.99,
+   "precoDe": 1596.76,
+   "precoComCupom": 818.0,
+   "desconto": 38,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/1BOcOrEss6",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjk4dwgzls0247",
+   "emoji": "🪑",
+   "visto": "2026-12-12 03:37:35"
+  },
   {
    "id": "p23520",
    "plataforma": "shopee",
@@ -513,22 +529,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mvw4bdwjjo5c30",
    "emoji": "📦",
    "visto": "2026-12-12 01:26:07"
-  },
-  {
-   "id": "p19392",
-   "plataforma": "shopee",
-   "produto": "Cadeira Escritório Ergonômica Mônaco BT07/WT07 Luvinco Malha Respirável Lombar Adaptável Apoio Pés",
-   "loja": "LuvinCo",
-   "preco": 989.99,
-   "precoDe": 1596.76,
-   "precoComCupom": 818.0,
-   "desconto": 38,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/1BOcOrEss6",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjk4dwgzls0247",
-   "emoji": "🪑",
-   "visto": "2026-12-12 01:23:02"
   },
   {
    "id": "p23485",
