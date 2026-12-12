@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-11 23:36:41",
+ "atualizado": "2026-12-12 00:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6569",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms - R$ 536,64",
+   "loja": "",
+   "preco": 536.64,
+   "precoDe": 799.0,
+   "precoComCupom": 456.0,
+   "desconto": 33,
+   "cupom": "TTMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2rxtSPy",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-12 00:04:42"
+  },
+  {
+   "id": "p22660",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG Com Tela De 24 144hz Full Hd 24u411b-b Preto 127/220v - R$ 505,08",
+   "loja": "",
+   "preco": 505.08,
+   "precoDe": 1399.0,
+   "precoComCupom": 411.0,
+   "desconto": 64,
+   "cupom": "TTMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1BpSkLj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612652-MLB117221094586_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-12 00:01:25"
+  },
+  {
+   "id": "p19809",
+   "plataforma": "mercadolivre",
+   "produto": "Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular - R$ 58,46",
+   "loja": "",
+   "preco": 58.46,
+   "precoDe": 79.0,
+   "precoComCupom": null,
+   "desconto": 26,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2T7yzt1",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704435-MLB117685120160_102026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-11 23:45:19"
+  },
   {
    "id": "p23483",
    "plataforma": "mercadolivre",
@@ -995,22 +1043,6 @@
    "visto": "2026-12-11 16:52:04"
   },
   {
-   "id": "p6569",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms - R$ 536,64",
-   "loja": "",
-   "preco": 536.64,
-   "precoDe": 799.0,
-   "precoComCupom": 456.0,
-   "desconto": 33,
-   "cupom": "FXMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2rxtSPy",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-11 16:50:56"
-  },
-  {
    "id": "p23461",
    "plataforma": "mercadolivre",
    "produto": "Fonte Rise Mode Elektra 650w Bronze Full Modular Branco - R$ 305,13",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_845503-MLA102610113566_122025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-11 16:24:32"
-  },
-  {
-   "id": "p20283",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte MACH1 Steady 750W 80 Plus Bronze PFC Ativo - 750Steady - R$ 368",
-   "loja": "",
-   "preco": 368.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "FXMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/284pgxp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_650518-MLA109478654420_042026-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-11 16:23:55"
-  },
-  {
-   "id": "p20463",
-   "plataforma": "mercadolivre",
-   "produto": "Caixa de Som Boombox Plus AIWA BBS-01-BG 200W Bluetooth 30H IP66 USB Cinza - R$ 1.289",
-   "loja": "",
-   "preco": 1289.0,
-   "precoDe": 2999.0,
-   "precoComCupom": 1101.0,
-   "desconto": 57,
-   "cupom": "TECHMELIHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1dDMuAq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_856396-MLA99996841071_112025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-11 16:22:10"
   }
  ]
 }
