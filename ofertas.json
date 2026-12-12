@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-11 22:05:42",
+ "atualizado": "2026-12-11 22:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20659",
+   "plataforma": "mercadolivre",
+   "produto": "Amd Ryzen 5 5500 100-100000457box Am4 3,6ghz - R$ 584,91",
+   "loja": "",
+   "preco": 584.91,
+   "precoDe": 756.32,
+   "precoComCupom": 538.0,
+   "desconto": 23,
+   "cupom": "TECHMELIHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/2cCv7id",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_710712-MLB116614589502_092026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-11 22:24:34"
+  },
+  {
+   "id": "p19999",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
+   "loja": "",
+   "preco": 679.0,
+   "precoDe": 799.0,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "DESCONTOSMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2YkgE3H",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-11 22:12:12"
+  },
   {
    "id": "p19587",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-11 16:16:16"
-  },
-  {
-   "id": "p16250",
-   "plataforma": "mercadolivre",
-   "produto": "Relógio Inteligente Gps Smartwatch Amoled 3atm Sport Gps Caixa Preto - R$ 299",
-   "loja": "",
-   "preco": 299.0,
-   "precoDe": 799.0,
-   "precoComCupom": 269.0,
-   "desconto": 63,
-   "cupom": "APROVEITAHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/25QjxqN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_984233-MLA105531058053_012026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-11 16:13:11"
-  },
-  {
-   "id": "p23454",
-   "plataforma": "mercadolivre",
-   "produto": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto - R$ 420,18",
-   "loja": "",
-   "preco": 420.18,
-   "precoDe": 447.0,
-   "precoComCupom": null,
-   "desconto": 6,
-   "cupom": "FXMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1J2ijGh",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-11 16:12:58"
   }
  ]
 }
