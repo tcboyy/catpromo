@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-13 18:05:42",
+ "atualizado": "2026-12-13 18:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23655",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível - R$ 136,46",
+   "loja": "",
+   "preco": 136.46,
+   "precoDe": 209.0,
+   "precoComCupom": null,
+   "desconto": 35,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Dqv1ef",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-13 18:21:20"
+  },
   {
    "id": "p21611",
    "plataforma": "mercadolivre",
@@ -1153,22 +1169,6 @@
    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mq4jhpqk46xbda",
    "emoji": "📦",
    "visto": "2026-12-13 09:54:55"
-  },
-  {
-   "id": "p6643",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível - R$ 136,46",
-   "loja": "",
-   "preco": 136.46,
-   "precoDe": 209.0,
-   "precoComCupom": null,
-   "desconto": 35,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Dqv1ef",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-13 09:45:29"
   },
   {
    "id": "p21735",
