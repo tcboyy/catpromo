@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-13 20:05:42",
+ "atualizado": "2026-12-13 20:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23224",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram 16gb Ddr4 Dissipador De Calor 3200mhz Ioway Pro - R$ 780,77",
+   "loja": "",
+   "preco": 780.77,
+   "precoDe": null,
+   "precoComCupom": 718.0,
+   "desconto": null,
+   "cupom": "CONFEREAPROMO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1hGhucU",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704407-MLA99937526435_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-13 20:20:20"
+  },
+  {
+   "id": "p19268",
+   "plataforma": "shopee",
+   "produto": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 150kg",
+   "loja": "Wisearn.br",
+   "preco": 398.0,
+   "precoDe": null,
+   "precoComCupom": 363.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/9fNDN3qYTn",
+   "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhlly1g691xc3e",
+   "emoji": "🪑",
+   "visto": "2026-12-13 20:14:21"
+  },
   {
    "id": "p23662",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_756229-MLA108699529971_032026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-13 11:39:16"
-  },
-  {
-   "id": "p15221",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Sem Fio Havit Fuxi H3 7.1 Surround Preto - R$ 178,94",
-   "loja": "",
-   "preco": 178.94,
-   "precoDe": null,
-   "precoComCupom": 163.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2oivybR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929113-MLB121647780478_122026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-13 11:20:11"
-  },
-  {
-   "id": "p15470",
-   "plataforma": "mercadolivre",
-   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 275,20",
-   "loja": "",
-   "preco": 275.2,
-   "precoDe": 489.66,
-   "precoComCupom": null,
-   "desconto": 44,
-   "cupom": "APROVEITAHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CyAnr2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-13 11:18:19"
   }
  ]
 }
