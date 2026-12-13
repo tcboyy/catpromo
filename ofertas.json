@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-13 01:05:42",
+ "atualizado": "2026-12-13 08:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22267",
+   "plataforma": "mercadolivre",
+   "produto": "iPhone Air 256 GB - Branco-nuvem - somente eSIM - Distribuidor Autorizado - R$ 5.699",
+   "loja": "",
+   "preco": 5699.0,
+   "precoDe": 10499.0,
+   "precoComCupom": 5414.0,
+   "desconto": 46,
+   "cupom": "DESCONTABF300",
+   "cupomTexto": "",
+   "url": "https://meli.la/11AACkm",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954667-MLA96869549629_102025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-13 07:50:11"
+  },
   {
    "id": "p23492",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-12 19:05:58"
-  },
-  {
-   "id": "p20180",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha - R$ 497,90",
-   "loja": "",
-   "preco": 497.9,
-   "precoDe": 705.77,
-   "precoComCupom": null,
-   "desconto": 29,
-   "cupom": "LARDECORADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/26FGBm1",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-12 19:01:17"
   }
  ]
 }
