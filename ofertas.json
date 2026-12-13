@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-13 16:05:42",
+ "atualizado": "2026-12-13 16:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15428",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Odyssey G40 27\", 240 Hz, 1ms, ajuste de altura, Gsync, Freesync,HDMI, DP, FHD, Preto - R$ 1.133",
+   "loja": "",
+   "preco": 1133.0,
+   "precoDe": 1819.0,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "TECHMELIHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/2nUGfEU",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953794-MLA121685511273_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-13 16:19:08"
+  },
+  {
+   "id": "p22988",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG Ultrawide Curvo 144hz 2k Wqhd 34u620b Preto Bivolt - R$ 1.766",
+   "loja": "",
+   "preco": 1766.0,
+   "precoDe": 1859.0,
+   "precoComCupom": 1576.0,
+   "desconto": 5,
+   "cupom": "MELIS0",
+   "cupomTexto": "",
+   "url": "https://meli.la/1RGA33i",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_722306-MLB121741268805_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-13 16:09:07"
+  },
   {
    "id": "p19459",
    "plataforma": "shopee",
@@ -497,22 +529,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-820nh-mnqcqif5vthhab",
    "emoji": "🖥️",
    "visto": "2026-12-13 13:42:30"
-  },
-  {
-   "id": "p15428",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G40 27\", 240 Hz, 1ms, ajuste de altura, Gsync, Freesync,HDMI, DP, FHD, Preto - R$ 1.133",
-   "loja": "",
-   "preco": 1133.0,
-   "precoDe": 1819.0,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "TECHMELIHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/2nUGfEU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_953794-MLA121685511273_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-13 13:42:24"
   },
   {
    "id": "p23569",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-muv3sl1ezi159d",
    "emoji": "🎮",
    "visto": "2026-12-13 00:40:48"
-  },
-  {
-   "id": "p23096",
-   "plataforma": "shopee",
-   "produto": "Smart TV HQ 43\" Full HD tela sem bordas Android 11 design Slim HQS43NKHM",
-   "loja": "Belmicro Oficial",
-   "preco": 1411.96,
-   "precoDe": 1534.74,
-   "precoComCupom": 1212.0,
-   "desconto": 8,
-   "cupom": "1212D4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/9fNAUdXNZm",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasx-mb430qhs6wdya6",
-   "emoji": "🖥️",
-   "visto": "2026-12-13 00:36:27"
   }
  ]
 }
