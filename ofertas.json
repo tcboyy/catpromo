@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-13 11:05:42",
+ "atualizado": "2026-12-13 11:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15221",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Sem Fio Havit Fuxi H3 7.1 Surround Preto - R$ 178,94",
+   "loja": "",
+   "preco": 178.94,
+   "precoDe": null,
+   "precoComCupom": 163.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2oivybR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929113-MLB121647780478_122026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-13 11:20:11"
+  },
+  {
+   "id": "p15470",
+   "plataforma": "mercadolivre",
+   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 275,20",
+   "loja": "",
+   "preco": 275.2,
+   "precoDe": 489.66,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "APROVEITAHJ",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CyAnr2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-13 11:18:19"
+  },
   {
    "id": "p22943",
    "plataforma": "mercadolivre",
@@ -129,22 +161,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-13 10:07:19"
-  },
-  {
-   "id": "p15470",
-   "plataforma": "mercadolivre",
-   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 275,20",
-   "loja": "",
-   "preco": 275.2,
-   "precoDe": 489.66,
-   "precoComCupom": null,
-   "desconto": 44,
-   "cupom": "APROVEITAHJ",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CyAnr2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-13 10:04:21"
   },
   {
    "id": "p15370",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhm117umy3gjde",
    "emoji": "📦",
    "visto": "2026-12-12 20:22:17"
-  },
-  {
-   "id": "p19276",
-   "plataforma": "shopee",
-   "produto": "Kit Upgrade Gamer, Processador AMD Ryzen 5 5500F, A520M, 16GB DDR4",
-   "loja": "Pichau",
-   "preco": 1969.9,
-   "precoDe": 2317.53,
-   "precoComCupom": 1720.0,
-   "desconto": 15,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/9AQvBiT6c7",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7qtrb4a10zmfa",
-   "emoji": "📦",
-   "visto": "2026-12-12 20:21:07"
   }
  ]
 }
