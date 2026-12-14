@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-14 18:36:42",
+ "atualizado": "2026-12-14 19:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23694",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto - R$ 607,05",
+   "loja": "",
+   "preco": 607.05,
+   "precoDe": 1999.0,
+   "precoComCupom": 567.0,
+   "desconto": 70,
+   "cupom": "MELIRO",
+   "cupomTexto": "",
+   "url": "https://meli.la/27VkGvq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-14 18:56:10"
+  },
+  {
+   "id": "p19307",
+   "plataforma": "mercadolivre",
+   "produto": "Placa-mãe MSI Pro B840m-b AM5 - R$ 530,47",
+   "loja": "",
+   "preco": 530.47,
+   "precoDe": 558.39,
+   "precoComCupom": 488.0,
+   "desconto": 5,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1EQEqvg",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_919859-MLA99989654139_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-14 18:48:10"
+  },
   {
    "id": "p23428",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_729416-MLA121978943778_122026-P.webp",
    "emoji": "📱",
    "visto": "2026-12-14 11:40:19"
-  },
-  {
-   "id": "p22563",
-   "plataforma": "mercadolivre",
-   "produto": "Watercooler Redragon Gamerstorm LE360 RD ARGB Preto de 360mm - R$ 337,41",
-   "loja": "",
-   "preco": 337.41,
-   "precoDe": 514.9,
-   "precoComCupom": 310.0,
-   "desconto": 34,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2ssRcin",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_914970-MLA115055275442_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-14 11:37:05"
-  },
-  {
-   "id": "p23677",
-   "plataforma": "magalu",
-   "produto": "Switch 2 the legend of z",
-   "loja": "Magalu",
-   "preco": 5858.07,
-   "precoDe": 6499.0,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://magazineluiza.onelink.me/589508454/m4mz4tl1",
-   "imagem": "https://a-static.mlcdn.com.br/1500x1500/switch-2-the-legend-of-z/magazineluiza/242560800/eeac40ae9d8ef1bf01ab721baa11ec84.jpg",
-   "emoji": "📦",
-   "visto": "2026-12-14 11:33:39"
   }
  ]
 }
