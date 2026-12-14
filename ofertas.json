@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-14 07:35:42",
+ "atualizado": "2026-12-14 08:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15506",
+   "plataforma": "mercadolivre",
+   "produto": "Akko Tac75 He Teclado Magnético Rapid Trigger 75% Rgb Preto - R$ 329,73",
+   "loja": "",
+   "preco": 329.73,
+   "precoDe": 379.0,
+   "precoComCupom": 296.0,
+   "desconto": 13,
+   "cupom": "OFERTAHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2fRbkeP",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_779595-MLA116996889213_082026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-14 08:01:08"
+  },
+  {
+   "id": "p21476",
+   "plataforma": "shopee",
+   "produto": "Smart TV AOC 50\" DLED 4K UHD Roku TV - 50U7066/78G",
+   "loja": "NegociuN",
+   "preco": 1897.9,
+   "precoDe": 3012.54,
+   "precoComCupom": 1654.0,
+   "desconto": 37,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/115C7r0fCJ",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-msqfvsc4vbidf1",
+   "emoji": "🖥️",
+   "visto": "2026-12-14 07:48:38"
+  },
   {
    "id": "p22883",
    "plataforma": "shopee",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_979881-MLA118519661275_092026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-13 16:00:08"
-  },
-  {
-   "id": "p21564",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG OLED UltraGear 27GX704A-B 27\", 240Hz, QuadHD 2K, 0.03ms (GtG), NVIDIA G-SYNC, AMD FreeSync Premium Pro, Vesa AdaptiveSync, HDR Tr",
-   "loja": "",
-   "preco": 3799.0,
-   "precoDe": 5109.0,
-   "precoComCupom": 3599.0,
-   "desconto": 26,
-   "cupom": "MELIS0",
-   "cupomTexto": "",
-   "url": "https://meli.la/14nUtP6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_912218-MLA108662731317_032026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-13 15:40:15"
-  },
-  {
-   "id": "p16109",
-   "plataforma": "mercadolivre",
-   "produto": "Notebook Samsung Galaxy Book4 Intel® U300 (1.20 Ghz, até 4.4GHz, 8 MB L3 Cache), Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full ",
-   "loja": "",
-   "preco": 3034.0,
-   "precoDe": 3299.0,
-   "precoComCupom": 2834.0,
-   "desconto": 8,
-   "cupom": "MELIS0",
-   "cupomTexto": "",
-   "url": "https://meli.la/1qkDcAZ",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_821317-MLA113071923402_072026-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-13 15:34:42"
   }
  ]
 }
