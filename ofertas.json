@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-14 17:05:42",
+ "atualizado": "2026-12-14 17:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23691",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Redragon King Pro World Of Warcraft Aliança Azul - R$ 161,91",
+   "loja": "",
+   "preco": 161.91,
+   "precoDe": 428.37,
+   "precoComCupom": 129.0,
+   "desconto": 62,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2Pd3W9H",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_989235-MLA95733862774_102025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-14 17:36:07"
+  },
+  {
+   "id": "p6644",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG UltraGear™ 24G411A-B 24\",FHD, 144Hz, 1ms (MBR), NVIDIA G-SYNC, AMD FreeSync, HDR10 - R$ 649",
+   "loja": "",
+   "preco": 649.0,
+   "precoDe": 749.0,
+   "precoComCupom": 597.0,
+   "desconto": 13,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CAGPWa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-14 17:24:08"
+  },
+  {
+   "id": "p20651",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 500gb Wd Green Sn350 2280 Nvme Pcie Gen 3.0 Wds500g2g0c Velocidade De Leitura 2400mb/s Para Pc E Notebook Cor Verde - R$ 584,90",
+   "loja": "",
+   "preco": 584.9,
+   "precoDe": 649.89,
+   "precoComCupom": 538.0,
+   "desconto": 10,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/16Qskj2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-14 17:17:14"
+  },
+  {
+   "id": "p22201",
+   "plataforma": "mercadolivre",
+   "produto": "Nintendo Switch Oled + Mario Wonder + 3 Meses Online Branco - R$ 1.899",
+   "loja": "",
+   "preco": 1899.0,
+   "precoDe": 1999.0,
+   "precoComCupom": 1804.0,
+   "desconto": 5,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2vFhy9u",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_792185-MLB121692228755_112026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-14 17:12:07"
+  },
   {
    "id": "p23431",
    "plataforma": "mercadolivre",
@@ -33,22 +97,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_869332-MLA112982637901_062026-P.webp",
    "emoji": "🔌",
    "visto": "2026-12-14 16:48:08"
-  },
-  {
-   "id": "p23691",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Redragon King Pro World Of Warcraft Aliança Azul - R$ 161,91",
-   "loja": "",
-   "preco": 161.91,
-   "precoDe": 428.37,
-   "precoComCupom": 129.0,
-   "desconto": 62,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2Pd3W9H",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_989235-MLA95733862774_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-14 16:44:17"
   },
   {
    "id": "p19959",
@@ -835,22 +883,6 @@
    "visto": "2026-12-14 12:24:54"
   },
   {
-   "id": "p20651",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 500gb Wd Green Sn350 2280 Nvme Pcie Gen 3.0 Wds500g2g0c Velocidade De Leitura 2400mb/s Para Pc E Notebook Cor Verde - R$ 584,90",
-   "loja": "",
-   "preco": 584.9,
-   "precoDe": 649.89,
-   "precoComCupom": 538.0,
-   "desconto": 10,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/16Qskj2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-14 12:22:19"
-  },
-  {
    "id": "p23680",
    "plataforma": "shopee",
    "produto": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony com 2 Jogos",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-14 10:43:55"
-  },
-  {
-   "id": "p6692",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4 - R$ 569",
-   "loja": "",
-   "preco": 569.0,
-   "precoDe": 799.0,
-   "precoComCupom": 529.0,
-   "desconto": 29,
-   "cupom": "MELIRO",
-   "cupomTexto": "",
-   "url": "https://meli.la/15Wgjyk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_823694-MLA115010793575_072026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-14 10:37:06"
-  },
-  {
-   "id": "p15442",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor 27 Aoc Gamer 27b30h3/57, Full Hd, Ips, 120hz, 1ms Cor Preto - R$ 557,10",
-   "loja": "",
-   "preco": 557.1,
-   "precoDe": 1099.0,
-   "precoComCupom": 512.0,
-   "desconto": 49,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1qngL9h",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828968-MLA100001080083_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-14 10:30:17"
   }
  ]
 }
