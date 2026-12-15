@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-15 08:06:41",
+ "atualizado": "2026-12-15 08:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20735",
+   "plataforma": "shopee",
+   "produto": "Smart Tv 65\" 4k Philips Ambilight Titan os 20w Hdr10+",
+   "loja": "Rep Store",
+   "preco": 3077.36,
+   "precoDe": 6154.72,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "3SQU3NT41212",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/AAJWNgsJBr",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mtpbx5laroqp7d",
+   "emoji": "🖥️",
+   "visto": "2026-12-15 08:34:22"
+  },
+  {
+   "id": "p15457",
+   "plataforma": "mercadolivre",
+   "produto": "Webcam Camera Full Hd Zoom 1080p 360 Graus Videoconferencia Streamcam Web Cam Entrada Usb 2.0 Com Microfone- GoodVision - R$ 37,98",
+   "loja": "",
+   "preco": 37.98,
+   "precoDe": 78.0,
+   "precoComCupom": null,
+   "desconto": 51,
+   "cupom": "COMPRANOML",
+   "cupomTexto": "",
+   "url": "https://meli.la/2QiU6iV",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_807092-MLA100966388363_122025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-15 08:22:08"
+  },
   {
    "id": "p20748",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_795861-MLA99998895275_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-14 15:32:17"
-  },
-  {
-   "id": "p6551",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Redragon Cragblade H541, Drivers De 53mm - R$ 189,90",
-   "loja": "",
-   "preco": 189.9,
-   "precoDe": 199.9,
-   "precoComCupom": 169.0,
-   "desconto": 5,
-   "cupom": "MELICY",
-   "cupomTexto": "",
-   "url": "https://meli.la/2ShrrHp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_855642-MLA95702587482_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-14 15:29:15"
-  },
-  {
-   "id": "p23688",
-   "plataforma": "mercadolivre",
-   "produto": "Memória RAM CryoStorm Core S3200 16GB DDR4 3200MHz CL19 Desktop Preto - R$ 969,99",
-   "loja": "",
-   "preco": 969.99,
-   "precoDe": 1444.0,
-   "precoComCupom": 892.0,
-   "desconto": 33,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/27qY48X",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_835459-MLA120883270312_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-14 15:21:07"
   }
  ]
 }
