@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-15 20:05:42",
+ "atualizado": "2026-12-15 20:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21101",
+   "plataforma": "mercadolivre",
+   "produto": "Pc Gamer Mcl, Amd Ryzen 5 3400g, 16gb Ddr4, Ssd 480gb 480 Gb 16 Gb Amd Rx Vega 11 Graphics - R$ 2.972",
+   "loja": "",
+   "preco": 2972.0,
+   "precoDe": 3983.0,
+   "precoComCupom": null,
+   "desconto": 25,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/3218qH7",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_990373-MLB116614730128_092026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-15 20:24:12"
+  },
+  {
+   "id": "p20792",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Giratória Oficial Begonia Mesh Preto Espuma - R$ 99,99",
+   "loja": "",
+   "preco": 99.99,
+   "precoDe": 299.9,
+   "precoComCupom": null,
+   "desconto": 67,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2ryZKQR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_700512-MLB119356118709_102026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-15 20:12:18"
+  },
   {
    "id": "p6824",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_704266-MLA99974412229_112025-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-15 12:25:47"
-  },
-  {
-   "id": "p23728",
-   "plataforma": "mercadolivre",
-   "produto": "Daymare 1994 Sandcastle Xbox Series X Físico Lacrado Novo - R$ 99,99",
-   "loja": "",
-   "preco": 99.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2wT9jhU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_979122-MLA121236918534_122026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-15 12:25:45"
-  },
-  {
-   "id": "p23727",
-   "plataforma": "mercadolivre",
-   "produto": "Tales Of Vesperia Xbox One / Mídia Física - R$ 99,99",
-   "loja": "",
-   "preco": 99.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2KoaXw7",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_948781-MLA99445820704_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-15 12:25:44"
   }
  ]
 }
