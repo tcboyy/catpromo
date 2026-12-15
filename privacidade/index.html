@@ -30,7 +30,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-si
 <body>
 <div class="wrap">
   <h1>Política de privacidade</h1>
-  <p class="sub">CAT TECH PROMO · PXC Serviços de Vendas Online LTDA · CNPJ 58.017.406/0001-67<br>Atualizada em 11/12/2026</p>
+  <p class="sub">CAT TECH PROMO · PXC Serviços de Vendas Online LTDA · CNPJ 58.017.406/0001-67<br>Atualizada em 15/12/2026</p>
 
   <h2>Quem somos</h2>
   <p>A CAT TECH PROMO divulga ofertas de tecnologia neste site, em grupos e canais do WhatsApp e nas redes sociais. Não vendemos produtos nem processamos pagamentos: a compra é feita direto na loja.</p>
@@ -49,7 +49,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-si
   <p>Ao entrar num grupo, o próprio WhatsApp mostra o seu número aos administradores. Usamos esse número pra:</p>
   <ul>
     <li><b>Contar entradas e saídas dos grupos.</b> Guardamos o número de forma codificada, sem o número em si.</li>
-    <li><b>Medir quais anúncios trouxeram pessoas ao grupo.</b> Enviamos ao Meta uma versão criptografada do número (hash SHA-256), junto com a data da entrada. Isso acontece uma vez só por pessoa, até meia hora depois da primeira entrada num grupo nosso. Quando a entrada acontece logo depois de um clique no nosso link do grupo, juntamos a ela os dados daquele clique: o código aleatório do redirecionador (também criptografado), o identificador do clique no anúncio e os dados técnicos do navegador. O Meta usa isso pra dizer qual anúncio levou cada pessoa ao grupo e pra mostrar nossos anúncios a quem tem interesse parecido. Nessa medição, o número sem criptografia não é enviado nem guardado.</li>
+    <li><b>Medir quais anúncios trouxeram pessoas ao grupo e evitar mostrar o anúncio de novo a quem já entrou.</b> Enviamos ao Meta o número transformado em hash SHA-256, junto com a data da entrada. Isso acontece uma vez só por pessoa, até meia hora depois da primeira entrada num grupo nosso. Quando a entrada acontece logo depois de um clique no nosso link do grupo, juntamos a ela os dados daquele clique: o código aleatório do redirecionador (também em hash), o identificador do clique no anúncio e os dados técnicos do navegador. O Meta usa isso pra ligar as entradas aos anúncios e medir os resultados, e pra mostrar nossos anúncios a quem tem interesse parecido. Com essa mesma informação, montamos no Meta um público de quem já entrou num grupo nosso e excluímos esse público de anúncios de entrada no grupo que escolhemos, por até 180 dias depois da primeira entrada. Isso depende de o Meta receber o evento e reconhecer a pessoa, então não alcança necessariamente todo mundo que já entrou. Nessa medição, o número sem hash não é enviado nem guardado.</li>
     <li><b>Medir o alcance dos status que postamos nos grupos.</b> O WhatsApp informa quem recebeu e quem viu cada status. Guardamos isso só pra contar, e os registros com mais de 3 dias são apagados quando sai o status seguinte.</li>
     <li><b>Proteger os grupos</b>, como explicado em "Moderação dos grupos", logo abaixo.</li>
   </ul>
@@ -71,7 +71,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-si
 
   <h2>Com quem compartilhamos</h2>
   <ul>
-    <li>Meta Platforms (Facebook, Instagram, WhatsApp) e TikTok, pela medição de anúncios descrita acima.</li>
+    <li>Meta Platforms (Facebook, Instagram, WhatsApp) e TikTok, pela medição de anúncios descrita acima; o Meta também pelo público de quem já entrou.</li>
     <li>Os provedores onde o site e os nossos servidores funcionam: GitHub (o site) e Cloudflare (o redirecionador e o servidor que envia os eventos ao Meta).</li>
     <li>Anthropic (Estados Unidos), pelo assistente automático do privado descrito acima. É uma transferência internacional de dados, feita só com o necessário pra entender o seu pedido e escrever a resposta.</li>
     <li>OpenAI (Estados Unidos), pela transcrição dos áudios do privado descrita acima. Também é uma transferência internacional, feita só com o áudio que o assistente vai responder.</li>
