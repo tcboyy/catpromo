@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-15 07:36:42",
+ "atualizado": "2026-12-15 08:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20748",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer H510-pro Zeus Pro Sem Fio Preto Redragon Preto - R$ 275,20",
+   "loja": "",
+   "preco": 275.2,
+   "precoDe": 489.66,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1pE4vVk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_951844-MLA80794876187_112024-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-15 08:01:11"
+  },
   {
    "id": "p22414",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_835459-MLA120883270312_112026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-14 15:21:07"
-  },
-  {
-   "id": "p23687",
-   "plataforma": "mercadolivre",
-   "produto": "Controle GameSir P1 Pocket Taco Bluetooth Vertical para Celular Android Retro Violeta - R$ 225",
-   "loja": "",
-   "preco": 225.0,
-   "precoDe": 399.0,
-   "precoComCupom": 175.0,
-   "desconto": 44,
-   "cupom": "MELIASC12",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Z7mc1T",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_918341-MLA114715055072_082026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-14 15:13:53"
   }
  ]
 }
