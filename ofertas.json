@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-15 18:36:42",
+ "atualizado": "2026-12-15 19:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15380",
+   "plataforma": "mercadolivre",
+   "produto": "Extensão Coibeu Wkc-541 10 Tomadas 2m 4 Usb Bivolt - R$ 39,89",
+   "loja": "",
+   "preco": 39.89,
+   "precoDe": 69.99,
+   "precoComCupom": null,
+   "desconto": 43,
+   "cupom": "COMPRACERTA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1wh6bJB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_649347-MLB91577241345_092025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-15 19:00:32"
+  },
+  {
+   "id": "p19780",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 7",
+   "loja": "",
+   "preco": 776.48,
+   "precoDe": 1039.0,
+   "precoComCupom": 714.0,
+   "desconto": 25,
+   "cupom": "VEMAGORA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nNMa1M",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-15 18:48:09"
+  },
+  {
+   "id": "p23750",
+   "plataforma": "mercadolivre",
+   "produto": "Suporte North Bayou Nb F80 De Mesa Monitor De 17 Até 30 Preto - R$ 105,67",
+   "loja": "",
+   "preco": 105.67,
+   "precoDe": 226.99,
+   "precoComCupom": null,
+   "desconto": 53,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2upsZMz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_725582-MLB120814570941_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-15 18:37:43"
+  },
   {
    "id": "p20188",
    "plataforma": "mercadolivre",
@@ -947,22 +995,6 @@
    "visto": "2026-12-15 12:35:55"
   },
   {
-   "id": "p19780",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 7",
-   "loja": "",
-   "preco": 776.48,
-   "precoDe": 1039.0,
-   "precoComCupom": 714.0,
-   "desconto": 25,
-   "cupom": "VEMAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nNMa1M",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-15 12:30:12"
-  },
-  {
    "id": "p23735",
    "plataforma": "mercadolivre",
    "produto": "Hogwarts Legacy Edição padrão (Físico) - R$ 149,99",
@@ -1249,38 +1281,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S9f492594c4564570aa85d3665f6e39b6t.jpg",
    "emoji": "💻",
    "visto": "2026-12-15 12:13:09"
-  },
-  {
-   "id": "p23720",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Havit H2002yg Wireless/usb/3.5mm Drivers 50mm Cor Preto - R$ 296,76",
-   "loja": "",
-   "preco": 296.76,
-   "precoDe": 419.9,
-   "precoComCupom": 273.0,
-   "desconto": 29,
-   "cupom": "VEMAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/2fExo78",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750173-MLA88401758235_072025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-15 12:13:02"
-  },
-  {
-   "id": "p6597",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4 - R$ 1.348",
-   "loja": "",
-   "preco": 1348.0,
-   "precoDe": 1419.0,
-   "precoComCupom": 1248.0,
-   "desconto": 5,
-   "cupom": "VEMAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/13dS6US",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871623-MLA92019646747_092025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-15 12:03:52"
   }
  ]
 }
