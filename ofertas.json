@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-14 23:05:42",
+ "atualizado": "2026-12-14 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6440",
+   "plataforma": "mercadolivre",
+   "produto": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital Sn3000 Velocidade de Leitura e Gravação 5000/4200 MB/s WDS100T4G0E-00CPS0 - R$ 1.049",
+   "loja": "",
+   "preco": 1049.0,
+   "precoDe": null,
+   "precoComCupom": 965.0,
+   "desconto": null,
+   "cupom": "VALEHOJEMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2rMs5Pm",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-14 23:24:08"
+  },
+  {
+   "id": "p23704",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Sem Fio Logitech G Pro X Superlight 2 Dex Se Preto - R$ 699,90",
+   "loja": "",
+   "preco": 699.9,
+   "precoDe": null,
+   "precoComCupom": 643.0,
+   "desconto": null,
+   "cupom": "VALEHOJEMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2sx5yZe",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_760383-MLB120229872469_102026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-14 23:12:12"
+  },
   {
    "id": "p22877",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-muumoytquvb6e3",
    "emoji": "🖥️",
    "visto": "2026-12-14 14:39:59"
-  },
-  {
-   "id": "p23684",
-   "plataforma": "mercadolivre",
-   "produto": "Smart Tv 50 4k Samsung Un50m75hagxzd Mini Led Vision - R$ 2.349",
-   "loja": "",
-   "preco": 2349.0,
-   "precoDe": 2499.0,
-   "precoComCupom": null,
-   "desconto": 6,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2gTMyxB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_633218-MLB122943426655_122026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-14 14:39:28"
-  },
-  {
-   "id": "p19855",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Machenike Kt68-b68w Pro Gateron Yellow Com Rgb Preto Transparente Inglês Us - R$ 323,91",
-   "loja": "",
-   "preco": 323.91,
-   "precoDe": 659.0,
-   "precoComCupom": 259.0,
-   "desconto": 51,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/1c8VwnW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_794947-MLA98386034292_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-14 14:30:09"
   }
  ]
 }
