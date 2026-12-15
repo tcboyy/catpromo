@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-15 00:36:42",
+ "atualizado": "2026-12-15 01:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23708",
+   "plataforma": "shopee",
+   "produto": "Mouse Pad Grande Couro Ecológico Costurado Básico 90 X 40 ENVIO RAPIDO",
+   "loja": "Zaid Conceito",
+   "preco": 14.9,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/1gKxkhMJXf",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu0rms323n2s73",
+   "emoji": "🖱️",
+   "visto": "2026-12-15 00:57:33"
+  },
   {
    "id": "p23707",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_646726-MLA96882538671_102025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-14 15:13:42"
-  },
-  {
-   "id": "p23685",
-   "plataforma": "mercadolivre",
-   "produto": "Fone Bluetooth Baseus Bass Ep10 Pro Com Anc Cores Azul Celeste - R$ 128,07",
-   "loja": "",
-   "preco": 128.07,
-   "precoDe": 286.9,
-   "precoComCupom": 96.0,
-   "desconto": 55,
-   "cupom": "MELIASC12",
-   "cupomTexto": "",
-   "url": "https://meli.la/1NfHoWc",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_982077-MLA110864577842_052026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-14 15:11:10"
   }
  ]
 }
