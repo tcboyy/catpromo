@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-15 23:05:42",
+ "atualizado": "2026-12-15 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15470",
+   "plataforma": "mercadolivre",
+   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 295",
+   "loja": "",
+   "preco": 295.0,
+   "precoDe": 366.0,
+   "precoComCupom": 272.0,
+   "desconto": 19,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CyAnr2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-15 23:24:08"
+  },
+  {
+   "id": "p23768",
+   "plataforma": "mercadolivre",
+   "produto": "Cooler Líquido AIO Geometric Future Eskimo 24 Junior com RGB - R$ 357,05",
+   "loja": "",
+   "preco": 357.05,
+   "precoDe": 609.92,
+   "precoComCupom": 285.0,
+   "desconto": 41,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2SoknzR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_952234-MLA108664975207_032026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-15 23:12:07"
+  },
   {
    "id": "p23767",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_622077-MLA99972141885_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-15 13:40:09"
-  },
-  {
-   "id": "p22686",
-   "plataforma": "mercadolivre",
-   "produto": "Fones de ouvido recarregáveis Bluetooth USB Redragon Ire Pro H848 Black Light Na - R$ 176",
-   "loja": "",
-   "preco": 176.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2TK8ifk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981015-MLA93618486974_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-15 13:31:31"
-  },
-  {
-   "id": "p19335",
-   "plataforma": "shopee",
-   "produto": "Cadeira de Escritório Presidente Ultra Ergonômica LARUNO Alto Padrão Luxo Espuma Certificada Homologada NR17 Cinza",
-   "loja": "LARUNO",
-   "preco": 315.9,
-   "precoDe": 1215.0,
-   "precoComCupom": null,
-   "desconto": 74,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/8AYSKJSS83",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mu2h1gj0zy83f4",
-   "emoji": "🪑",
-   "visto": "2026-12-15 13:29:56"
   }
  ]
 }
