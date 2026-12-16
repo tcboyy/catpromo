@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-15 22:35:42",
+ "atualizado": "2026-12-15 23:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23767",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Gamer Mecânico Redragon Elf Preto e Amarelo RGB - R$ 260,49",
+   "loja": "",
+   "preco": 260.49,
+   "precoDe": 430.0,
+   "precoComCupom": 208.0,
+   "desconto": 39,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/31xMhgR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_855220-MLA99925899941_112025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-15 23:00:08"
+  },
+  {
+   "id": "p21977",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Superframe Precision 24 Ips 180hz Preto - R$ 577,59",
+   "loja": "",
+   "preco": 577.59,
+   "precoDe": 750.88,
+   "precoComCupom": 519.0,
+   "desconto": 23,
+   "cupom": "OFERTAHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1YL1Wmp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908769-MLA119945266862_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-15 22:48:08"
+  },
+  {
+   "id": "p23766",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Computador Gamer 9409 Madesa - Preto Preto - R$ 339,98",
+   "loja": "",
+   "preco": 339.98,
+   "precoDe": 399.98,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2GjgdqN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924413-MLB50137117266_052022-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-15 22:36:08"
+  },
   {
    "id": "p16192",
    "plataforma": "mercadolivre",
@@ -225,22 +273,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_651129-MLA92926667074_092025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-15 21:02:53"
-  },
-  {
-   "id": "p21977",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Superframe Precision 24 Ips 180hz Preto - R$ 577,59",
-   "loja": "",
-   "preco": 577.59,
-   "precoDe": 750.88,
-   "precoComCupom": 519.0,
-   "desconto": 23,
-   "cupom": "OFERTAHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YL1Wmp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908769-MLA119945266862_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-15 20:58:42"
   },
   {
    "id": "p23758",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mu2h1gj0zy83f4",
    "emoji": "🪑",
    "visto": "2026-12-15 13:29:56"
-  },
-  {
-   "id": "p6644",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG UltraGear™ 24G411A-B 24\",FHD, 144Hz, 1ms (MBR), NVIDIA G-SYNC, AMD FreeSync, HDR10 - R$ 649",
-   "loja": "",
-   "preco": 649.0,
-   "precoDe": 749.0,
-   "precoComCupom": 597.0,
-   "desconto": 13,
-   "cupom": "VEMAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CAGPWa",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-15 13:20:09"
-  },
-  {
-   "id": "p22032",
-   "plataforma": "mercadolivre",
-   "produto": "Samsung Smart Tv 70 Crystal Uhd 4k U8000h 26/2027 - R$ 4.184",
-   "loja": "",
-   "preco": 4184.0,
-   "precoDe": 4649.0,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2ybBkS4",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830549-MLA122204234861_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-15 13:18:24"
   }
  ]
 }
