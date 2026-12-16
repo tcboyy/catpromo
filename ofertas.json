@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-16 20:05:42",
+ "atualizado": "2026-12-16 20:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22546",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd Nvme M.2 2tb Gen 4.0 5000mb/s Darkplayer Pro Gamer Preto - R$ 1.597",
+   "loja": "",
+   "preco": 1597.0,
+   "precoDe": null,
+   "precoComCupom": 1497.0,
+   "desconto": null,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1p7PJns",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970702-MLB117427656319_092026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-16 20:24:54"
+  },
+  {
+   "id": "p21606",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Sem Fio Xbox Series X|S Microsoft Azul Shock com Bluetooth - R$ 404,10",
+   "loja": "",
+   "preco": 404.1,
+   "precoDe": 800.0,
+   "precoComCupom": null,
+   "desconto": 49,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2DEzSvV",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_838906-MLA86702461397_062025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-16 20:12:09"
+  },
   {
    "id": "p21043",
    "plataforma": "mercadolivre",
@@ -609,22 +641,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-16 17:00:19"
-  },
-  {
-   "id": "p22546",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd Nvme M.2 2tb Gen 4.0 5000mb/s Darkplayer Pro Gamer Preto - R$ 1.597",
-   "loja": "",
-   "preco": 1597.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "KEKMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1p7PJns",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970702-MLB117427656319_092026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-16 16:53:43"
   },
   {
    "id": "p15240",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_742870-MLA117084431609_092026-P.webp",
    "emoji": "💻",
    "visto": "2026-12-16 14:00:36"
-  },
-  {
-   "id": "p19448",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto - R$ 77,31",
-   "loja": "",
-   "preco": 77.31,
-   "precoDe": 143.43,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2VsWN3P",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-16 13:56:41"
   }
  ]
 }
