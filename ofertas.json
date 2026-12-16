@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-16 00:35:42",
+ "atualizado": "2026-12-16 01:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22983",
+   "plataforma": "mercadolivre",
+   "produto": "Power Bank Aurafit Pb0201 20000mah Preto, Carga Rápida 65w Preto - R$ 218,27",
+   "loja": "",
+   "preco": 218.27,
+   "precoDe": 299.0,
+   "precoComCupom": 201.0,
+   "desconto": 27,
+   "cupom": "SUPERPROMO35",
+   "cupomTexto": "",
+   "url": "https://meli.la/2yAMTp6",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-16 01:24:46"
+  },
   {
    "id": "p19108",
    "plataforma": "shopee",
@@ -929,22 +945,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_638002-MLA99508042592_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-15 17:05:50"
-  },
-  {
-   "id": "p22983",
-   "plataforma": "mercadolivre",
-   "produto": "Power Bank Aurafit Pb0201 20000mah Preto, Carga Rápida 65w Preto - R$ 218,27",
-   "loja": "",
-   "preco": 218.27,
-   "precoDe": 299.0,
-   "precoComCupom": 201.0,
-   "desconto": 27,
-   "cupom": "SUPERPROMO35",
-   "cupomTexto": "",
-   "url": "https://meli.la/2yAMTp6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-15 16:52:18"
   },
   {
    "id": "p15397",
