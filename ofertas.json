@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-16 21:36:42",
+ "atualizado": "2026-12-16 22:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20800",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Sem Fio Logitech G Pro X Superlight - Preto - R$ 699,99",
+   "loja": "",
+   "preco": 699.99,
+   "precoDe": null,
+   "precoComCupom": 629.0,
+   "desconto": null,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2dXy9DF",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638542-MLA99949670497_112025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-16 22:00:07"
+  },
+  {
+   "id": "p6611",
+   "plataforma": "mercadolivre",
+   "produto": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s - R$ 1.069",
+   "loja": "",
+   "preco": 1069.0,
+   "precoDe": null,
+   "precoComCupom": 979.0,
+   "desconto": null,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2x5KqEW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-16 21:51:44"
+  },
+  {
+   "id": "p6549",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 999,89",
+   "loja": "",
+   "preco": 999.89,
+   "precoDe": null,
+   "precoComCupom": 913.0,
+   "desconto": null,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DTQKiz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-16 21:48:09"
+  },
   {
    "id": "p23815",
    "plataforma": "mercadolivre",
@@ -1155,22 +1203,6 @@
    "visto": "2026-12-16 15:21:38"
   },
   {
-   "id": "p6549",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 999,89",
-   "loja": "",
-   "preco": 999.89,
-   "precoDe": null,
-   "precoComCupom": 913.0,
-   "desconto": null,
-   "cupom": "MELIMAISTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1DTQKiz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-16 15:15:58"
-  },
-  {
    "id": "p23792",
    "plataforma": "mercadolivre",
    "produto": "Controle Sem Fio Xbox Series X 25 Aniversário Edição Especial Verde - R$ 799,90",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_875629-MLA84217866904_052025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-16 14:40:12"
-  },
-  {
-   "id": "p6673",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer LG UltraGear Curvo 34\"- QuadHD 2K, UltraWide 1800R, 160Hz, 1ms (MBR), AMD FreeSync Premium, HDR10, MaxxAudio, Preto -34G600A -",
-   "loja": "",
-   "preco": 1931.0,
-   "precoDe": 2515.0,
-   "precoComCupom": 1831.0,
-   "desconto": 23,
-   "cupom": "MELIMAISTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2DaUYdS",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_714205-MLA120725726433_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-16 14:30:14"
-  },
-  {
-   "id": "p19175",
-   "plataforma": "mercadolivre",
-   "produto": "Fone Bluetooth 5.4 Sem Fio Tws Kaidi Kd780 Graves Potentes Branco - R$ 38,39",
-   "loja": "",
-   "preco": 38.39,
-   "precoDe": 49.9,
-   "precoComCupom": null,
-   "desconto": 23,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/31JXnPS",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_827212-MLB104466894488_012026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-16 14:23:43"
   }
  ]
 }
