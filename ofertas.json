@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-17 08:35:42",
+ "atualizado": "2026-12-17 09:06:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23824",
+   "plataforma": "mercadolivre",
+   "produto": "Parafusadeira Furadeira Impacto Bateria 12v 3/8 + Maleta Preto 127/220v - R$ 88,99",
+   "loja": "",
+   "preco": 88.99,
+   "precoDe": 229.0,
+   "precoComCupom": null,
+   "desconto": 61,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/29SzerW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_706147-MLB93552647002_102025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-17 09:04:06"
+  },
   {
    "id": "p23262",
    "plataforma": "mercadolivre",
@@ -16,7 +32,23 @@
    "url": "https://meli.la/1teyWZy",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.webp",
    "emoji": "🖥️",
-   "visto": "2026-12-17 08:35:17"
+   "visto": "2026-12-17 08:47:29"
+  },
+  {
+   "id": "p6617",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto - R$ 607,05",
+   "loja": "",
+   "preco": 607.05,
+   "precoDe": 1999.0,
+   "precoComCupom": null,
+   "desconto": 70,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/27VkGvq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-17 08:43:08"
   },
   {
    "id": "p23823",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_654888-MLA105359507121_012026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-16 17:40:34"
-  },
-  {
-   "id": "p23799",
-   "plataforma": "shopee",
-   "produto": "SPOETRY Lâmpadas de leitura de computador Lâmpadas 33/50cm de tela LED Lâmpadas de mesa de 3 cores ajustáveis Lâmpadas",
-   "loja": "SPOETRY MALL",
-   "preco": 48.0,
-   "precoDe": 160.0,
-   "precoComCupom": 36.0,
-   "desconto": 70,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/BWCfSL9nG",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-muwxl3ea7h1fad",
-   "emoji": "📦",
-   "visto": "2026-12-16 17:36:49"
-  },
-  {
-   "id": "p23721",
-   "plataforma": "mercadolivre",
-   "produto": "Bateria Wap Li-ion 1500mah 12v Recarregável E Não Vicia - R$ 38,42",
-   "loja": "",
-   "preco": 38.42,
-   "precoDe": 109.0,
-   "precoComCupom": null,
-   "desconto": 65,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/12qAaGP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_873269-MLA95675188058_102025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-16 17:36:34"
   }
  ]
 }
