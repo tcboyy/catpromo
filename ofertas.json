@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-16 23:05:41",
+ "atualizado": "2026-12-16 23:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15442",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor 27 Aoc Gamer 27b30h3/57, Full Hd, Ips, 120hz, 1ms Cor Preto - R$ 581",
+   "loja": "",
+   "preco": 581.0,
+   "precoDe": 979.0,
+   "precoComCupom": 539.0,
+   "desconto": 41,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qngL9h",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828968-MLA100001080083_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-16 23:24:06"
+  },
+  {
+   "id": "p6697",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto - R$ 429,99",
+   "loja": "",
+   "preco": 429.99,
+   "precoDe": 599.0,
+   "precoComCupom": 356.0,
+   "desconto": 28,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1J2ijGh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-16 23:12:10"
+  },
   {
    "id": "p15615",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_702204-MLA121587935094_122026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-16 15:35:48"
-  },
-  {
-   "id": "p23793",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte",
-   "loja": "",
-   "preco": 439.99,
-   "precoDe": 799.9,
-   "precoComCupom": 373.0,
-   "desconto": 45,
-   "cupom": "JMLH18",
-   "cupomTexto": "",
-   "url": "https://meli.la/2UYYbJa",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-16 15:35:43"
-  },
-  {
-   "id": "p15509",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Python Fly B07 Cinza Com Suporte Lombar - R$ 499",
-   "loja": "",
-   "preco": 499.0,
-   "precoDe": 699.0,
-   "precoComCupom": null,
-   "desconto": 29,
-   "cupom": "6OMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1HTfJyp",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_655101-MLA114169346640_082026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-16 15:32:58"
   }
  ]
 }
