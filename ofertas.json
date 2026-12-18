@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-18 08:05:42",
+ "atualizado": "2026-12-18 08:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20994",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix Bk-x68 Preto Black Contour - R$ 208",
+   "loja": "",
+   "preco": 208.0,
+   "precoDe": 372.55,
+   "precoComCupom": 187.0,
+   "desconto": 44,
+   "cupom": "CORREAGORA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1bGox8W",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962317-MLA120692456748_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-18 08:31:09"
+  },
+  {
+   "id": "p15773",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Havit Fuxi H3 Bluetooth 5.2 Gamer Sem Fio – Áudio Imersivo, Microfone e Baixa Latência - R$ 211,90",
+   "loja": "",
+   "preco": 211.9,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "HORABLACK",
+   "cupomTexto": "",
+   "url": "https://meli.la/1WT3eFx",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970987-MLA99507080258_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-18 08:16:16"
+  },
   {
    "id": "p6824",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-17 18:12:54"
-  },
-  {
-   "id": "p6479",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte De Mesa Para Tv/monitor De 17 Até 30 Preto Nb F80 - R$ 89,41",
-   "loja": "",
-   "preco": 89.41,
-   "precoDe": 139.99,
-   "precoComCupom": null,
-   "desconto": 36,
-   "cupom": "APROVEITAAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Ubuyvt",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-17 18:12:49"
-  },
-  {
-   "id": "p23867",
-   "plataforma": "aliexpress",
-   "produto": "Tronsmart Caixa Som Bluetooth Bang 2 caixa de som, caixa de som grande sem fio Bluetooth com 90 W, clareza de 2.1 canais, 26 horas de reprod",
-   "loja": "Tronsmart Official Store",
-   "preco": 830.79,
-   "precoDe": 923.1,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "BRYAM80",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c3QkxGvR",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4e62c4241c134607aa623e4ad68f78eay.png",
-   "emoji": "🎧",
-   "visto": "2026-12-17 18:09:16"
   }
  ]
 }
