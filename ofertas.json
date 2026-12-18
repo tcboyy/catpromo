@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-18 01:36:42",
+ "atualizado": "2026-12-18 02:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22996",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer MSI MAG 275QF E20, 27 Pol, WQHD, Rapid IPS, 0.5ms, 200Hz, HDR, 115% sRGB, FreeSync/G-Sync, HDMI/DP",
+   "loja": "Terabyte Oficial",
+   "preco": 1264.99,
+   "precoDe": 2342.57,
+   "precoComCupom": 1081.0,
+   "desconto": 46,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/1CoZfVBLF",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mvn9v3qphtdu2f",
+   "emoji": "🖥️",
+   "visto": "2026-12-18 01:46:32"
+  },
+  {
+   "id": "p6046",
+   "plataforma": "shopee",
+   "produto": "Smartwatch Samsung Galaxy Fit 3 Sm-R390 Relógio Digital 40mm Grafite",
+   "loja": "Mega Byte Magazine",
+   "preco": 199.85,
+   "precoDe": 285.5,
+   "precoComCupom": 166.0,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/4B2NYzuxs5",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwf-mcjnhbqzlmww8c",
+   "emoji": "📱",
+   "visto": "2026-12-18 01:41:43"
+  },
+  {
+   "id": "p23887",
+   "plataforma": "shopee",
+   "produto": "SSD Lexar NVMe 1TB NM610 Pro M.2 2280 PCIe GEN 3 X4 - LNM610P001T-RNNNG",
+   "loja": "TNTinfoLoja",
+   "preco": 999.9,
+   "precoDe": 1162.67,
+   "precoComCupom": 846.0,
+   "desconto": 14,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/6L6s8fUPBG",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259e-mv7l9lz6fu2r68",
+   "emoji": "💾",
+   "visto": "2026-12-18 01:37:11"
+  },
   {
    "id": "p22798",
    "plataforma": "shopee",
@@ -97,22 +145,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-msdwkswxz4sn94",
    "emoji": "🪑",
    "visto": "2026-12-18 01:17:27"
-  },
-  {
-   "id": "p22996",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer MSI MAG 275QF E20, 27 Pol, WQHD, Rapid IPS, 0.5ms, 200Hz, HDR, 115% sRGB, FreeSync/G-Sync, HDMI/DP",
-   "loja": "Terabyte Oficial",
-   "preco": 1264.99,
-   "precoDe": 2342.57,
-   "precoComCupom": 1081.0,
-   "desconto": 46,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/1CoZfVBLF",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mvn9v3qphtdu2f",
-   "emoji": "🖥️",
-   "visto": "2026-12-18 01:17:22"
   },
   {
    "id": "p21804",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-17 18:08:54"
-  },
-  {
-   "id": "p15506",
-   "plataforma": "mercadolivre",
-   "produto": "Akko Tac75 He Teclado Magnético Rapid Trigger 75% Rgb Preto - R$ 368",
-   "loja": "",
-   "preco": 368.0,
-   "precoDe": 499.0,
-   "precoComCupom": 296.0,
-   "desconto": 26,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2fRbkeP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_779595-MLA116996889213_082026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-17 18:00:29"
-  },
-  {
-   "id": "p23866",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer HQ 24\" IPS Branco de 180Hz e 1ms - R$ 749",
-   "loja": "",
-   "preco": 749.0,
-   "precoDe": null,
-   "precoComCupom": 674.0,
-   "desconto": null,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2z9h3oJ",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_615120-MLA99432779362_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-17 17:52:02"
   }
  ]
 }
