@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-17 23:05:42",
+ "atualizado": "2026-12-17 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6644",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG UltraGear™ 24G411A-B 24\",FHD, 144Hz, 1ms (MBR), NVIDIA G-SYNC, AMD FreeSync, HDR10 - R$ 616,55",
+   "loja": "",
+   "preco": 616.55,
+   "precoDe": 749.0,
+   "precoComCupom": 554.0,
+   "desconto": 18,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1CAGPWa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-17 23:24:08"
+  },
+  {
+   "id": "p23683",
+   "plataforma": "mercadolivre",
+   "produto": "Caixa De Som Britânia Bluetooth 350w Rms Bcx4601 - R$ 329",
+   "loja": "",
+   "preco": 329.0,
+   "precoDe": 599.0,
+   "precoComCupom": 296.0,
+   "desconto": 45,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2nHpGKt",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_646726-MLA96882538671_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-17 23:12:07"
+  },
   {
    "id": "p15393",
    "plataforma": "mercadolivre",
@@ -513,22 +545,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_819888-MLB121823459355_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-17 19:50:01"
-  },
-  {
-   "id": "p6644",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG UltraGear™ 24G411A-B 24\",FHD, 144Hz, 1ms (MBR), NVIDIA G-SYNC, AMD FreeSync, HDR10 - R$ 649",
-   "loja": "",
-   "preco": 649.0,
-   "precoDe": null,
-   "precoComCupom": 584.0,
-   "desconto": null,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CAGPWa",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-17 19:45:44"
   },
   {
    "id": "p15479",
@@ -1265,22 +1281,6 @@
    "imagem": "https://a-static.mlcdn.com.br/1500x1500/bicicleta-aro-29-south-legend-mtb-21-marchas-shimano-freio-a-disco-aluminio/magazineluiza/224808600/3902b6bd9d76804b369ca9bed9970579.jpg",
    "emoji": "📦",
    "visto": "2026-12-17 15:38:52"
-  },
-  {
-   "id": "p20172",
-   "plataforma": "mercadolivre",
-   "produto": "Mercusys MC210 Câmera Segurança Wifi 2K 3MP 360° por TP-Link - R$ 104,92",
-   "loja": "",
-   "preco": 104.92,
-   "precoDe": 159.9,
-   "precoComCupom": 93.0,
-   "desconto": 34,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/1iq1NPZ",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949687-MLA107423093255_022026-P.webp",
-   "emoji": "📷",
-   "visto": "2026-12-17 15:36:11"
   }
  ]
 }
