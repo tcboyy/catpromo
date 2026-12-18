@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-18 02:05:42",
+ "atualizado": "2026-12-18 08:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6824",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 906,30",
+   "loja": "",
+   "preco": 906.3,
+   "precoDe": 1999.0,
+   "precoComCupom": null,
+   "desconto": 55,
+   "cupom": "M26ELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KTAXUM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-18 08:00:12"
+  },
   {
    "id": "p22996",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4e62c4241c134607aa623e4ad68f78eay.png",
    "emoji": "🎧",
    "visto": "2026-12-17 18:09:16"
-  },
-  {
-   "id": "p6414",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 419",
-   "loja": "",
-   "preco": 419.0,
-   "precoDe": 999.0,
-   "precoComCupom": 323.0,
-   "desconto": 58,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2G8USia",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-17 18:08:54"
   }
  ]
 }
