@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-19 20:05:41",
+ "atualizado": "2026-12-19 20:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15308",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
+   "loja": "",
+   "preco": 529.99,
+   "precoDe": 906.53,
+   "precoComCupom": 500.0,
+   "desconto": 42,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1ZDMAXC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-19 20:30:13"
+  },
+  {
+   "id": "p23973",
+   "plataforma": "mercadolivre",
+   "produto": "Placa De Vídeo Amd Radeon Leadertech Rx 580 8gb Gddr5 256bit - R$ 923,48",
+   "loja": "",
+   "preco": 923.48,
+   "precoDe": 1399.0,
+   "precoComCupom": 831.0,
+   "desconto": 34,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/32DK4jz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_790049-MLB122378476129_112026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-19 20:15:21"
+  },
+  {
+   "id": "p19511",
+   "plataforma": "mercadolivre",
+   "produto": "Google Play Gift Card R$ 150 (Digital) - R$ 150",
+   "loja": "",
+   "preco": 150.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2CNXm2q",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_600078-MLA115055119448_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-19 20:14:11"
+  },
   {
    "id": "p23972",
    "plataforma": "mercadolivre",
@@ -353,22 +401,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-19 15:42:04"
-  },
-  {
-   "id": "p15308",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
-   "loja": "",
-   "preco": 529.99,
-   "precoDe": 906.53,
-   "precoComCupom": 500.0,
-   "desconto": 42,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1ZDMAXC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-19 15:38:33"
   },
   {
    "id": "p23970",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_722306-MLB121741268805_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-19 12:27:00"
-  },
-  {
-   "id": "p22050",
-   "plataforma": "mercadolivre",
-   "produto": "Volante Gamer Logitech G920 Driving Force Xbox e PC Preto - R$ 1.628",
-   "loja": "",
-   "preco": 1628.0,
-   "precoDe": 1999.0,
-   "precoComCupom": 1379.0,
-   "desconto": 19,
-   "cupom": "BDNUJEN",
-   "cupomTexto": "",
-   "url": "https://meli.la/2jrwEfz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-19 12:26:55"
-  },
-  {
-   "id": "p16254",
-   "plataforma": "mercadolivre",
-   "produto": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dual Sim, Recursos IA -",
-   "loja": "",
-   "preco": 1257.0,
-   "precoDe": 2855.0,
-   "precoComCupom": 1169.0,
-   "desconto": 56,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1uugkkN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-19 12:22:21"
   }
  ]
 }
