@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-19 19:05:41",
+ "atualizado": "2026-12-19 20:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23972",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 6",
+   "loja": "",
+   "preco": 689.08,
+   "precoDe": 1039.0,
+   "precoComCupom": 620.0,
+   "desconto": 34,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nNMa1M",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-19 20:00:11"
+  },
+  {
+   "id": "p19886",
+   "plataforma": "shopee",
+   "produto": "Mousepad Gamer P/ Desktop Estampa Mapa Mundi 70X35CM Preto",
+   "loja": "MousePadStore",
+   "preco": 24.99,
+   "precoDe": 41.65,
+   "precoComCupom": null,
+   "desconto": 40,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/5VXnxHwGM8",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
+   "emoji": "🖱️",
+   "visto": "2026-12-19 19:53:06"
+  },
+  {
+   "id": "p15317",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Pc Gamer Industrial 150cm Com Estrutura Em Aço Preto - R$ 299,99",
+   "loja": "",
+   "preco": 299.99,
+   "precoDe": null,
+   "precoComCupom": 269.0,
+   "desconto": null,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2b2UnFq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981733-MLB111909240059_052026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-19 19:40:34"
+  },
   {
    "id": "p22051",
    "plataforma": "mercadolivre",
@@ -1123,22 +1171,6 @@
    "visto": "2026-12-19 12:30:35"
   },
   {
-   "id": "p23958",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 6",
-   "loja": "",
-   "preco": 689.08,
-   "precoDe": 1039.0,
-   "precoComCupom": 620.0,
-   "desconto": 34,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nNMa1M",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-19 12:28:08"
-  },
-  {
    "id": "p15730",
    "plataforma": "mercadolivre",
    "produto": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder - R$ 1.899",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.webp",
    "emoji": "📱",
    "visto": "2026-12-19 12:22:21"
-  },
-  {
-   "id": "p23592",
-   "plataforma": "mercadolivre",
-   "produto": "Notebook HP 200 G2i Intel Core 5-120U 16\" Intel Graphics RAM 16GB (1x16GB) DDR5 5200 SSD 256GB PCIe4x4 Windows 11 Home PLS SL - E30Q9AT#AK4 ",
-   "loja": "",
-   "preco": 3894.0,
-   "precoDe": 6424.0,
-   "precoComCupom": 3685.0,
-   "desconto": 39,
-   "cupom": "BDNUJEN",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vWWwH4",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_629750-MLA115552128914_082026-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-19 12:08:07"
-  },
-  {
-   "id": "p20467",
-   "plataforma": "mercadolivre",
-   "produto": "Creatina Growth Supplements Monohidratada em pó Sem sabor x 500g - R$ 69,99",
-   "loja": "",
-   "preco": 69.99,
-   "precoDe": 104.9,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "COMPRANOML",
-   "cupomTexto": "",
-   "url": "https://meli.la/2VPREc8",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_870227-MLA116260093488_092026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-19 12:01:24"
   }
  ]
 }
