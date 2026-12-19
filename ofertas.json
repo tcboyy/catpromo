@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 00:06:41",
+ "atualizado": "2026-12-19 00:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22230",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Gamer Lancer Healer Preto/branco - R$ 314,63",
+   "loja": "",
+   "preco": 314.63,
+   "precoDe": 899.9,
+   "precoComCupom": null,
+   "desconto": 65,
+   "cupom": "ELETROTECHMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KZcW5g",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_975109-MLB115898485129_082026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-19 00:14:20"
+  },
+  {
+   "id": "p23486",
+   "plataforma": "shopee",
+   "produto": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
+   "loja": "Magalu",
+   "preco": 5099.0,
+   "precoDe": 5203.06,
+   "precoComCupom": 4677.0,
+   "desconto": 2,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/70MXEfezPf",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mwsoqknns5xl89",
+   "emoji": "🎮",
+   "visto": "2026-12-19 00:09:03"
+  },
   {
    "id": "p15651",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_846714-MLA99464080574_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-18 17:28:28"
-  },
-  {
-   "id": "p21535",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Gamer Mecânico Sem Fio Tri-mode Gasket Abnt2 C/ Tela Preto Português Brasil - R$ 399,99",
-   "loja": "",
-   "preco": 399.99,
-   "precoDe": 499.9,
-   "precoComCupom": 359.0,
-   "desconto": 20,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/288cASt",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_825632-MLA110597557924_052026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-18 17:24:08"
-  },
-  {
-   "id": "p22546",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd Nvme M.2 2tb Gen 4.0 5000mb/s Darkplayer Pro Gamer Preto - R$ 1.611",
-   "loja": "",
-   "preco": 1611.0,
-   "precoDe": null,
-   "precoComCupom": 1511.0,
-   "desconto": null,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1p7PJns",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970702-MLB117427656319_092026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-18 17:12:08"
   }
  ]
 }
