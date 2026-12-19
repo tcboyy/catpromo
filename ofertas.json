@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-18 23:35:41",
+ "atualizado": "2026-12-19 00:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15651",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Red Girl - R$ 67,80",
+   "loja": "",
+   "preco": 67.8,
+   "precoDe": 99.9,
+   "precoComCupom": null,
+   "desconto": 32,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1pTRHxF",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908667-MLA112780553692_062026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-18 23:48:09"
+  },
+  {
+   "id": "p6569",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms - R$ 536,64",
+   "loja": "",
+   "preco": 536.64,
+   "precoDe": 799.0,
+   "precoComCupom": 496.0,
+   "desconto": 33,
+   "cupom": "VWMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2rxtSPy",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-18 23:36:13"
+  },
   {
    "id": "p23947",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_970702-MLB117427656319_092026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-18 17:12:08"
-  },
-  {
-   "id": "p23768",
-   "plataforma": "mercadolivre",
-   "produto": "Cooler Líquido AIO Geometric Future Eskimo 24 Junior com RGB - R$ 285,63",
-   "loja": "",
-   "preco": 285.63,
-   "precoDe": 609.92,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2SoknzR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_952234-MLA108664975207_032026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-18 17:04:52"
-  },
-  {
-   "id": "p20924",
-   "plataforma": "mercadolivre",
-   "produto": "Placa gráfica Gigabyte Radeon Rx 9050 Gaming Oc 8gb Gddr6 - R$ 2.548",
-   "loja": "",
-   "preco": 2548.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1J2KA7F",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_801416-MLA116120319105_082026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-18 17:00:12"
   }
  ]
 }
