@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 18:06:41",
+ "atualizado": "2026-12-19 18:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6697",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black Preto - R$ 439,90",
+   "loja": "",
+   "preco": 439.9,
+   "precoDe": 640.05,
+   "precoComCupom": 368.0,
+   "desconto": 31,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1J2ijGh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-19 18:34:39"
+  },
+  {
+   "id": "p15519",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Gamer Lancer Preta Healer - R$ 398,99",
+   "loja": "",
+   "preco": 398.99,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2PYUSBC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-19 18:10:36"
+  },
   {
    "id": "p6414",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_631391-MLA113365108049_062026-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-19 11:15:14"
-  },
-  {
-   "id": "p15784",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung 27\" FHD,120 Hz, HDMI, Preto, S3 - R$ 649,46",
-   "loja": "",
-   "preco": 649.46,
-   "precoDe": 1099.0,
-   "precoComCupom": 584.0,
-   "desconto": 41,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1K13i9c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_942580-MLA121686673285_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-19 11:00:16"
-  },
-  {
-   "id": "p23107",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Ergonômica De Escritorio Giratoria Suporte Lombar Branco Malha - R$ 413,79",
-   "loja": "",
-   "preco": 413.79,
-   "precoDe": 499.0,
-   "precoComCupom": null,
-   "desconto": 17,
-   "cupom": "VWMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1r43Wc5",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860512-MLB117639923831_092026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-19 10:50:48"
   }
  ]
 }
