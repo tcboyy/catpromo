@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-18 23:06:41",
+ "atualizado": "2026-12-18 23:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23947",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 7 5700 Am4 Com Cooler Amd Wraith - R$ 999,90",
+   "loja": "",
+   "preco": 999.9,
+   "precoDe": 1642.0,
+   "precoComCupom": 899.0,
+   "desconto": 39,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/1p2i4hB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653674-MLB119046270825_102026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-18 23:24:10"
+  },
+  {
+   "id": "p23749",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Gamer Ergonômica Giratória Reclinável Cor Vermelho Material do estofamento Couro sintético - R$ 489,99",
+   "loja": "",
+   "preco": 489.99,
+   "precoDe": 715.4,
+   "precoComCupom": 440.0,
+   "desconto": 32,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/2xN8tKG",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_834370-MLA112894765227_062026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-18 23:12:15"
+  },
   {
    "id": "p23766",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_801416-MLA116120319105_082026-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-18 17:00:12"
-  },
-  {
-   "id": "p15730",
-   "plataforma": "mercadolivre",
-   "produto": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder - R$ 1.899",
-   "loja": "",
-   "preco": 1899.0,
-   "precoDe": 2699.0,
-   "precoComCupom": null,
-   "desconto": 30,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/2UrQfLr",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-18 16:48:26"
-  },
-  {
-   "id": "p15470",
-   "plataforma": "mercadolivre",
-   "produto": "Fones de ouvido para jogos sem fio Redragon H510-PRO H510-PRO pretos com luz LED - R$ 275,90",
-   "loja": "",
-   "preco": 275.9,
-   "precoDe": 314.9,
-   "precoComCupom": null,
-   "desconto": 12,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1CyAnr2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-18 16:36:10"
   }
  ]
 }
