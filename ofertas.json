@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 08:35:41",
+ "atualizado": "2026-12-19 09:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20647",
+   "plataforma": "mercadolivre",
+   "produto": "Controlador com fio Advantage - Interruptor de controle com fio 2 cores preto - R$ 134,91",
+   "loja": "",
+   "preco": 134.91,
+   "precoDe": 249.0,
+   "precoComCupom": 121.0,
+   "desconto": 46,
+   "cupom": "DHIEBAK",
+   "cupomTexto": "",
+   "url": "https://meli.la/2b5V4j6",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803119-MLA96322355465_102025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-19 09:05:17"
+  },
+  {
+   "id": "p23950",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Usb Preto Com 7 Botoes - Havit Ms966se Sem Fio 10kdpi Cor Branco - R$ 159",
+   "loja": "",
+   "preco": 159.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2xkfrhW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_961373-MLA97119493251_112025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-19 09:00:29"
+  },
   {
    "id": "p23486",
    "plataforma": "shopee",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_786781-MLA109813421462_042026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-18 17:38:54"
-  },
-  {
-   "id": "p23920",
-   "plataforma": "magalu",
-   "produto": "Smartphone Samsung Galaxy A05 128GB 4G Wi-Fi Tela 6.7 Dual Chip 4GB",
-   "loja": "oficialamericanas",
-   "preco": 699.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://magazineluiza.onelink.me/589508454/35ey4wwc",
-   "imagem": "https://a-static.mlcdn.com.br/1500x1500/smartphone-samsung-galaxy-a05-128gb-4g-wi-fi-tela-6-7-dual-chip-4gb-ram-camera-dupla-selfie-8mp-prata/oficialamericanas/3592339/37acfada6878f99f73918ea9866775b0.jpeg",
-   "emoji": "📱",
-   "visto": "2026-12-18 17:34:28"
-  },
-  {
-   "id": "p23692",
-   "plataforma": "magalu",
-   "produto": "Nintendo Switch 2 2026 256GB 2 Controles Joy-Con Preto Bundle Nintendo Switch Sports Resort",
-   "loja": "Magalu",
-   "preco": 4299.0,
-   "precoDe": 4799.0,
-   "precoComCupom": 3699.0,
-   "desconto": 10,
-   "cupom": "INFLU300",
-   "cupomTexto": "",
-   "url": "https://magazineluiza.onelink.me/589508454/0w6ecu11",
-   "imagem": "https://a-static.mlcdn.com.br/1500x1500/nintendo-switch-2-2026-256gb-2-controles-joy-con-preto-bundle-nintendo-switch-sports-resort/magazineluiza/242951600/be81f5b0fc1883b83d6a6b71d0fc02bf.jpg",
-   "emoji": "🎮",
-   "visto": "2026-12-18 17:28:56"
   }
  ]
 }
