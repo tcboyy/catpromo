@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-19 13:05:42",
+ "atualizado": "2026-12-19 13:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22538",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Gamer Titorion TM-003, Switch Brown, ABNT2, para PC e Computador - R$ 184,20",
+   "loja": "",
+   "preco": 184.2,
+   "precoDe": 249.9,
+   "precoComCupom": null,
+   "desconto": 26,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2SnZf9r",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_688917-MLA119558241334_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-19 13:30:12"
+  },
+  {
+   "id": "p15291",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60% - R$ 193",
+   "loja": "",
+   "preco": 193.0,
+   "precoDe": 369.0,
+   "precoComCupom": null,
+   "desconto": 48,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2yUdHmK",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-19 13:25:25"
+  },
+  {
+   "id": "p23670",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram 8Gb 3200mhz Ddr4 Rgb Twoingames Cor Branca Pc/desktop - R$ 496,83",
+   "loja": "",
+   "preco": 496.83,
+   "precoDe": 899.9,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2GSb24Z",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_813082-MLA111245532356_052026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-19 13:15:11"
+  },
+  {
+   "id": "p20982",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Aoc 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 Preto 127/220v - R$ 399",
+   "loja": "",
+   "preco": 399.0,
+   "precoDe": 599.0,
+   "precoComCupom": 359.0,
+   "desconto": 33,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2CPdJhX",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728836-MLB92659416669_092025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-19 13:08:36"
+  },
   {
    "id": "p23720",
    "plataforma": "mercadolivre",
@@ -97,22 +161,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-19 12:28:08"
-  },
-  {
-   "id": "p20982",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Aoc 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 Preto 127/220v - R$ 399",
-   "loja": "",
-   "preco": 399.0,
-   "precoDe": 599.0,
-   "precoComCupom": 359.0,
-   "desconto": 33,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2CPdJhX",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728836-MLB92659416669_092025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-19 12:27:31"
   },
   {
    "id": "p15730",
@@ -577,22 +625,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-19 09:36:25"
-  },
-  {
-   "id": "p15291",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60% - R$ 193",
-   "loja": "",
-   "preco": 193.0,
-   "precoDe": 369.0,
-   "precoComCupom": null,
-   "desconto": 48,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2yUdHmK",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-19 09:30:13"
   },
   {
    "id": "p19538",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_953794-MLA121685511273_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-18 20:24:09"
-  },
-  {
-   "id": "p22918",
-   "plataforma": "shopee",
-   "produto": "Headset Gamer Hyperx Cloud III Preto Vermelho Drivers 53MM",
-   "loja": "Kabum",
-   "preco": 399.99,
-   "precoDe": null,
-   "precoComCupom": 342.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/1gL3pKW0pJ",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a0-mu2fpdhz03d204",
-   "emoji": "🎧",
-   "visto": "2026-12-18 20:21:54"
-  },
-  {
-   "id": "p20036",
-   "plataforma": "shopee",
-   "produto": "Smart Tv Philco 43\" Full Hd Roku Tv P43cra",
-   "loja": "Engage Eletro",
-   "preco": 1411.96,
-   "precoDe": 2664.08,
-   "precoComCupom": 1225.0,
-   "desconto": 47,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/7Ag0NQSwIR",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
-   "emoji": "🖥️",
-   "visto": "2026-12-18 20:21:43"
   }
  ]
 }
