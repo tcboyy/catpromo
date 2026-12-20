@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-20 08:05:41",
+ "atualizado": "2026-12-20 09:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23028",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Setup Gamer 150cm Industrial Escritório Pés Aço Preto - R$ 242,72",
+   "loja": "",
+   "preco": 242.72,
+   "precoDe": 289.99,
+   "precoComCupom": null,
+   "desconto": 16,
+   "cupom": "LARDECORADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1hn2J7p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_605050-MLA114688410424_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-20 09:00:08"
+  },
   {
    "id": "p23979",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-19 14:34:47"
-  },
-  {
-   "id": "p21412",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Sem Fio Logitech G Series Lightspeed G305 Preto - R$ 172,27",
-   "loja": "",
-   "preco": 172.27,
-   "precoDe": 369.9,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2BFeCBa",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939616-MLU69348111837_052023-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-19 14:30:20"
   }
  ]
 }
