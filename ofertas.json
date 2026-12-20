@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-20 19:36:41",
+ "atualizado": "2026-12-20 20:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6692",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4 - R$ 566,43",
+   "loja": "",
+   "preco": 566.43,
+   "precoDe": 999.0,
+   "precoComCupom": null,
+   "desconto": 43,
+   "cupom": "MELI8R",
+   "cupomTexto": "",
+   "url": "https://meli.la/15Wgjyk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-20 20:00:10"
+  },
+  {
+   "id": "p19780",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 6",
+   "loja": "",
+   "preco": 689.08,
+   "precoDe": 1039.0,
+   "precoComCupom": 633.0,
+   "desconto": 34,
+   "cupom": "ZUMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nNMa1M",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-20 19:45:06"
+  },
   {
    "id": "p23999",
    "plataforma": "mercadolivre",
@@ -209,22 +241,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-20 19:09:34"
-  },
-  {
-   "id": "p19780",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B - R$ 6",
-   "loja": "",
-   "preco": 689.08,
-   "precoDe": 1039.0,
-   "precoComCupom": 633.0,
-   "desconto": 34,
-   "cupom": "ZUMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nNMa1M",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-20 19:09:00"
   },
   {
    "id": "p15457",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_893594-MLA116195829919_082026-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-20 11:03:52"
-  },
-  {
-   "id": "p20805",
-   "plataforma": "mercadolivre",
-   "produto": "Controle sem fio DualSense - Edição Limitada Wolverine - Adamantium - R$ 465,40",
-   "loja": "",
-   "preco": 465.4,
-   "precoDe": 599.9,
-   "precoComCupom": null,
-   "desconto": 22,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2MTVUZV",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_724499-MLA118153311134_102026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-20 11:03:51"
   }
  ]
 }
