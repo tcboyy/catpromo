@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 21:35:42",
+ "atualizado": "2026-12-19 22:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19277",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4 - R$ 949,90",
+   "loja": "",
+   "preco": 949.9,
+   "precoDe": 1642.0,
+   "precoComCupom": 899.0,
+   "desconto": 42,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/11ppCR2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-19 22:00:13"
+  },
+  {
+   "id": "p22873",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Gamer 16gb Ddr4 3200mhz Memtech Udimm Para Pc - R$ 799",
+   "loja": "",
+   "preco": 799.0,
+   "precoDe": null,
+   "precoComCupom": 719.0,
+   "desconto": null,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1US1h9r",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632896-MLB121384761157_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-19 21:45:17"
+  },
   {
    "id": "p20959",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_813082-MLA111245532356_052026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-19 13:15:11"
-  },
-  {
-   "id": "p20982",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Aoc 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 Preto 127/220v - R$ 399",
-   "loja": "",
-   "preco": 399.0,
-   "precoDe": 599.0,
-   "precoComCupom": 359.0,
-   "desconto": 33,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2CPdJhX",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728836-MLB92659416669_092025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-19 13:08:36"
-  },
-  {
-   "id": "p23720",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Havit H2002yg Wireless/usb/3.5mm Drivers 50mm Cor Preto - R$ 296,76",
-   "loja": "",
-   "preco": 296.76,
-   "precoDe": 419.9,
-   "precoComCupom": 267.0,
-   "desconto": 29,
-   "cupom": "MELIMAISTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2fExo78",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750173-MLA88401758235_072025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-19 13:00:19"
   }
  ]
 }
