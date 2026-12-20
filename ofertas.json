@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 23:05:41",
+ "atualizado": "2026-12-19 23:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6692",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4 - R$ 566,43",
+   "loja": "",
+   "preco": 566.43,
+   "precoDe": 999.0,
+   "precoComCupom": null,
+   "desconto": 43,
+   "cupom": "MELI8R",
+   "cupomTexto": "",
+   "url": "https://meli.la/15Wgjyk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-19 23:29:06"
+  },
+  {
+   "id": "p20633",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Mousepad - Preto - R$ 69,90",
+   "loja": "",
+   "preco": 69.9,
+   "precoDe": 99.9,
+   "precoComCupom": 62.0,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2NWT4NY",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_832281-MLA115160281953_072026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-19 23:15:06"
+  },
   {
    "id": "p6553",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_981475-MLA112988961914_072026-P.webp",
    "emoji": "💻",
    "visto": "2026-12-19 13:56:59"
-  },
-  {
-   "id": "p23913",
-   "plataforma": "mercadolivre",
-   "produto": "Estação Energia Bluetti Premium 30 V2 Gerador Portátil 600w - R$ 2.299",
-   "loja": "",
-   "preco": 2299.0,
-   "precoDe": 3374.0,
-   "precoComCupom": null,
-   "desconto": 32,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/21B1ZfD",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612637-MLA96525912753_102025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-19 13:53:31"
-  },
-  {
-   "id": "p23960",
-   "plataforma": "mercadolivre",
-   "produto": "Powera Nscs0528-01 Capa Fina Para Nintendo Switch 2 Preto - R$ 44,91",
-   "loja": "",
-   "preco": 44.91,
-   "precoDe": 69.0,
-   "precoComCupom": null,
-   "desconto": 35,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2TnWUmV",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608407-MLA115591840876_092026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-19 13:49:17"
   }
  ]
 }
