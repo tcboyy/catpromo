@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-20 17:05:41",
+ "atualizado": "2026-12-20 17:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19312",
+   "plataforma": "mercadolivre",
+   "produto": "Water Cooler Gamdias Aura Gl360 Lite Preto Argb Am5 Lga 1851 - R$ 295,90",
+   "loja": "",
+   "preco": 295.9,
+   "precoDe": 399.98,
+   "precoComCupom": 266.0,
+   "desconto": 26,
+   "cupom": "OFFHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/15q1oAX",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_830234-MLA84301238818_052025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-20 17:34:06"
+  },
   {
    "id": "p20171",
    "plataforma": "mercadolivre",
@@ -16,7 +32,39 @@
    "url": "https://meli.la/33RmHy5",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_936114-MLA118084680490_102026-P.webp",
    "emoji": "📦",
-   "visto": "2026-12-20 17:02:58"
+   "visto": "2026-12-20 17:30:07"
+  },
+  {
+   "id": "p6549",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 999,89",
+   "loja": "",
+   "preco": 999.89,
+   "precoDe": null,
+   "precoComCupom": 899.0,
+   "desconto": null,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DTQKiz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-20 17:22:30"
+  },
+  {
+   "id": "p23802",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 299,90",
+   "loja": "",
+   "preco": 299.9,
+   "precoDe": 489.9,
+   "precoComCupom": null,
+   "desconto": 39,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2d1UR1f",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-20 17:15:09"
   },
   {
    "id": "p20151",
@@ -353,22 +401,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-20 14:30:06"
-  },
-  {
-   "id": "p23802",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 299,90",
-   "loja": "",
-   "preco": 299.9,
-   "precoDe": 489.9,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2d1UR1f",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-20 14:18:27"
   },
   {
    "id": "p15306",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_977921-MLA96972461760_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-20 07:23:14"
-  },
-  {
-   "id": "p21824",
-   "plataforma": "shopee",
-   "produto": "Suporte Base Controle PS5 GTA 6 GTA VI DualSense Gamer e PlayStation 5 Premium",
-   "loja": "3DPRIMELAB@",
-   "preco": 17.49,
-   "precoDe": 58.3,
-   "precoComCupom": null,
-   "desconto": 70,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/9KkWoTtwTx",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mruf4xc9lx5327",
-   "emoji": "🎮",
-   "visto": "2026-12-20 00:17:22"
-  },
-  {
-   "id": "p21892",
-   "plataforma": "mercadolivre",
-   "produto": "Extensão Elétrica Filtro de Linha 6 Tomadas 1 Universal 4 USB Carregamento Rápido Bivolt Cabo Reforçado 1,5 Metros Régua de Energia com Botã",
-   "loja": "",
-   "preco": 37.99,
-   "precoDe": 89.0,
-   "precoComCupom": null,
-   "desconto": 57,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2sn49Vq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_612533-MLA119359383681_102026-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-20 00:13:32"
   }
  ]
 }
