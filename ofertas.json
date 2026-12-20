@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-20 18:06:41",
+ "atualizado": "2026-12-20 18:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p16242",
+   "plataforma": "mercadolivre",
+   "produto": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartw",
+   "loja": "",
+   "preco": 249.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELI427",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qS5rhZ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-20 18:29:07"
+  },
+  {
+   "id": "p22221",
+   "plataforma": "mercadolivre",
+   "produto": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado - R$ 5.669",
+   "loja": "",
+   "preco": 5669.0,
+   "precoDe": 11999.0,
+   "precoComCupom": null,
+   "desconto": 53,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2STfhG2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-20 18:24:55"
+  },
+  {
+   "id": "p23983",
+   "plataforma": "mercadolivre",
+   "produto": "Adaptador Wi-Fi Davely para Computador e Notebook USB 3.0 Dual Band 2.4/5 Gigabit Com 2 Antenas Sinal Potente - R$ 26,90",
+   "loja": "",
+   "preco": 26.9,
+   "precoDe": 77.9,
+   "precoComCupom": null,
+   "desconto": 65,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/24JA98G",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_763340-MLA118570892493_102026-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-20 18:15:07"
+  },
   {
    "id": "p23991",
    "plataforma": "mercadolivre",
@@ -1043,22 +1091,6 @@
    "visto": "2026-12-20 10:43:51"
   },
   {
-   "id": "p23983",
-   "plataforma": "mercadolivre",
-   "produto": "Adaptador Wi-Fi Davely para Computador e Notebook USB 3.0 Dual Band 2.4/5 Gigabit Com 2 Antenas Sinal Potente - R$ 31,90",
-   "loja": "",
-   "preco": 31.9,
-   "precoDe": 77.9,
-   "precoComCupom": null,
-   "desconto": 59,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/24JA98G",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_763340-MLA118570892493_102026-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-20 10:41:21"
-  },
-  {
    "id": "p17321",
    "plataforma": "mercadolivre",
    "produto": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B - R$ 919,08",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mqpyfmxmyz2b69",
    "emoji": "💾",
    "visto": "2026-12-20 09:21:14"
-  },
-  {
-   "id": "p6415",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto - R$ 99,99",
-   "loja": "",
-   "preco": 99.99,
-   "precoDe": 199.0,
-   "precoComCupom": null,
-   "desconto": 50,
-   "cupom": "W9MELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vHjK3c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-20 09:17:16"
-  },
-  {
-   "id": "p23486",
-   "plataforma": "shopee",
-   "produto": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
-   "loja": "Magalu",
-   "preco": 5099.0,
-   "precoDe": 5203.06,
-   "precoComCupom": 4677.0,
-   "desconto": 2,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/3LTKGIVJ8V",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mwsoqknns5xl89",
-   "emoji": "🎮",
-   "visto": "2026-12-20 09:13:51"
   }
  ]
 }
