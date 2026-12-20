@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 22:05:42",
+ "atualizado": "2026-12-19 22:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19986",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus B650m Ayw Wi-fi B650 Amd Am5 Ddr5 Matx Preto Cinza-escuro - R$ 699",
+   "loja": "",
+   "preco": 699.0,
+   "precoDe": 1291.0,
+   "precoComCupom": 650.0,
+   "desconto": 46,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KwPRqB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_711855-MLA100039534581_122025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-19 22:30:07"
+  },
+  {
+   "id": "p19369",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Acer Nitro KG243Y P1bip 23,8″ | Full HD • 144Hz • 1ms VRB • IPS • HDMI • DisplayPort • ZeroFrame - R$ 569",
+   "loja": "",
+   "preco": 569.0,
+   "precoDe": 587.0,
+   "precoComCupom": 512.0,
+   "desconto": 3,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2y9dG4j",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-19 22:14:17"
+  },
   {
    "id": "p19277",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_688917-MLA119558241334_112026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-19 13:30:12"
-  },
-  {
-   "id": "p15291",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60% - R$ 193",
-   "loja": "",
-   "preco": 193.0,
-   "precoDe": 369.0,
-   "precoComCupom": null,
-   "desconto": 48,
-   "cupom": "LARCONECTADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2yUdHmK",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-19 13:25:25"
-  },
-  {
-   "id": "p23670",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram 8Gb 3200mhz Ddr4 Rgb Twoingames Cor Branca Pc/desktop - R$ 496,83",
-   "loja": "",
-   "preco": 496.83,
-   "precoDe": 899.9,
-   "precoComCupom": null,
-   "desconto": 45,
-   "cupom": "MELIMAISTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2GSb24Z",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_813082-MLA111245532356_052026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-19 13:15:11"
   }
  ]
 }
