@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-20 00:36:42",
+ "atualizado": "2026-12-20 07:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6552",
+   "plataforma": "mercadolivre",
+   "produto": "Caixa de Som Philco PCX6700 Amplificada 650W Ex Bass - R$ 517,99",
+   "loja": "",
+   "preco": 517.99,
+   "precoDe": 899.0,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "ELETRO2011",
+   "cupomTexto": "",
+   "url": "https://meli.la/1oFJ75d",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_977921-MLA96972461760_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-20 07:23:14"
+  },
   {
    "id": "p15409",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_641445-MLA107256158981_022026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-19 14:16:11"
-  },
-  {
-   "id": "p23865",
-   "plataforma": "mercadolivre",
-   "produto": "Parafusadeira Furadeira Á Bateria 3/8 12v Litio Recarregável Amarelo/preto 110v/220v - R$ 59,98",
-   "loja": "",
-   "preco": 59.98,
-   "precoDe": 109.9,
-   "precoComCupom": null,
-   "desconto": 45,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2e3YYec",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981755-MLB101180850130_122025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-19 14:15:43"
   }
  ]
 }
