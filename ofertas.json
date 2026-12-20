@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-20 16:06:41",
+ "atualizado": "2026-12-20 16:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19538",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 27\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 27G5",
+   "loja": "",
+   "preco": 849.0,
+   "precoDe": 949.0,
+   "precoComCupom": null,
+   "desconto": 11,
+   "cupom": "SEMPREOFF",
+   "cupomTexto": "",
+   "url": "https://meli.la/2KxWMKS",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_890719-MLA119028291406_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-20 16:29:05"
+  },
+  {
+   "id": "p19923",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Titorion Gamer 60% com Switch Marrom e Layout ABNT2 - R$ 159,90",
+   "loja": "",
+   "preco": 159.9,
+   "precoDe": 249.9,
+   "precoComCupom": null,
+   "desconto": 36,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1yeLt5f",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_600122-MLA99994206687_112025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-20 16:15:05"
+  },
   {
    "id": "p15610",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_653528-MLA105019441520_012026-P.webp",
    "emoji": "📱",
    "visto": "2026-12-20 00:00:52"
-  },
-  {
-   "id": "p23977",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto - R$ 699,99",
-   "loja": "",
-   "preco": 699.99,
-   "precoDe": 1090.0,
-   "precoComCupom": null,
-   "desconto": 36,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/27VkGvq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-19 23:53:07"
-  },
-  {
-   "id": "p23976",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Acer Sem Fio Amr100 Compacto Ergonômico 1600 Dpi Cor Preto - R$ 29,90",
-   "loja": "",
-   "preco": 29.9,
-   "precoDe": 80.56,
-   "precoComCupom": null,
-   "desconto": 63,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1veTLEo",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_628128-MLA95671230060_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-19 23:46:36"
   }
  ]
 }
