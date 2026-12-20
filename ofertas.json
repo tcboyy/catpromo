@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-19 21:06:41",
+ "atualizado": "2026-12-19 21:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20959",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus Para Amd Am4 Tuf Gaming A520m-plus Wifi Matx Preto - R$ 742,21",
+   "loja": "",
+   "preco": 742.21,
+   "precoDe": null,
+   "precoComCupom": 667.0,
+   "desconto": null,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1pav94h",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_847232-MLA99453735822_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-19 21:30:14"
+  },
+  {
+   "id": "p23140",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Tcl 25 Polegadas Qd-Mini Led Full Hd G64 300hz 1ms (Gtg) Freesync Hdr 600 Nits 25g64 - R$ 1.279",
+   "loja": "",
+   "preco": 1279.0,
+   "precoDe": null,
+   "precoComCupom": 1179.0,
+   "desconto": null,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1RLmasZ",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_775433-MLA115998412954_092026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-19 21:15:33"
+  },
   {
    "id": "p15331",
    "plataforma": "shopee",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_750173-MLA88401758235_072025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-19 13:00:19"
-  },
-  {
-   "id": "p20414",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Sem Fio Gamer Base Carregamento 12000dpi Titorion Velar Paw3311 Tri-Mode (Dongle 2,4GHz, Bluetooth e cabo) Preto - R$ 129,90",
-   "loja": "",
-   "preco": 129.9,
-   "precoDe": 299.9,
-   "precoComCupom": null,
-   "desconto": 57,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2NmJwSM",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_677021-MLA105361369435_012026-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-19 12:45:25"
-  },
-  {
-   "id": "p23959",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 Nvme 1tb 2280 Nv3 Kingston Azul-escuro - R$ 1.156",
-   "loja": "",
-   "preco": 1156.0,
-   "precoDe": null,
-   "precoComCupom": 1056.0,
-   "desconto": null,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2c21CdR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_896716-MLB90454018193_082025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-19 12:42:19"
   }
  ]
 }
