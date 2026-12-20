@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-20 07:36:42",
+ "atualizado": "2026-12-20 08:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23979",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Presidente Giratória Blidshop - R$ 299,90",
+   "loja": "",
+   "preco": 299.9,
+   "precoDe": 1299.0,
+   "precoComCupom": null,
+   "desconto": 77,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2UBZjfh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_714902-MLB112366035812_062026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-20 07:57:54"
+  },
   {
    "id": "p6552",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_939616-MLU69348111837_052023-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-19 14:30:20"
-  },
-  {
-   "id": "p15901",
-   "plataforma": "mercadolivre",
-   "produto": "Impressora Multifuncional HP DeskJet Ink Advantage 2975 Colorida 1 USB 2.0 de alta velocidade Wi-Fi de banda dupla - 100 a 240 VCA - AJ4Y4A#",
-   "loja": "",
-   "preco": 459.99,
-   "precoDe": 712.86,
-   "precoComCupom": null,
-   "desconto": 35,
-   "cupom": "DESCONTOS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1mcmi4m",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_641445-MLA107256158981_022026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-19 14:16:11"
   }
  ]
 }
