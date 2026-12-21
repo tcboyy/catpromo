@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-20 23:36:43",
+ "atualizado": "2026-12-21 00:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22015",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode - R$ 179,91",
+   "loja": "",
+   "preco": 179.91,
+   "precoDe": 208.67,
+   "precoComCupom": 143.0,
+   "desconto": 14,
+   "cupom": "MELIF8",
+   "cupomTexto": "",
+   "url": "https://meli.la/16WvfHF",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_692594-MLA115302567291_072026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-21 00:02:05"
+  },
+  {
+   "id": "p23766",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Computador Gamer 9409 Madesa - Preto Preto - R$ 339,98",
+   "loja": "",
+   "preco": 339.98,
+   "precoDe": 399.98,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2GjgdqN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924413-MLB50137117266_052022-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-20 23:48:13"
+  },
   {
    "id": "p23957",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_702204-MLA121587935094_122026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-20 13:19:38"
-  },
-  {
-   "id": "p22563",
-   "plataforma": "mercadolivre",
-   "produto": "Watercooler Redragon Gamerstorm LE360 RD ARGB Preto de 360mm - R$ 337,41",
-   "loja": "",
-   "preco": 337.41,
-   "precoDe": 514.9,
-   "precoComCupom": 303.0,
-   "desconto": 34,
-   "cupom": "MELIMAISTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/2ssRcin",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_914970-MLA115055275442_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-20 13:15:05"
-  },
-  {
-   "id": "p23982",
-   "plataforma": "magalu",
-   "produto": "Bastão de LED JBL PartyLight Stick JBLPLSTICK Bluetooth",
-   "loja": "Magalu",
-   "preco": 269.1,
-   "precoDe": 899.0,
-   "precoComCupom": null,
-   "desconto": 70,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://magazineluiza.onelink.me/589508454/3dlvt6i4",
-   "imagem": "https://a-static.mlcdn.com.br/1500x1500/bastao-de-led-jbl-partylight-stick-jblplstick-bluetooth/magazineluiza/238929300/30bc431ceff1ee8763188c6544ce44ba.jpg",
-   "emoji": "📦",
-   "visto": "2026-12-20 13:10:49"
   }
  ]
 }
