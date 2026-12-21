@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-20 21:05:41",
+ "atualizado": "2026-12-20 21:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19448",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto - R$ 73,01",
+   "loja": "",
+   "preco": 73.01,
+   "precoDe": 143.43,
+   "precoComCupom": null,
+   "desconto": 49,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2VsWN3P",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-20 21:30:06"
+  },
+  {
+   "id": "p6414",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto - R$ 399",
+   "loja": "",
+   "preco": 399.0,
+   "precoDe": 599.0,
+   "precoComCupom": null,
+   "desconto": 33,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2G8USia",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-20 21:16:06"
+  },
   {
    "id": "p15645",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_604192-MLA99991317979_112025-P.webp",
    "emoji": "🔌",
    "visto": "2026-12-20 11:30:06"
-  },
-  {
-   "id": "p22861",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 655,50",
-   "loja": "",
-   "preco": 655.5,
-   "precoDe": 897.0,
-   "precoComCupom": 621.0,
-   "desconto": 27,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XaXNsw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-20 11:23:21"
-  },
-  {
-   "id": "p23986",
-   "plataforma": "mercadolivre",
-   "produto": "Kit De Switches Táteis Com 24 Bullet B A113b - R$ 15,92",
-   "loja": "",
-   "preco": 15.92,
-   "precoDe": 58.83,
-   "precoComCupom": null,
-   "desconto": 73,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2vdghhd",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_765988-MLA119191492698_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-20 11:20:46"
   }
  ]
 }
