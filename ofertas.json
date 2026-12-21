@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-21 08:06:41",
+ "atualizado": "2026-12-21 08:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23680",
+   "plataforma": "shopee",
+   "produto": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
+   "loja": "Magalu",
+   "preco": 5200.98,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/9AR8kkZuuY",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mts1j9idb7k0a0",
+   "emoji": "🎮",
+   "visto": "2026-12-21 08:27:52"
+  },
+  {
+   "id": "p24021",
+   "plataforma": "shopee",
+   "produto": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
+   "loja": "Magalu",
+   "preco": 5099.0,
+   "precoDe": 5203.06,
+   "precoComCupom": 4599.0,
+   "desconto": 2,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/3LTKGIVJ8V",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mwsoqknns5xl89",
+   "emoji": "🎮",
+   "visto": "2026-12-21 08:27:52"
+  },
   {
    "id": "p24020",
    "plataforma": "mercadolivre",
@@ -497,22 +529,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mto8mx5gqz2a51",
    "emoji": "📱",
    "visto": "2026-12-21 00:11:16"
-  },
-  {
-   "id": "p23486",
-   "plataforma": "shopee",
-   "produto": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony",
-   "loja": "Magalu",
-   "preco": 5099.0,
-   "precoDe": 5203.06,
-   "precoComCupom": 4599.0,
-   "desconto": 2,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/3LTKGIVJ8V",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mwsoqknns5xl89",
-   "emoji": "🎮",
-   "visto": "2026-12-21 00:07:19"
   },
   {
    "id": "p22015",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_881274-MLA101795847528_122025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-20 18:03:59"
-  },
-  {
-   "id": "p15658",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Aula F75 Layout 75 RGB Hot Swappable Switch Ash Wood V3 Formato US - R$ 342",
-   "loja": "",
-   "preco": 342.0,
-   "precoDe": 799.0,
-   "precoComCupom": 314.0,
-   "desconto": 57,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1RW83Lk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703337-MLA99974409173_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-20 18:00:07"
   }
  ]
 }
