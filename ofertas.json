@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-21 17:35:41",
+ "atualizado": "2026-12-21 18:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19875",
+   "plataforma": "mercadolivre",
+   "produto": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g - R$ 34,90",
+   "loja": "",
+   "preco": 34.9,
+   "precoDe": 64.9,
+   "precoComCupom": null,
+   "desconto": 46,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1A5dB6K",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662415-MLA97812910758_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-21 18:00:58"
+  },
+  {
+   "id": "p22861",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 621",
+   "loja": "",
+   "preco": 621.0,
+   "precoDe": 897.0,
+   "precoComCupom": null,
+   "desconto": 31,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1SiLzKn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-21 17:44:24"
+  },
+  {
+   "id": "p23741",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Gamer 8gb Ddr4 3200mhz Memtech Udimm Para Pc - R$ 479,19",
+   "loja": "",
+   "preco": 479.19,
+   "precoDe": 548.9,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/324vuPb",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-21 17:36:21"
+  },
   {
    "id": "p24038",
    "plataforma": "mercadolivre",
@@ -145,22 +193,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_686296-MLA119480960199_102026-P.webp",
    "emoji": "🔌",
    "visto": "2026-12-21 16:41:17"
-  },
-  {
-   "id": "p19875",
-   "plataforma": "mercadolivre",
-   "produto": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g - R$ 34,90",
-   "loja": "",
-   "preco": 34.9,
-   "precoDe": 64.9,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1A5dB6K",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662415-MLA97812910758_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-21 16:34:32"
   },
   {
    "id": "p19268",
@@ -723,22 +755,6 @@
    "visto": "2026-12-21 13:22:08"
   },
   {
-   "id": "p22861",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 621",
-   "loja": "",
-   "preco": 621.0,
-   "precoDe": 897.0,
-   "precoComCupom": null,
-   "desconto": 31,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1SiLzKn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-21 13:16:05"
-  },
-  {
    "id": "p21812",
    "plataforma": "shopee",
    "produto": "Bundle Nintendo Switch 2 + Mario Kart World Preto",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_731011-MLA99850412233_112025-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-21 10:54:17"
-  },
-  {
-   "id": "p15308",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
-   "loja": "",
-   "preco": 529.99,
-   "precoDe": 906.53,
-   "precoComCupom": 500.0,
-   "desconto": 42,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2u5Kb2m",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-21 10:50:24"
   }
  ]
 }
