@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-22 08:06:42",
+ "atualizado": "2026-12-22 08:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22557",
+   "plataforma": "shopee",
+   "produto": "Controle para Xbox sem Fio Microsoft",
+   "loja": "Magalu",
+   "preco": 368.39,
+   "precoDe": null,
+   "precoComCupom": 321.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/9ARAM1rCL6",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-muwgbftmnqis4f",
+   "emoji": "🎮",
+   "visto": "2026-12-22 08:33:31"
+  },
+  {
+   "id": "p24060",
+   "plataforma": "shopee",
+   "produto": "Console Nintendo Switch 2 – Modelo Nacional",
+   "loja": "NegociuN",
+   "preco": 4012.9,
+   "precoDe": 5989.4,
+   "precoComCupom": 3609.0,
+   "desconto": 33,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/LplImK5fl",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mqm71s2ir9q819",
+   "emoji": "🎮",
+   "visto": "2026-12-22 08:29:29"
+  },
+  {
+   "id": "p19542",
+   "plataforma": "mercadolivre",
+   "produto": "Mousepad Gamer Abstract Liquid Todos Tamanhos Profissional - R$ 34,99",
+   "loja": "",
+   "preco": 34.99,
+   "precoDe": 44.9,
+   "precoComCupom": 29.0,
+   "desconto": 22,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/33ZNVQ2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929132-MLB120945541583_112026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-22 08:24:40"
+  },
   {
    "id": "p21890",
    "plataforma": "shopee",
@@ -97,22 +145,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mrm0kbay96o614",
    "emoji": "💻",
    "visto": "2026-12-22 00:37:01"
-  },
-  {
-   "id": "p24056",
-   "plataforma": "shopee",
-   "produto": "Console Nintendo Switch 2 – Modelo Nacional",
-   "loja": "NegociuN",
-   "preco": 4012.9,
-   "precoDe": 5989.4,
-   "precoComCupom": 3609.0,
-   "desconto": 33,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/LplImK5fl",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mqm71s2ir9q819",
-   "emoji": "🎮",
-   "visto": "2026-12-22 00:32:45"
   },
   {
    "id": "p22184",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_820377-MLA124174575485_122026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-21 15:48:24"
-  },
-  {
-   "id": "p22455",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR - R$ 546",
-   "loja": "",
-   "preco": 546.0,
-   "precoDe": 899.0,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Wq9MDj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-21 15:38:13"
-  },
-  {
-   "id": "p23989",
-   "plataforma": "mercadolivre",
-   "produto": "Webcam Full HD 1080p com Microfone USB Plug & Play Foco Automático Para PC Notebook Zoom Teams Meet Skype YouTube Discord e Mais – Ideal par",
-   "loja": "",
-   "preco": 33.9,
-   "precoDe": 59.99,
-   "precoComCupom": null,
-   "desconto": 43,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2t9UhzM",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_900916-MLA121722214134_122026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-21 15:33:58"
   }
  ]
 }
