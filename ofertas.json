@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-21 21:05:43",
+ "atualizado": "2026-12-21 21:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24047",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Estilo Industrial Para Escritório 150cm Com Pés Metal Preto - R$ 262,99",
+   "loja": "",
+   "preco": 262.99,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2J9pja5",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_869282-MLB118363239348_102026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-21 21:23:15"
+  },
+  {
+   "id": "p15887",
+   "plataforma": "mercadolivre",
+   "produto": "Projetor HY320 Hardline Smart TV Android WiFi 6 390 ANSI 1200 Lumens Full HD 1080P Suporte 4K HDMI Bluetooth 85-200 Polegadas Alto Falante C",
+   "loja": "",
+   "preco": 205.13,
+   "precoDe": 365.99,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "PROMOTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1vYm5Z1",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_784663-MLA117801956087_092026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-21 21:12:15"
+  },
   {
    "id": "p23670",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_901548-MLA99506681240_112025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-21 12:46:04"
-  },
-  {
-   "id": "p22943",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
-   "loja": "",
-   "preco": 553.12,
-   "precoDe": 659.0,
-   "precoComCupom": null,
-   "desconto": 16,
-   "cupom": "ZUMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1J8B8oH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-21 12:45:55"
-  },
-  {
-   "id": "p24030",
-   "plataforma": "mercadolivre",
-   "produto": "Fone Headset Gamer Com Fio Jbl Quantum 100m2 C/ Microfone Cor Preto - R$ 183",
-   "loja": "",
-   "preco": 183.0,
-   "precoDe": 399.0,
-   "precoComCupom": 137.0,
-   "desconto": 54,
-   "cupom": "HSMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2KjJ1r6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_690747-MLA108304068537_032026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-21 12:45:47"
   }
  ]
 }
