@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-22 20:05:43",
+ "atualizado": "2026-12-22 20:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22051",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% Tela Tft Preto Estrelado Português Brasil - R$ 298,99",
+   "loja": "",
+   "preco": 298.99,
+   "precoDe": 388.0,
+   "precoComCupom": null,
+   "desconto": 23,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1RftNnq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957382-MLB111382086944_052026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-22 20:15:19"
+  },
+  {
+   "id": "p22221",
+   "plataforma": "mercadolivre",
+   "produto": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado - R$ 5.669",
+   "loja": "",
+   "preco": 5669.0,
+   "precoDe": 11999.0,
+   "precoComCupom": null,
+   "desconto": 53,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2CzqAtW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-22 20:07:50"
+  },
   {
    "id": "p20336",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-22 11:48:17"
-  },
-  {
-   "id": "p6553",
-   "plataforma": "mercadolivre",
-   "produto": "Fone De Ouvido Preto Havit Gamenote Fuxi-h6 - Black - R$ 208,90",
-   "loja": "",
-   "preco": 208.9,
-   "precoDe": null,
-   "precoComCupom": 188.0,
-   "desconto": null,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/22z7dKT",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_947213-MLA99416728000_112025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-22 11:36:41"
-  },
-  {
-   "id": "p6549",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 1tb Sandisk Plus Nvme 2280 - R$ 1.013",
-   "loja": "",
-   "preco": 1013.0,
-   "precoDe": 1183.0,
-   "precoComCupom": null,
-   "desconto": 14,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/2XyyjKW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-22 11:33:01"
   }
  ]
 }
