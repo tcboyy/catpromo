@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-22 01:05:41",
+ "atualizado": "2026-12-22 07:35:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24057",
+   "plataforma": "shopee",
+   "produto": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits 90YV0MP2-M0NA00",
+   "loja": "TNTinfo Filial_ES",
+   "preco": 4319.9,
+   "precoDe": 5538.33,
+   "precoComCupom": 3882.0,
+   "desconto": 22,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/5qAiJkJyQU",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mwhaph7glb7ra0",
+   "emoji": "🎮",
+   "visto": "2026-12-22 07:32:59"
+  },
   {
    "id": "p20036",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_900916-MLA121722214134_122026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-21 15:33:58"
-  },
-  {
-   "id": "p16011",
-   "plataforma": "mercadolivre",
-   "produto": "Celular Smartphone Realme C73 256gb 8gb Ram Dual Sim 120hz 6000mAh Verde - R$ 1.139",
-   "loja": "",
-   "preco": 1139.0,
-   "precoDe": 1699.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "ULTIMACHANCE",
-   "cupomTexto": "",
-   "url": "https://meli.la/29V6JkK",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_810222-MLA124023865093_122026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-21 15:25:24"
   }
  ]
 }
