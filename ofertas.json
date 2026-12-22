@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-22 13:35:43",
+ "atualizado": "2026-12-22 14:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6569",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms - R$ 536,64",
+   "loja": "",
+   "preco": 536.64,
+   "precoDe": 799.0,
+   "precoComCupom": 496.0,
+   "desconto": 33,
+   "cupom": "MELI5L",
+   "cupomTexto": "",
+   "url": "https://meli.la/1BXXGjr",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-22 13:48:24"
+  },
+  {
+   "id": "p24074",
+   "plataforma": "mercadolivre",
+   "produto": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador - R$ 59,96",
+   "loja": "",
+   "preco": 59.96,
+   "precoDe": 149.9,
+   "precoComCupom": null,
+   "desconto": 60,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2wSJuzu",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-22 13:42:04"
+  },
+  {
+   "id": "p19471",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Cooler Master Mwe 750 V3 750w Atx 3.1 Preto - R$ 419",
+   "loja": "",
+   "preco": 419.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1pk2x66",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663942-MLA116503586141_082026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-22 13:38:30"
+  },
   {
    "id": "p15470",
    "plataforma": "mercadolivre",
@@ -947,22 +995,6 @@
    "visto": "2026-12-22 09:11:47"
   },
   {
-   "id": "p6569",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gigabyte Gs24f14 23.8 Pol Full Hd Ips 144hz 1ms - R$ 536,64",
-   "loja": "",
-   "preco": 536.64,
-   "precoDe": 799.0,
-   "precoComCupom": 496.0,
-   "desconto": 33,
-   "cupom": "MELI5L",
-   "cupomTexto": "",
-   "url": "https://meli.la/1BXXGjr",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-22 09:09:18"
-  },
-  {
    "id": "p6617",
    "plataforma": "mercadolivre",
    "produto": "Monitor Gamer Philips Evnia 27'' Ips 144Hz 0.5ms Fhd27m2n3200nf Preto - R$ 681,45",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
    "emoji": "🖥️",
    "visto": "2026-12-22 07:40:03"
-  },
-  {
-   "id": "p24057",
-   "plataforma": "shopee",
-   "produto": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits 90YV0MP2-M0NA00",
-   "loja": "TNTinfo Filial_ES",
-   "preco": 4319.9,
-   "precoDe": 5538.33,
-   "precoComCupom": 3882.0,
-   "desconto": 22,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/5qAiJkJyQU",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a4-mwhaph7glb7ra0",
-   "emoji": "🎮",
-   "visto": "2026-12-22 07:32:59"
-  },
-  {
-   "id": "p22996",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer MSI MAG 275QF E20, 27 Pol, WQHD, Rapid IPS, 0.5ms, 200Hz, HDR, 115% sRGB, FreeSync/G-Sync, HDMI/DP",
-   "loja": "Terabyte Oficial",
-   "preco": 1204.99,
-   "precoDe": 2317.29,
-   "precoComCupom": 1016.0,
-   "desconto": 48,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/4qIAfd65Ie",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82589-mvn9v3qphtdu2f",
-   "emoji": "🖥️",
-   "visto": "2026-12-22 00:41:12"
   }
  ]
 }
