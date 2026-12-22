@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-22 14:05:41",
+ "atualizado": "2026-12-22 14:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24077",
+   "plataforma": "aliexpress",
+   "produto": "Fones de Ouvido Lenovo TWS Sem Fio Bluetooth 6.0 com Som HiFi e Redução de Ruído ENC para Chamadas, Headset para Jogos e Esportes com Microf",
+   "loja": "LENOVO EARPHONES FLAGSHIP Store",
+   "preco": 69.42,
+   "precoDe": 163.0,
+   "precoComCupom": null,
+   "desconto": 57,
+   "cupom": "1OCODEO1",
+   "cupomTexto": "",
+   "url": "https://s.click.aliexpress.com/e/_c40W80ng",
+   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S73519dc7d02f4ba3913d256783589c3bh.jpg",
+   "emoji": "🎧",
+   "visto": "2026-12-22 14:35:19"
+  },
+  {
+   "id": "p24076",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Gamer Mecânico Attack Shark X68 HE com Switches Magnéticos e RGB - R$ 294,69",
+   "loja": "",
+   "preco": 294.69,
+   "precoDe": 355.99,
+   "precoComCupom": null,
+   "desconto": 17,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2YxWjZ8",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_666202-MLA91890593419_092025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-22 14:12:18"
+  },
   {
    "id": "p6569",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_929132-MLB120945541583_112026-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-22 08:24:40"
-  },
-  {
-   "id": "p21890",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
-   "loja": "Magalu",
-   "preco": 759.05,
-   "precoDe": null,
-   "precoComCupom": 670.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/3qPdSfBdF9",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825az-mvgb1ri5iuiyaa",
-   "emoji": "🖥️",
-   "visto": "2026-12-22 07:56:42"
-  },
-  {
-   "id": "p24058",
-   "plataforma": "shopee",
-   "produto": "Smart Tv Philco 43\" Full Hd Roku Tv P43cra",
-   "loja": "Engage Eletro",
-   "preco": 1411.96,
-   "precoDe": 2664.08,
-   "precoComCupom": 1207.0,
-   "desconto": 47,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/8poJRFNvEW",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
-   "emoji": "🖥️",
-   "visto": "2026-12-22 07:40:03"
   }
  ]
 }
