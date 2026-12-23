@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-23 07:35:42",
+ "atualizado": "2026-12-23 08:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15912",
+   "plataforma": "mercadolivre",
+   "produto": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD, Wifi AC e 4G, Full ",
+   "loja": "",
+   "preco": 970.0,
+   "precoDe": 1475.0,
+   "precoComCupom": null,
+   "desconto": 34,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ff5fCP",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748310-MLA119940540003_102026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-23 07:58:15"
+  },
   {
    "id": "p21715",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-22 20:07:50"
-  },
-  {
-   "id": "p20336",
-   "plataforma": "mercadolivre",
-   "produto": "Fone De Ouvido Bluetooth JBL Wave Buds 2 Fit Preto - R$ 265,05",
-   "loja": "",
-   "preco": 265.05,
-   "precoDe": 450.0,
-   "precoComCupom": null,
-   "desconto": 41,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2HC7q5U",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_705864-MLA99523953334_122025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-22 20:04:17"
   }
  ]
 }
