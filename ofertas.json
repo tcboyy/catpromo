@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-23 19:36:41",
+ "atualizado": "2026-12-23 20:05:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6583",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte De Alimentacao 750w Gp750 80 Plus Bronze Gamemax Cor Preto - R$ 306,80",
+   "loja": "",
+   "preco": 306.8,
+   "precoDe": 495.74,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1r2tsg7",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_839957-MLA51042406043_082022-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-23 20:03:30"
+  },
+  {
+   "id": "p16333",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Portátil 15.6 1080p Fhd Ips Com Hdmi Usb Preto 127/220v - R$ 358,59",
+   "loja": "",
+   "preco": 358.59,
+   "precoDe": 699.0,
+   "precoComCupom": 322.0,
+   "desconto": 49,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2BiVPuk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-23 19:53:56"
+  },
+  {
+   "id": "p19856",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Pad Gamer Grande 90x40cm Titorion Dragão Chinês Preto Borracha Tecido - R$ 49,90",
+   "loja": "",
+   "preco": 49.9,
+   "precoDe": 99.9,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1v6HvNr",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_925266-MLA84858851063_052025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-23 19:37:05"
+  },
   {
    "id": "p21746",
    "plataforma": "mercadolivre",
@@ -177,22 +225,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-23 17:57:29"
-  },
-  {
-   "id": "p16333",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Portátil 15.6 1080p Fhd Ips Com Hdmi Usb Preto 127/220v - R$ 358,59",
-   "loja": "",
-   "preco": 358.59,
-   "precoDe": 699.0,
-   "precoComCupom": 322.0,
-   "desconto": 49,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2BiVPuk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-23 17:48:17"
   },
   {
    "id": "p20041",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-23 12:12:16"
-  },
-  {
-   "id": "p20318",
-   "plataforma": "mercadolivre",
-   "produto": "Fone Open Ear Dapon Dpf25 Bluetooth 6.0 Sem Fio Azul - R$ 78,90",
-   "loja": "",
-   "preco": 78.9,
-   "precoDe": 219.0,
-   "precoComCupom": null,
-   "desconto": 64,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2rFvnQX",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_636817-MLA120927839007_112026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-23 12:10:11"
-  },
-  {
-   "id": "p22943",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
-   "loja": "",
-   "preco": 529.0,
-   "precoDe": 1500.0,
-   "precoComCupom": 489.0,
-   "desconto": 65,
-   "cupom": "OXMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1J8B8oH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-23 12:08:47"
   }
  ]
 }
