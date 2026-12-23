@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-23 08:06:41",
+ "atualizado": "2026-12-23 08:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15730",
+   "plataforma": "mercadolivre",
+   "produto": "Nintendo Switch Console Oled 64gb + Super Mario Bros Wonder - R$ 1.899",
+   "loja": "",
+   "preco": 1899.0,
+   "precoDe": 2699.0,
+   "precoComCupom": 1592.0,
+   "desconto": 30,
+   "cupom": "BDNUJEN",
+   "cupomTexto": "",
+   "url": "https://meli.la/2YfNu5h",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_911157-MLA122490855486_122026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-23 08:36:17"
+  },
+  {
+   "id": "p6824",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 915,04",
+   "loja": "",
+   "preco": 915.04,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 39,
+   "cupom": "MEL1POK",
+   "cupomTexto": "",
+   "url": "https://meli.la/1YuMraj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-23 08:24:45"
+  },
+  {
+   "id": "p20500",
+   "plataforma": "mercadolivre",
+   "produto": "Carregador 12v 24w Bivolt 2a Moto Carro Inteligente - R$ 26,99",
+   "loja": "",
+   "preco": 26.99,
+   "precoDe": 32.9,
+   "precoComCupom": null,
+   "desconto": 18,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/29n52fM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_959818-MLA119948960909_102026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-23 08:09:23"
+  },
   {
    "id": "p15912",
    "plataforma": "mercadolivre",
@@ -995,22 +1043,6 @@
    "visto": "2026-12-22 22:34:20"
   },
   {
-   "id": "p24092",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 915,04",
-   "loja": "",
-   "preco": 915.04,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "MEL1POK",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YuMraj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-22 22:30:31"
-  },
-  {
    "id": "p24091",
    "plataforma": "mercadolivre",
    "produto": "Placa-mãe MSI PRO H810M-B DDR5 LGA1851 - R$ 799,90",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_671216-MLA93195782313_092025-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-22 20:25:23"
-  },
-  {
-   "id": "p22051",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% Tela Tft Preto Estrelado Português Brasil - R$ 298,99",
-   "loja": "",
-   "preco": 298.99,
-   "precoDe": 388.0,
-   "precoComCupom": null,
-   "desconto": 23,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1RftNnq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957382-MLB111382086944_052026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-22 20:15:19"
-  },
-  {
-   "id": "p22221",
-   "plataforma": "mercadolivre",
-   "produto": "iPhone Air 512 GB - Dourado-claro - somente eSIM - Distribuidor Autorizado - R$ 5.669",
-   "loja": "",
-   "preco": 5669.0,
-   "precoDe": 11999.0,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2CzqAtW",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-22 20:07:50"
   }
  ]
 }
