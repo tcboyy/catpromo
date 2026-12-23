@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-22 21:05:42",
+ "atualizado": "2026-12-22 21:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24088",
+   "plataforma": "mercadolivre",
+   "produto": "Memoria Ram Killblade 16gb 16 Puskill Psk-d4d19m2666b-16g - R$ 896,31",
+   "loja": "",
+   "preco": 896.31,
+   "precoDe": 1299.0,
+   "precoComCupom": null,
+   "desconto": 31,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2aWu9CC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_816664-MLA122812659739_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-22 21:30:21"
+  },
+  {
+   "id": "p19999",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
+   "loja": "",
+   "preco": 704.24,
+   "precoDe": 799.0,
+   "precoComCupom": null,
+   "desconto": 12,
+   "cupom": "DESCONTOSMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qvhNv3",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-22 21:19:20"
+  },
+  {
+   "id": "p15651",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Red Girl - R$ 67,80",
+   "loja": "",
+   "preco": 67.8,
+   "precoDe": 99.9,
+   "precoComCupom": null,
+   "desconto": 32,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2HANZvT",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_908667-MLA112780553692_062026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-22 21:09:00"
+  },
   {
    "id": "p20229",
    "plataforma": "mercadolivre",
@@ -1171,22 +1219,6 @@
    "visto": "2026-12-22 13:18:37"
   },
   {
-   "id": "p24034",
-   "plataforma": "mercadolivre",
-   "produto": "Memoria Ram Killblade 16gb 16 Puskill Psk-d4d19m2666b-16g - R$ 896,31",
-   "loja": "",
-   "preco": 896.31,
-   "precoDe": 1299.0,
-   "precoComCupom": null,
-   "desconto": 31,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2aWu9CC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_816664-MLA122812659739_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-22 13:12:18"
-  },
-  {
    "id": "p16242",
    "plataforma": "mercadolivre",
    "produto": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartw",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_815457-MLB119117431820_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-22 12:42:22"
-  },
-  {
-   "id": "p15658",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Aula F75 Layout 75 RGB Hot Swappable Switch Ash Wood V3 Formato US - R$ 342",
-   "loja": "",
-   "preco": 342.0,
-   "precoDe": 799.0,
-   "precoComCupom": 314.0,
-   "desconto": 57,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2be1tde",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703337-MLA99974409173_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-22 12:36:16"
-  },
-  {
-   "id": "p19381",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 735,91",
-   "loja": "",
-   "preco": 735.91,
-   "precoDe": 1351.0,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "MELI8R",
-   "cupomTexto": "",
-   "url": "https://meli.la/1sRDVdR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-22 12:31:43"
   }
  ]
 }
