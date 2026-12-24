@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 14:05:42",
+ "atualizado": "2026-12-24 14:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6449",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Escritório Mb Industrial 150x60cm Madeira E Metal - R$ 238,01",
+   "loja": "",
+   "preco": 238.01,
+   "precoDe": 297.52,
+   "precoComCupom": null,
+   "desconto": 20,
+   "cupom": "OPORTUNIDADEML",
+   "cupomTexto": "",
+   "url": "https://meli.la/2HpNfrH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676155-MLB109449710640_042026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-24 14:24:19"
+  },
+  {
+   "id": "p6824",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 928,81",
+   "loja": "",
+   "preco": 928.81,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "MEL1POK",
+   "cupomTexto": "",
+   "url": "https://meli.la/1YuMraj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 14:12:19"
+  },
   {
    "id": "p20822",
    "plataforma": "mercadolivre",
@@ -755,22 +787,6 @@
    "visto": "2026-12-24 10:16:07"
   },
   {
-   "id": "p6824",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 921,90",
-   "loja": "",
-   "preco": 921.9,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "MEL1POK",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YuMraj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 10:16:03"
-  },
-  {
    "id": "p20651",
    "plataforma": "mercadolivre",
    "produto": "Ssd M.2 500gb Wd Green Sn350 2280 Nvme Pcie Gen 3.0 Wds500g2g0c Velocidade De Leitura 2400mb/s Para Pc E Notebook Cor Verde - R$ 584,90",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_707731-MLA99501479542_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-23 23:19:21"
-  },
-  {
-   "id": "p24150",
-   "plataforma": "mercadolivre",
-   "produto": "Water Cooler RGB 3 FAN GStorm Infinite HX700 360mm ARGB 320W Intel AMD AM4 AM5 LGA 1700 1851 Preto Gamer - R$ 272",
-   "loja": "",
-   "preco": 272.0,
-   "precoDe": 499.98,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/24cehYG",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841421-MLA119170677650_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-23 22:53:18"
   }
  ]
 }
