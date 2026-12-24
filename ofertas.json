@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 19:06:42",
+ "atualizado": "2026-12-24 19:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15271",
+   "plataforma": "mercadolivre",
+   "produto": "Gabinete Gamer Hayom Aquário Com 4 Cooler Fan Led Rgb - R$ 299",
+   "loja": "",
+   "preco": 299.0,
+   "precoDe": null,
+   "precoComCupom": 257.0,
+   "desconto": null,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/1RGGur5",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986619-MLA110163968730_042026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-24 19:30:18"
+  },
+  {
+   "id": "p20994",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix Bk-x68 Preto Black Contour - R$ 208",
+   "loja": "",
+   "preco": 208.0,
+   "precoDe": 372.55,
+   "precoComCupom": 187.0,
+   "desconto": 44,
+   "cupom": "CORREAGORA",
+   "cupomTexto": "",
+   "url": "https://meli.la/31cfQ6p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962317-MLA120692456748_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-24 19:16:42"
+  },
   {
    "id": "p22943",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ah-mw1p3r3jrpce78",
    "emoji": "🎮",
    "visto": "2026-12-24 10:01:51"
-  },
-  {
-   "id": "p24007",
-   "plataforma": "shopee",
-   "produto": "Stage Tour + Kramer Wireless Guitar Bundle PS5 Midia Fisica",
-   "loja": "GAMER HUT STORE",
-   "preco": 1899.97,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/50begDVYq5",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mw7jz6h7opvl52",
-   "emoji": "📦",
-   "visto": "2026-12-24 10:01:49"
-  },
-  {
-   "id": "p21528",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Fire Phoenix BK-X68 Magnético Branco, com 65% e Layout QWERTY - R$ 207",
-   "loja": "",
-   "preco": 207.0,
-   "precoDe": 372.55,
-   "precoComCupom": 186.0,
-   "desconto": 44,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1J1iLtU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_858143-MLA122475791705_112026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 09:57:28"
   }
  ]
 }
