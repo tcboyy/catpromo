@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 18:35:42",
+ "atualizado": "2026-12-24 19:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22943",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
+   "loja": "",
+   "preco": 529.0,
+   "precoDe": 1500.0,
+   "precoComCupom": 489.0,
+   "desconto": 65,
+   "cupom": "MELI8W",
+   "cupomTexto": "",
+   "url": "https://meli.la/1J8B8oH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 19:00:28"
+  },
+  {
+   "id": "p20217",
+   "plataforma": "mercadolivre",
+   "produto": "Microfone Gamer Havit GK65 USB Cardioide com RGB para PC e Live - R$ 196,36",
+   "loja": "",
+   "preco": 196.36,
+   "precoDe": 232.1,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "COMPRANOML",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Qwxjdk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_859343-MLA99572307276_122025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-24 18:47:39"
+  },
   {
    "id": "p24169",
    "plataforma": "shopee",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_858143-MLA122475791705_112026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-24 09:57:28"
-  },
-  {
-   "id": "p22873",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram Gamer 16gb Ddr4 3200mhz Memtech Udimm Para Pc - R$ 799",
-   "loja": "",
-   "preco": 799.0,
-   "precoDe": null,
-   "precoComCupom": 719.0,
-   "desconto": null,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1bZxj93",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632896-MLB121384761157_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-24 09:53:01"
-  },
-  {
-   "id": "p15722",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte",
-   "loja": "",
-   "preco": 459.9,
-   "precoDe": 799.9,
-   "precoComCupom": 419.0,
-   "desconto": 43,
-   "cupom": "MELI8W",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Jz2YQa",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-24 09:48:00"
   }
  ]
 }
