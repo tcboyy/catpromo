@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-24 17:06:42",
+ "atualizado": "2026-12-24 17:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15465",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta - R$ 829,99",
+   "loja": "",
+   "preco": 829.99,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "HOMETECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1savS2m",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980958-MLA99558099424_122025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-24 17:29:20"
+  },
+  {
+   "id": "p23483",
+   "plataforma": "mercadolivre",
+   "produto": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 2.184",
+   "loja": "",
+   "preco": 2184.0,
+   "precoDe": 2299.0,
+   "precoComCupom": null,
+   "desconto": 5,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2sCbHm9",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850395-MLA99853055748_122025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-24 17:15:25"
+  },
+  {
+   "id": "p15308",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
+   "loja": "",
+   "preco": 529.99,
+   "precoDe": 906.53,
+   "precoComCupom": 500.0,
+   "desconto": 42,
+   "cupom": "MELI5L",
+   "cupomTexto": "",
+   "url": "https://meli.la/2u5Kb2m",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-24 17:13:19"
+  },
   {
    "id": "p24168",
    "plataforma": "mercadolivre",
@@ -931,22 +979,6 @@
    "visto": "2026-12-24 10:38:16"
   },
   {
-   "id": "p15465",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta - R$ 829,99",
-   "loja": "",
-   "preco": 829.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "HOMETECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1savS2m",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980958-MLA99558099424_122025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-24 10:27:32"
-  },
-  {
    "id": "p15610",
    "plataforma": "mercadolivre",
    "produto": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 336,99",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_603544-MLB121521999974_122026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-24 09:17:16"
-  },
-  {
-   "id": "p20800",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Sem Fio Logitech G Pro X Superlight - Preto - R$ 749,99",
-   "loja": "",
-   "preco": 749.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1dFcrfD",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_638542-MLA99949670497_112025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-24 09:07:46"
-  },
-  {
-   "id": "p22366",
-   "plataforma": "shopee",
-   "produto": "Controle Sem Fio Sony DualSense, PlayStation 5, Bluetooth, Midnight Black - CFI-ZCT2W",
-   "loja": "Kabum",
-   "preco": 399.0,
-   "precoDe": null,
-   "precoComCupom": 350.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/1W1mRioELX",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258r-muaxydhp03rc63",
-   "emoji": "🎮",
-   "visto": "2026-12-24 09:02:39"
   }
  ]
 }
