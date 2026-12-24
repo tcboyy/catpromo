@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-24 15:35:41",
+ "atualizado": "2026-12-24 16:06:24",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23922",
+   "plataforma": "aliexpress",
+   "produto": "Light Bar Monitor, Led, Luminária, Notebook, Lightbar para Monitor, Luminaria， Abajur Luminária， Luminária Monitor， Coibeu",
+   "loja": "Zongha Loja Store",
+   "preco": 56.03,
+   "precoDe": 62.26,
+   "precoComCupom": null,
+   "desconto": 10,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.click.aliexpress.com/e/_c37JIGsi",
+   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/See3d0790baff4a96a128a92d8d448977s.jpg",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 16:04:56"
+  },
+  {
+   "id": "p23795",
+   "plataforma": "mercadolivre",
+   "produto": "Suporte Articulado ELG F98whdmi Monitor 17 A 35 Branco Branco - R$ 122,21",
+   "loja": "",
+   "preco": 122.21,
+   "precoDe": null,
+   "precoComCupom": 107.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1f3bNQW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_692220-MLB121072190738_122026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 16:00:57"
+  },
+  {
+   "id": "p15728",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira De Escritório Ergonômica Mônaco WT07 Laudo NR-17 Luvinco Malha Respirável Com Suporte Lombar Adaptável Apoio Para Pés Retrátil Encos",
+   "loja": "",
+   "preco": 1096.0,
+   "precoDe": 1799.0,
+   "precoComCupom": null,
+   "desconto": 39,
+   "cupom": "LARDECORADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/1jjxk5B",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-24 15:45:19"
+  },
   {
    "id": "p6440",
    "plataforma": "mercadolivre",
@@ -33,22 +81,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.webp",
    "emoji": "📱",
    "visto": "2026-12-24 15:28:04"
-  },
-  {
-   "id": "p15728",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira De Escritório Ergonômica Mônaco WT07 Laudo NR-17 Luvinco Malha Respirável Com Suporte Lombar Adaptável Apoio Para Pés Retrátil Encos",
-   "loja": "",
-   "preco": 1096.0,
-   "precoDe": 1799.0,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "LARDECORADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/1jjxk5B",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-24 15:19:20"
   },
   {
    "id": "p6616",
@@ -449,22 +481,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-muwgbftmnqis4f",
    "emoji": "🎮",
    "visto": "2026-12-24 11:58:46"
-  },
-  {
-   "id": "p23922",
-   "plataforma": "aliexpress",
-   "produto": "Light Bar Monitor, Led, Luminária, Notebook, Lightbar para Monitor, Luminaria， Abajur Luminária， Luminária Monitor， Coibeu",
-   "loja": "Zongha Loja Store",
-   "preco": 56.03,
-   "precoDe": 62.26,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c4UE7blu",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/See3d0790baff4a96a128a92d8d448977s.jpg",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 11:58:41"
   },
   {
    "id": "p21892",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-822yd-mo5lvi4pqi9t4d",
    "emoji": "🖥️",
    "visto": "2026-12-24 00:22:20"
-  },
-  {
-   "id": "p24014",
-   "plataforma": "shopee",
-   "produto": "Notebook Acer Aspire Go 15 AG15-51P-34KT Intel Core i3-1215U 8GB RAM 256GB SSD Tela 15.6\" Windows 11 Home",
-   "loja": "NegociuN",
-   "preco": 2999.0,
-   "precoDe": 5083.05,
-   "precoComCupom": 2676.0,
-   "desconto": 41,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/8VBWCZEVjN",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mrm0kbay96o614",
-   "emoji": "💻",
-   "visto": "2026-12-24 00:18:10"
   }
  ]
 }
