@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-24 07:35:42",
+ "atualizado": "2026-12-24 08:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22025",
+   "plataforma": "mercadolivre",
+   "produto": "Controle Gamesir T4 Nova Lite sem Fio para Pc Switch Android Ios Steam Celular Hall Effect Cor Preto - R$ 188,42",
+   "loja": "",
+   "preco": 188.42,
+   "precoDe": 259.0,
+   "precoComCupom": null,
+   "desconto": 27,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/16skEBV",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_810644-MLA99552783268_122025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-24 08:30:48"
+  },
   {
    "id": "p22452",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_946223-MLA106187473628_022026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-23 15:48:34"
-  },
-  {
-   "id": "p20171",
-   "plataforma": "mercadolivre",
-   "produto": "iCLAMPER Energia 5 Tomadas LCF Transparente Filtro de Linha e Protetor Elétrico DPS Bivolt - R$ 74,29",
-   "loja": "",
-   "preco": 74.29,
-   "precoDe": 78.99,
-   "precoComCupom": null,
-   "desconto": 6,
-   "cupom": "CPAMD19",
-   "cupomTexto": "",
-   "url": "https://meli.la/2NbSU6S",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_936114-MLA118084680490_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-23 15:36:19"
   }
  ]
 }
