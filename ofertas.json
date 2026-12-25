@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 19:35:41",
+ "atualizado": "2026-12-25 20:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15606",
+   "plataforma": "mercadolivre",
+   "produto": "Suporte Articulado de Mesa ELG F80N para Monitor - R$ 136,76",
+   "loja": "",
+   "preco": 136.76,
+   "precoDe": 250.9,
+   "precoComCupom": null,
+   "desconto": 45,
+   "cupom": "MELHORESOFERTAS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1g54qFM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_760778-MLA121600951632_122026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-25 19:40:18"
+  },
   {
    "id": "p21579",
    "plataforma": "mercadolivre",
@@ -1041,70 +1057,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_820202-MLB92847644609_092025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-24 20:13:34"
-  },
-  {
-   "id": "p24172",
-   "plataforma": "mercadolivre",
-   "produto": "Tênis Lacoste T-base Lancamento - R$ 235,19",
-   "loja": "",
-   "preco": 235.19,
-   "precoDe": 489.99,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Q4rwRC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_618359-MLB120871248993_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 20:00:25"
-  },
-  {
-   "id": "p21204",
-   "plataforma": "mercadolivre",
-   "produto": "Microfone Condensador Tomate MT-1060R USB para Streaming e PC Com Luz LED - R$ 128",
-   "loja": "",
-   "preco": 128.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1uyQzPc",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850483-MLA118020852593_092026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-24 19:54:07"
-  },
-  {
-   "id": "p24171",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED/Bluetooth, bateria durável, Compatível com PC/PS4/PS5/Nintendo Switch/Smartphone - Branco - R",
-   "loja": "",
-   "preco": 305.91,
-   "precoDe": 449.9,
-   "precoComCupom": null,
-   "desconto": 32,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XwD1YL",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_639844-MLA108660253190_032026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-24 19:45:47"
-  },
-  {
-   "id": "p20719",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Asus Tuf Vg279qm5f 27 260hz Fast Ips 0.3ms - R$ 998,39",
-   "loja": "",
-   "preco": 998.39,
-   "precoDe": 1400.0,
-   "precoComCupom": null,
-   "desconto": 29,
-   "cupom": "APROVEITA",
-   "cupomTexto": "",
-   "url": "https://meli.la/15hG14W",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_701458-MLB118008438795_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 19:35:56"
   }
  ]
 }
