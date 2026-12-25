@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 00:06:42",
+ "atualizado": "2026-12-25 09:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19996",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Redragon Gamer Fizz Rainbow Switch Brown Mecanico Cor de teclado Preto Idioma Português Brasil - R$ 139",
+   "loja": "",
+   "preco": 139.0,
+   "precoDe": 219.9,
+   "precoComCupom": null,
+   "desconto": 37,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1vMHenN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_731011-MLA99850412233_112025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-25 09:00:32"
+  },
   {
    "id": "p23000",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_760031-MLA99539107038_122025-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-24 11:12:20"
-  },
-  {
-   "id": "p20335",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Magnético Gamer 60% 8000hz Rt0,01 | Switch Huano Preto Português Brasil - R$ 299,90",
-   "loja": "",
-   "preco": 299.9,
-   "precoDe": 399.9,
-   "precoComCupom": 269.0,
-   "desconto": 25,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1UQmKqh",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756229-MLA108699529971_032026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 11:07:49"
   }
  ]
 }
