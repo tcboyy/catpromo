@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 22:05:42",
+ "atualizado": "2026-12-24 22:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24175",
+   "plataforma": "aliexpress",
+   "produto": "Processador Xeon E5 2680 V3 SR1XP 2,5 Ghz 12 Core 30MB Soquete LGA 2011-3 CPU E5 2680V3 CPU E5-2680V3",
+   "loja": "BEITOP Store",
+   "preco": 42.26,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.click.aliexpress.com/e/_c4OVdceO",
+   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S3a02ab51f951444f8a9588ab7bb0e738p.png",
+   "emoji": "📦",
+   "visto": "2026-12-24 22:36:13"
+  },
+  {
+   "id": "p6449",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Escritório Mb Industrial 150x60cm Madeira E Metal - R$ 238,01",
+   "loja": "",
+   "preco": 238.01,
+   "precoDe": 297.52,
+   "precoComCupom": null,
+   "desconto": 20,
+   "cupom": "OPORTUNIDADEML",
+   "cupomTexto": "",
+   "url": "https://meli.la/2HpNfrH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676155-MLB109449710640_042026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-24 22:19:28"
+  },
   {
    "id": "p15442",
    "plataforma": "mercadolivre",
@@ -643,22 +675,6 @@
    "visto": "2026-12-24 14:36:19"
   },
   {
-   "id": "p6449",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Escritório Mb Industrial 150x60cm Madeira E Metal - R$ 238,01",
-   "loja": "",
-   "preco": 238.01,
-   "precoDe": 297.52,
-   "precoComCupom": null,
-   "desconto": 20,
-   "cupom": "OPORTUNIDADEML",
-   "cupomTexto": "",
-   "url": "https://meli.la/2HpNfrH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676155-MLB109449710640_042026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 14:24:19"
-  },
-  {
    "id": "p6824",
    "plataforma": "mercadolivre",
    "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 928,81",
@@ -1265,22 +1281,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S22b84400e497480ca7502ed3be67aa9aw.jpg",
    "emoji": "⌨️",
    "visto": "2026-12-24 10:53:42"
-  },
-  {
-   "id": "p19538",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 27\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 27G5",
-   "loja": "",
-   "preco": 861.79,
-   "precoDe": 949.0,
-   "precoComCupom": null,
-   "desconto": 9,
-   "cupom": "SEMPREOFF",
-   "cupomTexto": "",
-   "url": "https://meli.la/1axawaA",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_890719-MLA119028291406_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 10:49:17"
   }
  ]
 }
