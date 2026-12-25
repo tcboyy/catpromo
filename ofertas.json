@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-24 21:05:41",
+ "atualizado": "2026-12-24 21:35:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24173",
+   "plataforma": "mercadolivre",
+   "produto": "Water Cooler Brazilpc Cl-sa1201 Tdp 135w 1700rpm Led 120mm Preto - R$ 137,74",
+   "loja": "",
+   "preco": 137.74,
+   "precoDe": 271.65,
+   "precoComCupom": null,
+   "desconto": 49,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/287uAK3",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_815123-MLA107346133129_022026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-24 21:21:21"
+  },
   {
    "id": "p20883",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_875617-MLA99977505459_112025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-24 10:38:16"
-  },
-  {
-   "id": "p15610",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 336,99",
-   "loja": "",
-   "preco": 336.99,
-   "precoDe": 659.0,
-   "precoComCupom": null,
-   "desconto": 49,
-   "cupom": "MELI8T",
-   "cupomTexto": "",
-   "url": "https://meli.la/1THy99P",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-24 10:21:28"
   }
  ]
 }
