@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 20:35:42",
+ "atualizado": "2026-12-24 21:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20883",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Tcl 25g64 25 Full Hd Preto Preto Bivolt - R$ 1.186",
+   "loja": "",
+   "preco": 1186.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELIHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1XeLUiB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_849770-MLB122508875277_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 21:00:19"
+  },
+  {
+   "id": "p24068",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Gamer Wells Preta Healer Preto Couro Sintético - R$ 350,07",
+   "loja": "",
+   "preco": 350.07,
+   "precoDe": 888.07,
+   "precoComCupom": null,
+   "desconto": 61,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2aiX5ST",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_766832-MLB119993303706_112026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-24 20:44:22"
+  },
   {
    "id": "p21208",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-24 10:21:28"
-  },
-  {
-   "id": "p22983",
-   "plataforma": "mercadolivre",
-   "produto": "Power Bank Aurafit Pb0201 20000mah Preto, Carga Rápida 65w Preto - R$ 221,26",
-   "loja": "",
-   "preco": 221.26,
-   "precoDe": 299.0,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "SUPERPROMO35",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Ry2huX",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 10:16:30"
-  },
-  {
-   "id": "p19326",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Aula F75 RGB, Sem Fio, Bluetooth, Wireless 2.4ghz, Tri-Mode. Switch Leobog - R$ 336",
-   "loja": "",
-   "preco": 336.0,
-   "precoDe": 799.0,
-   "precoComCupom": null,
-   "desconto": 58,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2pJ3BxB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 10:16:25"
   }
  ]
 }
