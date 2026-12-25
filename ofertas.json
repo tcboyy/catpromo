@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 15:05:42",
+ "atualizado": "2026-12-25 15:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24181",
+   "plataforma": "mercadolivre",
+   "produto": "Suporte Para Monitor Branco De Mesa Articulado Braço Pistão - R$ 104",
+   "loja": "",
+   "preco": 104.0,
+   "precoDe": 178.25,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1cJR8Wt",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_754738-MLA99937579455_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-25 15:14:52"
+  },
   {
    "id": "p15479",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-24 15:45:19"
-  },
-  {
-   "id": "p6440",
-   "plataforma": "mercadolivre",
-   "produto": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital Sn3000 Velocidade de Leitura e Gravação 5000/4200 MB/s WDS100T4G0E-00CPS0 - R$ 1.049",
-   "loja": "",
-   "preco": 1049.0,
-   "precoDe": null,
-   "precoComCupom": 929.0,
-   "desconto": null,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2PVphCC",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-24 15:32:37"
   }
  ]
 }
