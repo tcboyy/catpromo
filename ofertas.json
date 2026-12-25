@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 14:05:42",
+ "atualizado": "2026-12-25 14:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20008",
+   "plataforma": "mercadolivre",
+   "produto": "Webcam HD Logitech C270 Com Microfone Embutido Preto - R$ 155",
+   "loja": "",
+   "preco": 155.0,
+   "precoDe": 239.98,
+   "precoComCupom": null,
+   "desconto": 35,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1XVmhyX",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_936866-MLA121990649830_122026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-25 14:21:18"
+  },
   {
    "id": "p22347",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_789198-MLA106134917268_022026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-24 14:36:19"
-  },
-  {
-   "id": "p6824",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 928,81",
-   "loja": "",
-   "preco": 928.81,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "MEL1POK",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YuMraj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 14:12:19"
   }
  ]
 }
