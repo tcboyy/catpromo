@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 19:05:41",
+ "atualizado": "2026-12-25 19:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21579",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Havit Gamenote H2015e Preto - R$ 168",
+   "loja": "",
+   "preco": 168.0,
+   "precoDe": 350.0,
+   "precoComCupom": null,
+   "desconto": 52,
+   "cupom": "PRESENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Q6VzwD",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_910813-MLA96128478305_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-25 19:20:39"
+  },
   {
    "id": "p23802",
    "plataforma": "mercadolivre",
@@ -1089,38 +1105,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_701458-MLB118008438795_092026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-24 19:35:56"
-  },
-  {
-   "id": "p15271",
-   "plataforma": "mercadolivre",
-   "produto": "Gabinete Gamer Hayom Aquário Com 4 Cooler Fan Led Rgb - R$ 299",
-   "loja": "",
-   "preco": 299.0,
-   "precoDe": null,
-   "precoComCupom": 257.0,
-   "desconto": null,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1RGGur5",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_986619-MLA110163968730_042026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 19:30:18"
-  },
-  {
-   "id": "p20994",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix Bk-x68 Preto Black Contour - R$ 208",
-   "loja": "",
-   "preco": 208.0,
-   "precoDe": 372.55,
-   "precoComCupom": 187.0,
-   "desconto": 44,
-   "cupom": "CORREAGORA",
-   "cupomTexto": "",
-   "url": "https://meli.la/31cfQ6p",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962317-MLA120692456748_112026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 19:16:42"
   }
  ]
 }
