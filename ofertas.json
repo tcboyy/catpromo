@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 11:05:41",
+ "atualizado": "2026-12-25 11:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22861",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 621",
+   "loja": "",
+   "preco": 621.0,
+   "precoDe": 897.0,
+   "precoComCupom": null,
+   "desconto": 31,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1SiLzKn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-25 11:25:37"
+  },
+  {
+   "id": "p20336",
+   "plataforma": "mercadolivre",
+   "produto": "Fone De Ouvido Bluetooth JBL Wave Buds 2 Fit Preto - R$ 329,95",
+   "loja": "",
+   "preco": 329.95,
+   "precoDe": 373.98,
+   "precoComCupom": null,
+   "desconto": 12,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2HC7q5U",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_705864-MLA99523953334_122025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-25 11:21:21"
+  },
   {
    "id": "p20272",
    "plataforma": "mercadolivre",
@@ -1203,22 +1235,6 @@
    "visto": "2026-12-24 12:12:16"
   },
   {
-   "id": "p22861",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 621",
-   "loja": "",
-   "preco": 621.0,
-   "precoDe": 897.0,
-   "precoComCupom": null,
-   "desconto": 31,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1SiLzKn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 11:59:09"
-  },
-  {
    "id": "p22347",
    "plataforma": "mercadolivre",
    "produto": "Fonte Corsair Cx750 750w 80 Plus Bronze - Cp-9020279-br Cor Preto - R$ 443,90",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_612533-MLA119359383681_102026-P.webp",
    "emoji": "💻",
    "visto": "2026-12-24 11:58:35"
-  },
-  {
-   "id": "p23107",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Ergonômica De Escritorio Giratoria Suporte Lombar Branco Malha - R$ 413,13",
-   "loja": "",
-   "preco": 413.13,
-   "precoDe": 499.0,
-   "precoComCupom": null,
-   "desconto": 17,
-   "cupom": "VWMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/33M4jg6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_860512-MLB117639923831_092026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-24 11:58:31"
   }
  ]
 }
