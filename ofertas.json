@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-25 09:35:41",
+ "atualizado": "2026-12-25 10:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21026",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 25\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 25G5",
+   "loja": "",
+   "preco": 799.9,
+   "precoDe": 1500.0,
+   "precoComCupom": null,
+   "desconto": 47,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1isAno5",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_755874-MLA119779974189_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-25 10:00:17"
+  },
+  {
+   "id": "p19381",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
+   "loja": "",
+   "preco": 703.9,
+   "precoDe": 999.0,
+   "precoComCupom": 550.0,
+   "desconto": 30,
+   "cupom": "MELI8W",
+   "cupomTexto": "",
+   "url": "https://meli.la/1sRDVdR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-25 09:48:06"
+  },
+  {
+   "id": "p20397",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 5 5500, 6-core, 12-threads, 3.6ghz - R$ 729",
+   "loja": "",
+   "preco": 729.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/1GqPa2D",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_616052-MLB71903820573_092023-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-25 09:39:29"
+  },
   {
    "id": "p22983",
    "plataforma": "mercadolivre",
@@ -1043,22 +1091,6 @@
    "visto": "2026-12-24 12:12:16"
   },
   {
-   "id": "p19381",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
-   "loja": "",
-   "preco": 703.9,
-   "precoDe": 999.0,
-   "precoComCupom": 550.0,
-   "desconto": 30,
-   "cupom": "MELI8W",
-   "cupomTexto": "",
-   "url": "https://meli.la/1sRDVdR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 12:00:29"
-  },
-  {
    "id": "p22861",
    "plataforma": "mercadolivre",
    "produto": "Monitor Gamer Superframe Vision 23.8 Pol Fhd Ips 240hz Preto - R$ 621",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_972626-MLA95125712836_102025-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-24 11:18:30"
-  },
-  {
-   "id": "p23726",
-   "plataforma": "mercadolivre",
-   "produto": "Star Wars Outlaws Standart (Físico) - R$ 99,99",
-   "loja": "",
-   "preco": 99.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/22sCDfM",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713600-MLA100048049091_122025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 11:18:28"
-  },
-  {
-   "id": "p23723",
-   "plataforma": "mercadolivre",
-   "produto": "Avatar Frontiers Of Pandora Special Ed Xbox Series X Físico - R$ 99,99",
-   "loja": "",
-   "preco": 99.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1yXQcpn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928803-MLA99932794273_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-24 11:18:27"
   }
  ]
 }
