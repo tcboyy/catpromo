@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-24 23:05:42",
+ "atualizado": "2026-12-24 23:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19999",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
+   "loja": "",
+   "preco": 684.09,
+   "precoDe": 799.0,
+   "precoComCupom": null,
+   "desconto": 14,
+   "cupom": "DESCONTOSMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qvhNv3",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 23:17:38"
+  },
   {
    "id": "p20473",
    "plataforma": "mercadolivre",
@@ -881,22 +897,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/A269c9534376e49758fe0bc19301969721.png",
    "emoji": "📦",
    "visto": "2026-12-24 12:44:04"
-  },
-  {
-   "id": "p19999",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
-   "loja": "",
-   "preco": 704.24,
-   "precoDe": 799.0,
-   "precoComCupom": null,
-   "desconto": 12,
-   "cupom": "DESCONTOSMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1qvhNv3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 12:39:49"
   },
   {
    "id": "p19459",
