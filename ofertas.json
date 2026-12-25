@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 21:35:43",
+ "atualizado": "2026-12-24 22:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15442",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor 27 Aoc Gamer 27b30h3/57, Full Hd, Ips, 120hz, 1ms Cor Preto - R$ 619",
+   "loja": "",
+   "preco": 619.0,
+   "precoDe": 1099.0,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "MEL1POK",
+   "cupomTexto": "",
+   "url": "https://meli.la/2AYcbRs",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_828968-MLA100001080083_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-24 22:00:17"
+  },
+  {
+   "id": "p20462",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra Luvinco Cor Cinza Escuro Com Suporte Lombar Estofado Mesh - R$ 486,98",
+   "loja": "",
+   "preco": 486.98,
+   "precoDe": 705.77,
+   "precoComCupom": null,
+   "desconto": 31,
+   "cupom": "LARCOMESTILO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2FHNfpR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_918014-MLA123821017059_122026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-24 21:40:42"
+  },
   {
    "id": "p24173",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_890719-MLA119028291406_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-24 10:49:17"
-  },
-  {
-   "id": "p20654",
-   "plataforma": "mercadolivre",
-   "produto": "Luminária Barra Led Computador Monitor Rgb Tons Regulável Preto 12v - R$ 69,99",
-   "loja": "",
-   "preco": 69.99,
-   "precoDe": 112.84,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "LEVEAGORA25",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Tv1Fez",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 10:42:46"
-  },
-  {
-   "id": "p19801",
-   "plataforma": "mercadolivre",
-   "produto": "Placa-Mãe ASRock B450M Steel Legend AM4 DDR4 M-ATX com 2 Slots M.2 - R$ 674",
-   "loja": "",
-   "preco": 674.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "BFMP100",
-   "cupomTexto": "",
-   "url": "https://meli.la/2LhU2xy",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_875617-MLA99977505459_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 10:38:16"
   }
  ]
 }
