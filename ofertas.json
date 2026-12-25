@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 17:06:41",
+ "atualizado": "2026-12-25 17:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6440",
+   "plataforma": "mercadolivre",
+   "produto": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital Sn3000 Velocidade de Leitura e Gravação 5000/4200 MB/s WDS100T4G0E-00CPS0 - R$ 1.049",
+   "loja": "",
+   "preco": 1049.0,
+   "precoDe": null,
+   "precoComCupom": 929.0,
+   "desconto": null,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2PVphCC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-25 17:19:56"
+  },
+  {
+   "id": "p23802",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 229",
+   "loja": "",
+   "preco": 229.0,
+   "precoDe": 399.0,
+   "precoComCupom": null,
+   "desconto": 43,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Sb3Js6",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-25 17:11:36"
+  },
   {
    "id": "p15284",
    "plataforma": "mercadolivre",
@@ -1169,38 +1201,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_863773-MLA96861169915_102025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-24 17:45:47"
-  },
-  {
-   "id": "p15465",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Ram DDR4 16gb 3200mhz (1x16gb) Kingston Fury Beast Cor Preta - R$ 829,99",
-   "loja": "",
-   "preco": 829.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "HOMETECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1savS2m",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_980958-MLA99558099424_122025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-24 17:29:20"
-  },
-  {
-   "id": "p23483",
-   "plataforma": "mercadolivre",
-   "produto": "Console Nintendo Switch Neon + Mario Wonder + 3 meses online preto - R$ 2.184",
-   "loja": "",
-   "preco": 2184.0,
-   "precoDe": 2299.0,
-   "precoComCupom": null,
-   "desconto": 5,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2sCbHm9",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_850395-MLA99853055748_122025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-24 17:15:25"
   }
  ]
 }
