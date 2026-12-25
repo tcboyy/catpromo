@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 20:06:41",
+ "atualizado": "2026-12-25 20:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24184",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Gamer Kumara Elite Preto K552-krs Iluminação Rainbow Preto Português Brasil Redragon Preto Português Brasil - R$ 259,99",
+   "loja": "",
+   "preco": 259.99,
+   "precoDe": 369.0,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2cfpHcM",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_622959-MLB120946953579_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-25 20:25:18"
+  },
+  {
+   "id": "p23741",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Gamer 8gb Ddr4 3200mhz Memtech Udimm Para Pc - R$ 479,19",
+   "loja": "",
+   "preco": 479.19,
+   "precoDe": 548.9,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/324vuPb",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-25 20:09:19"
+  },
   {
    "id": "p15606",
    "plataforma": "mercadolivre",
@@ -1025,38 +1057,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_766832-MLB119993303706_112026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-24 20:44:22"
-  },
-  {
-   "id": "p21208",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Hiksemi Armor, 16gb (1x16gb), Ddr4, 3200mhz, Preto - R$ 888,72",
-   "loja": "",
-   "preco": 888.72,
-   "precoDe": null,
-   "precoComCupom": 799.0,
-   "desconto": null,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1HVnwis",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_680928-MLA113216446484_072026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-24 20:30:18"
-  },
-  {
-   "id": "p20546",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G5 32 Curvo 165hz 1ms Bivolt Preto - R$ 1.120",
-   "loja": "",
-   "preco": 1120.0,
-   "precoDe": 2395.0,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "SEMPREOFF",
-   "cupomTexto": "",
-   "url": "https://meli.la/21af6su",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_820202-MLB92847644609_092025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 20:13:34"
   }
  ]
 }
