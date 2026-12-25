@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 17:35:42",
+ "atualizado": "2026-12-25 18:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15610",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 336,99",
+   "loja": "",
+   "preco": 336.99,
+   "precoDe": 659.0,
+   "precoComCupom": null,
+   "desconto": 49,
+   "cupom": "MELI8T",
+   "cupomTexto": "",
+   "url": "https://meli.la/1THy99P",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-25 18:00:22"
+  },
+  {
+   "id": "p24183",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico E-yooso Z-686 Rgb Abnt2 Switch Red Branco Inglês Us - R$ 149",
+   "loja": "",
+   "preco": 149.0,
+   "precoDe": 259.0,
+   "precoComCupom": 139.0,
+   "desconto": 42,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/18ERnFR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_649008-MLB119257036180_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-25 17:41:20"
+  },
   {
    "id": "p6440",
    "plataforma": "mercadolivre",
@@ -241,22 +273,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_800114-MLA99988741647_112025-P.webp",
    "emoji": "🔌",
    "visto": "2026-12-25 14:01:42"
-  },
-  {
-   "id": "p15610",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 336,99",
-   "loja": "",
-   "preco": 336.99,
-   "precoDe": 659.0,
-   "precoComCupom": null,
-   "desconto": 49,
-   "cupom": "MELI8T",
-   "cupomTexto": "",
-   "url": "https://meli.la/1THy99P",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-25 13:51:07"
   },
   {
    "id": "p19875",
@@ -1153,54 +1169,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_710943-MLB115652253591_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-24 18:12:29"
-  },
-  {
-   "id": "p20748",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer H510-pro Zeus Pro Sem Fio Preto Redragon Preto - R$ 281,44",
-   "loja": "",
-   "preco": 281.44,
-   "precoDe": 489.66,
-   "precoComCupom": null,
-   "desconto": 43,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2oP6HVf",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_951844-MLA80794876187_112024-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-24 18:00:20"
-  },
-  {
-   "id": "p15912",
-   "plataforma": "mercadolivre",
-   "produto": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD, Wifi AC e 4G, Full ",
-   "loja": "",
-   "preco": 873.0,
-   "precoDe": 1475.0,
-   "precoComCupom": null,
-   "desconto": 41,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/2ff5fCP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748310-MLA119940540003_102026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 17:51:17"
-  },
-  {
-   "id": "p17321",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG UltraWide - Tela IPS de 29\", 21:9, HDR10, sRGB 99%, 100Hz, Preto- 29WQ500B - R$ 919,08",
-   "loja": "",
-   "preco": 919.08,
-   "precoDe": 1549.0,
-   "precoComCupom": null,
-   "desconto": 41,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/2PoVhmU",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_863773-MLA96861169915_102025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 17:45:47"
   }
  ]
 }
