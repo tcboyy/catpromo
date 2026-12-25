@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-24 22:36:42",
+ "atualizado": "2026-12-24 23:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20473",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Usb Preto Com 7 Botoes - Havit Ms966se - R$ 124,69",
+   "loja": "",
+   "preco": 124.69,
+   "precoDe": 169.0,
+   "precoComCupom": null,
+   "desconto": 26,
+   "cupom": "COMPRANOML",
+   "cupomTexto": "",
+   "url": "https://meli.la/11SEiXn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_977867-MLA95162581028_102025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-24 22:58:18"
+  },
+  {
+   "id": "p24176",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Membrana Gamer Redragon Karura 2 Português Brasil Preto com RGB de 7 Cores - R$ 102,80",
+   "loja": "",
+   "preco": 102.8,
+   "precoDe": 157.92,
+   "precoComCupom": null,
+   "desconto": 35,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2pDfhJm",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663456-MLA96664146464_112025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-24 22:42:45"
+  },
   {
    "id": "p24175",
    "plataforma": "aliexpress",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-24 11:03:43"
-  },
-  {
-   "id": "p20360",
-   "plataforma": "shopee",
-   "produto": "Nintendo Switch 2 lcd 256gb novo",
-   "loja": "AmandaImports8",
-   "preco": 4140.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/7fcPv4FBCs",
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m3-mw8vt5wxv6kgc0",
-   "emoji": "📦",
-   "visto": "2026-12-24 10:59:20"
-  },
-  {
-   "id": "p24031",
-   "plataforma": "aliexpress",
-   "produto": "Teclado mecânico para jogos AJAZZ AK820 com fio Type-C e teclado sem fio Bluetooth 5.1 AK820Pro com botão, hot-swap e gasket",
-   "loja": "Stone's Store",
-   "preco": 257.64,
-   "precoDe": 536.76,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c3lklKdM",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S22b84400e497480ca7502ed3be67aa9aw.jpg",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 10:53:42"
   }
  ]
 }
