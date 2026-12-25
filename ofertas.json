@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 18:35:42",
+ "atualizado": "2026-12-25 19:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23802",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 229",
+   "loja": "",
+   "preco": 229.0,
+   "precoDe": 399.0,
+   "precoComCupom": null,
+   "desconto": 43,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Sb3Js6",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-25 19:00:37"
+  },
+  {
+   "id": "p15338",
+   "plataforma": "mercadolivre",
+   "produto": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Câmera Tripla de até 50MP Selfie de 12MP IP67 Super AMOLED 6.7'' NFC Recursos AI Android e Se",
+   "loja": "",
+   "preco": 1398.0,
+   "precoDe": 2212.0,
+   "precoComCupom": null,
+   "desconto": 37,
+   "cupom": "VEMAGORA",
+   "cupomTexto": "",
+   "url": "https://meli.la/2shaynm",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_968548-MLA99944961199_112025-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-25 18:45:17"
+  },
   {
    "id": "p19266",
    "plataforma": "mercadolivre",
@@ -65,22 +97,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-25 17:19:56"
-  },
-  {
-   "id": "p23802",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 229",
-   "loja": "",
-   "preco": 229.0,
-   "precoDe": 399.0,
-   "precoComCupom": null,
-   "desconto": 43,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Sb3Js6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-25 17:11:36"
   },
   {
    "id": "p15284",
@@ -1105,38 +1121,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_962317-MLA120692456748_112026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-24 19:16:42"
-  },
-  {
-   "id": "p22943",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
-   "loja": "",
-   "preco": 529.0,
-   "precoDe": 1500.0,
-   "precoComCupom": 489.0,
-   "desconto": 65,
-   "cupom": "MELI8W",
-   "cupomTexto": "",
-   "url": "https://meli.la/1J8B8oH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 19:00:28"
-  },
-  {
-   "id": "p20217",
-   "plataforma": "mercadolivre",
-   "produto": "Microfone Gamer Havit GK65 USB Cardioide com RGB para PC e Live - R$ 196,36",
-   "loja": "",
-   "preco": 196.36,
-   "precoDe": 232.1,
-   "precoComCupom": null,
-   "desconto": 15,
-   "cupom": "COMPRANOML",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Qwxjdk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_859343-MLA99572307276_122025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-24 18:47:39"
   }
  ]
 }
