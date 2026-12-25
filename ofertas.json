@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 18:05:42",
+ "atualizado": "2026-12-25 18:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19266",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Attack Shark X11 Branco 22000 Dpi Usb Bluetooth Branco - R$ 180,53",
+   "loja": "",
+   "preco": 180.53,
+   "precoDe": 329.0,
+   "precoComCupom": 153.0,
+   "desconto": 45,
+   "cupom": "MELIUM",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DK5iet",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-25 18:32:29"
+  },
   {
    "id": "p15610",
    "plataforma": "mercadolivre",
@@ -1121,54 +1137,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_859343-MLA99572307276_122025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-24 18:47:39"
-  },
-  {
-   "id": "p24169",
-   "plataforma": "shopee",
-   "produto": "Monitor Philips Gamer Evnia 23,8\" IPS FHD, 200Hz, 0,3ms, Base Ajustável, DisplayPort - 24M2N3200FQ/57 Preto",
-   "loja": "TNTinfoLoja",
-   "preco": 769.0,
-   "precoDe": 961.25,
-   "precoComCupom": 615.0,
-   "desconto": 20,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/2qXAfAMnwZ",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msmm8x9pvk042b",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 18:30:28"
-  },
-  {
-   "id": "p24091",
-   "plataforma": "mercadolivre",
-   "produto": "Placa-mãe MSI PRO H810M-B DDR5 LGA1851 - R$ 799,90",
-   "loja": "",
-   "preco": 799.9,
-   "precoDe": 1331.0,
-   "precoComCupom": null,
-   "desconto": 40,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2pTFyiw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_660386-MLA99868864719_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 18:16:38"
-  },
-  {
-   "id": "p21827",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Gamer 150x60 Para Pc Industrial Home Office 5 Variaçõe Carvalho - R$ 299,99",
-   "loja": "",
-   "preco": 299.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "SEMPREOFERTAS",
-   "cupomTexto": "",
-   "url": "https://meli.la/311V8Rq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_710943-MLB115652253591_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 18:12:29"
   }
  ]
 }
