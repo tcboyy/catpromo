@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25 16:05:44",
+ "atualizado": "2026-12-25 16:35:42",
  "janelaHoras": 24,
  "ofertas": [
   {
@@ -1249,38 +1249,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_981096-MLA106591710934_022026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-24 16:45:20"
-  },
-  {
-   "id": "p24166",
-   "plataforma": "mercadolivre",
-   "produto": "Placa De Video Clanm Amd Radeon Rx 580 8gb Gddr5 256 Bits - R$ 926",
-   "loja": "",
-   "preco": 926.0,
-   "precoDe": 2000.0,
-   "precoComCupom": null,
-   "desconto": 54,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1P1SSMe",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685315-MLA102630040702_122025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-24 16:30:26"
-  },
-  {
-   "id": "p24165",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Gamer Mecânico Sem Fio Bluetooth Tri Mode 75% Led Rgb Hot Swappable Free Wolf F75 Black Contour Lines - R$ 265",
-   "loja": "",
-   "preco": 265.0,
-   "precoDe": 299.99,
-   "precoComCupom": null,
-   "desconto": 12,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Tfc3Yk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704989-MLA119281308079_102026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 16:15:18"
   }
  ]
 }
