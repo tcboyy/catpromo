@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-26 18:36:42",
+ "atualizado": "2026-12-26 19:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24197",
+   "plataforma": "aliexpress",
+   "produto": "TRN-Dual Cavity IEM HiFi Earphones, MT5, driver dinâmico, 10mm, cabos de alta qualidade, design versátil",
+   "loja": "DD-Audio Store",
+   "preco": 67.12,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.click.aliexpress.com/e/_c2vM7epS",
+   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S1ec17b44402c4b88b066a44bf6736defb.jpg",
+   "emoji": "🔌",
+   "visto": "2026-12-26 18:50:32"
+  },
+  {
+   "id": "p24150",
+   "plataforma": "mercadolivre",
+   "produto": "Water Cooler RGB 3 FAN GStorm Infinite HX700 360mm ARGB 320W Intel AMD AM4 AM5 LGA 1700 1851 Preto Gamer - R$ 272",
+   "loja": "",
+   "preco": 272.0,
+   "precoDe": 499.98,
+   "precoComCupom": null,
+   "desconto": 46,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/24cehYG",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841421-MLA119170677650_112026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-26 18:45:33"
+  },
   {
    "id": "p15470",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_644265-MLA97551134965_112025-P.webp",
    "emoji": "💻",
    "visto": "2026-12-25 22:45:22"
-  },
-  {
-   "id": "p20328",
-   "plataforma": "mercadolivre",
-   "produto": "Notebook ASUS TUF Gamer A16 FA607NUQ NVIDIA RTX 4050 AMD Ryzen 7 8GB RAM 512GB SSD Linux 16\" LCD LED IPS FHD 144Hz RL035 - R$ 6.393",
-   "loja": "",
-   "preco": 6393.0,
-   "precoDe": 7499.0,
-   "precoComCupom": null,
-   "desconto": 15,
-   "cupom": "PROMOTOP",
-   "cupomTexto": "",
-   "url": "https://meli.la/1LhafaH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_857925-MLA113182138597_062026-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-25 22:30:18"
-  },
-  {
-   "id": "p24089",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Void - R$ 69,90",
-   "loja": "",
-   "preco": 69.9,
-   "precoDe": 99.9,
-   "precoComCupom": null,
-   "desconto": 30,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1iXLpBz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_876819-MLA122979379799_122026-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-25 22:00:19"
   }
  ]
 }
