@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 21:06:42",
+ "atualizado": "2026-12-25 21:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21026",
+   "plataforma": "mercadolivre",
+   "produto": "LG UltraGear Monitor Gamer 25\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 25G5",
+   "loja": "",
+   "preco": 799.9,
+   "precoDe": 1500.0,
+   "precoComCupom": null,
+   "desconto": 47,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1isAno5",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_755874-MLA119779974189_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-25 21:20:39"
+  },
+  {
+   "id": "p20119",
+   "plataforma": "shopee",
+   "produto": "Attack Shark X11 Mouse Gamer Sem Fio, Tri-Mode, 22000DPI, RGB, Com Dock Magnético, Bluetooth, 2.4GHz",
+   "loja": "Setup Tech Store",
+   "preco": 179.9,
+   "precoDe": 264.56,
+   "precoComCupom": null,
+   "desconto": 32,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/40j9p32XbC",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-ms4qhphn9lhiaa",
+   "emoji": "🖱️",
+   "visto": "2026-12-25 21:10:52"
+  },
   {
    "id": "p24185",
    "plataforma": "mercadolivre",
@@ -771,22 +803,6 @@
    "visto": "2026-12-25 10:05:58"
   },
   {
-   "id": "p21026",
-   "plataforma": "mercadolivre",
-   "produto": "LG UltraGear Monitor Gamer 25\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99%, Preto - 25G5",
-   "loja": "",
-   "preco": 799.9,
-   "precoDe": 1500.0,
-   "precoComCupom": null,
-   "desconto": 47,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1isAno5",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_755874-MLA119779974189_102026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-25 10:00:17"
-  },
-  {
    "id": "p19381",
    "plataforma": "mercadolivre",
    "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
@@ -1009,22 +1025,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_918014-MLA123821017059_122026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-24 21:40:42"
-  },
-  {
-   "id": "p24173",
-   "plataforma": "mercadolivre",
-   "produto": "Water Cooler Brazilpc Cl-sa1201 Tdp 135w 1700rpm Led 120mm Preto - R$ 137,74",
-   "loja": "",
-   "preco": 137.74,
-   "precoDe": 271.65,
-   "precoComCupom": null,
-   "desconto": 49,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/287uAK3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_815123-MLA107346133129_022026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 21:21:21"
   }
  ]
 }
