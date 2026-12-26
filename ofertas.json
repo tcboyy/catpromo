@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 23:05:41",
+ "atualizado": "2026-12-25 23:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20555",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asrock B450m Steel Legend Amd Am4 Matx Ddr4 Preto - R$ 611,10",
+   "loja": "",
+   "preco": 611.1,
+   "precoDe": 759.0,
+   "precoComCupom": null,
+   "desconto": 19,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/1GtgshX",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_958412-MLB90196173852_082025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-25 23:32:18"
+  },
+  {
+   "id": "p15423",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto - R$ 739,80",
+   "loja": "",
+   "preco": 739.8,
+   "precoDe": 1750.0,
+   "precoComCupom": null,
+   "desconto": 58,
+   "cupom": "CASAMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2KYUcDE",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_778419-MLA104458943229_012026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-25 23:16:24"
+  },
   {
    "id": "p24189",
    "plataforma": "mercadolivre",
@@ -723,22 +755,6 @@
    "visto": "2026-12-25 11:48:33"
   },
   {
-   "id": "p15423",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto - R$ 739,80",
-   "loja": "",
-   "preco": 739.8,
-   "precoDe": 1750.0,
-   "precoComCupom": null,
-   "desconto": 58,
-   "cupom": "CASAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2KYUcDE",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_778419-MLA104458943229_012026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-25 11:44:20"
-  },
-  {
    "id": "p15308",
    "plataforma": "mercadolivre",
    "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
@@ -993,22 +1009,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_796309-MLB119671343894_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-24 23:36:59"
-  },
-  {
-   "id": "p19999",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
-   "loja": "",
-   "preco": 684.09,
-   "precoDe": 799.0,
-   "precoComCupom": null,
-   "desconto": 14,
-   "cupom": "DESCONTOSMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1qvhNv3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 23:17:38"
   }
  ]
 }
