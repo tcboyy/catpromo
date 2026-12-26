@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-26 15:06:42",
+ "atualizado": "2026-12-26 15:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24128",
+   "plataforma": "aliexpress",
+   "produto": "Mouse para jogos sem fio Attack Shark X11 X11SE de 3 modos, PAW3311, 22000 DPI, 400IPS, mouse para jogos para PC, X11: 59±3g",
+   "loja": "Stone's Store",
+   "preco": 159.96,
+   "precoDe": 333.23,
+   "precoComCupom": null,
+   "desconto": 52,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://s.click.aliexpress.com/e/_c3bQipXE",
+   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S6f608d62bc55456d941c8432f649f3fde.jpg",
+   "emoji": "🖱️",
+   "visto": "2026-12-26 15:16:42"
+  },
   {
    "id": "p15246",
    "plataforma": "mercadolivre",
@@ -1217,22 +1233,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_816664-MLA122812659739_112026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-25 15:41:26"
-  },
-  {
-   "id": "p24181",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte Para Monitor Branco De Mesa Articulado Braço Pistão - R$ 104",
-   "loja": "",
-   "preco": 104.0,
-   "precoDe": 178.25,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1cJR8Wt",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_754738-MLA99937579455_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-25 15:14:52"
   }
  ]
 }
