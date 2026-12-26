@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-26 14:05:42",
+ "atualizado": "2026-12-26 14:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21315",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Sem Fio Logitech Pro X Superlight 2 Dex Cor Branco - R$ 679,97",
+   "loja": "",
+   "preco": 679.97,
+   "precoDe": 999.9,
+   "precoComCupom": null,
+   "desconto": 32,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2qmqTtw",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_904164-MLA95942267157_102025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-26 14:30:31"
+  },
+  {
+   "id": "p15409",
+   "plataforma": "mercadolivre",
+   "produto": "Carregador Portatil (power Bank) I2go 10000mah 2 Saidas USB Preto - I2go Plus Preto - R$ 69,90",
+   "loja": "",
+   "preco": 69.9,
+   "precoDe": 149.9,
+   "precoComCupom": null,
+   "desconto": 53,
+   "cupom": "FULL2409",
+   "cupomTexto": "",
+   "url": "https://meli.la/1H71XeE",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-26 14:25:12"
+  },
+  {
+   "id": "p6824",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 915,04",
+   "loja": "",
+   "preco": 915.04,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 39,
+   "cupom": "MEL1POK",
+   "cupomTexto": "",
+   "url": "https://meli.la/1YuMraj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 14:14:17"
+  },
   {
    "id": "p24163",
    "plataforma": "mercadolivre",
@@ -1185,22 +1233,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_953794-MLA121685511273_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-25 14:42:34"
-  },
-  {
-   "id": "p20008",
-   "plataforma": "mercadolivre",
-   "produto": "Webcam HD Logitech C270 Com Microfone Embutido Preto - R$ 155",
-   "loja": "",
-   "preco": 155.0,
-   "precoDe": 239.98,
-   "precoComCupom": null,
-   "desconto": 35,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XVmhyX",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_936866-MLA121990649830_122026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-25 14:21:18"
   }
  ]
 }
