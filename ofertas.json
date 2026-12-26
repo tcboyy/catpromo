@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 23:36:42",
+ "atualizado": "2026-12-26 00:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23720",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Havit H2002yg Wireless/usb/3.5mm Drivers 50mm Cor Preto - R$ 326,45",
+   "loja": "",
+   "preco": 326.45,
+   "precoDe": 459.9,
+   "precoComCupom": null,
+   "desconto": 29,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1oTqA2e",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750173-MLA88401758235_072025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-25 23:46:18"
+  },
   {
    "id": "p20555",
    "plataforma": "mercadolivre",
@@ -993,22 +1009,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_731011-MLA99850412233_112025-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-25 09:00:32"
-  },
-  {
-   "id": "p23000",
-   "plataforma": "mercadolivre",
-   "produto": "Placa-mãe Asus P/amd Am4 B550m-plus Tuf Gaming 4xddr4 Matx Preto - R$ 739,10",
-   "loja": "",
-   "preco": 739.1,
-   "precoDe": 1096.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "CONECTAMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/261VCUY",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_796309-MLB119671343894_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 23:36:59"
   }
  ]
 }
