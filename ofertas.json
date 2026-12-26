@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 22:06:42",
+ "atualizado": "2026-12-25 22:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20328",
+   "plataforma": "mercadolivre",
+   "produto": "Notebook ASUS TUF Gamer A16 FA607NUQ NVIDIA RTX 4050 AMD Ryzen 7 8GB RAM 512GB SSD Linux 16\" LCD LED IPS FHD 144Hz RL035 - R$ 6.393",
+   "loja": "",
+   "preco": 6393.0,
+   "precoDe": 7499.0,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "PROMOTOP",
+   "cupomTexto": "",
+   "url": "https://meli.la/1LhafaH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_857925-MLA113182138597_062026-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-25 22:30:18"
+  },
   {
    "id": "p24089",
    "plataforma": "mercadolivre",
@@ -1009,22 +1025,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S3a02ab51f951444f8a9588ab7bb0e738p.png",
    "emoji": "📦",
    "visto": "2026-12-24 22:36:13"
-  },
-  {
-   "id": "p6449",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Escritório Mb Industrial 150x60cm Madeira E Metal - R$ 238,01",
-   "loja": "",
-   "preco": 238.01,
-   "precoDe": 297.52,
-   "precoComCupom": null,
-   "desconto": 20,
-   "cupom": "OPORTUNIDADEML",
-   "cupomTexto": "",
-   "url": "https://meli.la/2HpNfrH",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676155-MLB109449710640_042026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-24 22:19:28"
   }
  ]
 }
