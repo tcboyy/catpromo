@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-26 08:35:42",
+ "atualizado": "2026-12-26 09:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24154",
+   "plataforma": "shopee",
+   "produto": "Suporte North Bayou NB F80 Mesa P/ TV/Monitor 17 a 30\" Pistão a Gás",
+   "loja": "Mixtou",
+   "preco": 89.99,
+   "precoDe": 195.63,
+   "precoComCupom": 83.0,
+   "desconto": 54,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/6AnbyxQX3H",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmvn9irmqroa7",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 09:06:01"
+  },
+  {
+   "id": "p19240",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 Nvme 512gb 2280 Keepdata Kdnv512g-j12 - R$ 599,90",
+   "loja": "",
+   "preco": 599.9,
+   "precoDe": null,
+   "precoComCupom": 539.0,
+   "desconto": null,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/19ajenx",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985064-MLA108920329312_032026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-26 09:00:40"
+  },
   {
    "id": "p23486",
    "plataforma": "shopee",
@@ -1041,22 +1073,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mqpyfmxmyz2b69",
    "emoji": "💾",
    "visto": "2026-12-25 09:08:24"
-  },
-  {
-   "id": "p19996",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Redragon Gamer Fizz Rainbow Switch Brown Mecanico Cor de teclado Preto Idioma Português Brasil - R$ 139",
-   "loja": "",
-   "preco": 139.0,
-   "precoDe": 219.9,
-   "precoComCupom": null,
-   "desconto": 37,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1vMHenN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_731011-MLA99850412233_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-25 09:00:32"
   }
  ]
 }
