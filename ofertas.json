@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-25 22:35:41",
+ "atualizado": "2026-12-25 23:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24189",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Redragon Charge 650w 80+ Bronze Frc-650 Preto - R$ 278,91",
+   "loja": "",
+   "preco": 278.91,
+   "precoDe": 397.08,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qmAvyc",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-25 23:00:20"
+  },
+  {
+   "id": "p24188",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Notebook Ddr4 16gb 3200 Mhz Westgatte - R$ 688,75",
+   "loja": "",
+   "preco": 688.75,
+   "precoDe": 725.0,
+   "precoComCupom": null,
+   "desconto": 5,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1KP8YDB",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_644265-MLA97551134965_112025-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-25 22:45:22"
+  },
   {
    "id": "p20328",
    "plataforma": "mercadolivre",
@@ -977,54 +1009,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-24 23:17:38"
-  },
-  {
-   "id": "p20473",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Usb Preto Com 7 Botoes - Havit Ms966se - R$ 124,69",
-   "loja": "",
-   "preco": 124.69,
-   "precoDe": 169.0,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "COMPRANOML",
-   "cupomTexto": "",
-   "url": "https://meli.la/11SEiXn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_977867-MLA95162581028_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-24 22:58:18"
-  },
-  {
-   "id": "p24176",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Membrana Gamer Redragon Karura 2 Português Brasil Preto com RGB de 7 Cores - R$ 102,80",
-   "loja": "",
-   "preco": 102.8,
-   "precoDe": 157.92,
-   "precoComCupom": null,
-   "desconto": 35,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2pDfhJm",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_663456-MLA96664146464_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-24 22:42:45"
-  },
-  {
-   "id": "p24175",
-   "plataforma": "aliexpress",
-   "produto": "Processador Xeon E5 2680 V3 SR1XP 2,5 Ghz 12 Core 30MB Soquete LGA 2011-3 CPU E5 2680V3 CPU E5-2680V3",
-   "loja": "BEITOP Store",
-   "preco": 42.26,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c4OVdceO",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S3a02ab51f951444f8a9588ab7bb0e738p.png",
-   "emoji": "📦",
-   "visto": "2026-12-24 22:36:13"
   }
  ]
 }
