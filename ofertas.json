@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-26 10:06:41",
+ "atualizado": "2026-12-26 10:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23663",
+   "plataforma": "mercadolivre",
+   "produto": "Mochila Masculina Reforçada Para Notebook 17 Polegadas Preta Escolar Viagem Executiva Impermeável Expansível Até 38 Litros - R$ 65,86",
+   "loja": "",
+   "preco": 65.86,
+   "precoDe": 121.18,
+   "precoComCupom": null,
+   "desconto": 46,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2k9wYYH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_879080-MLA123233788651_122026-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-26 10:28:42"
+  },
   {
    "id": "p20272",
    "plataforma": "mercadolivre",
@@ -16,7 +32,39 @@
    "url": "https://meli.la/2Bky14E",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
    "emoji": "📦",
-   "visto": "2026-12-26 10:04:09"
+   "visto": "2026-12-26 10:28:29"
+  },
+  {
+   "id": "p20654",
+   "plataforma": "mercadolivre",
+   "produto": "Luminária Barra Led Computador Monitor Rgb Tons Regulável Preto 12v - R$ 69,99",
+   "loja": "",
+   "preco": 69.99,
+   "precoDe": 112.84,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "LEVEAGORA25",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Tv1Fez",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 10:24:04"
+  },
+  {
+   "id": "p19999",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabiliz",
+   "loja": "",
+   "preco": 684.09,
+   "precoDe": 799.0,
+   "precoComCupom": null,
+   "desconto": 14,
+   "cupom": "DESCONTOSMELI",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qvhNv3",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_608077-MLA119592722277_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 10:12:17"
   },
   {
    "id": "p21992",
@@ -1089,38 +1137,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_939616-MLU69348111837_052023-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-25 10:40:41"
-  },
-  {
-   "id": "p20654",
-   "plataforma": "mercadolivre",
-   "produto": "Luminária Barra Led Computador Monitor Rgb Tons Regulável Preto 12v - R$ 69,99",
-   "loja": "",
-   "preco": 69.99,
-   "precoDe": 112.84,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "LEVEAGORA25",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Tv1Fez",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-25 10:25:02"
-  },
-  {
-   "id": "p23911",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer Havit Fuxi H7se Sem Fio 2.4ghz/ Bluetooth Branco - R$ 281,44",
-   "loja": "",
-   "preco": 281.44,
-   "precoDe": 299.0,
-   "precoComCupom": 253.0,
-   "desconto": 6,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/2oJifkL",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939157-MLB118496223424_102026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-25 10:20:22"
   }
  ]
 }
