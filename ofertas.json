@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-25 20:36:42",
+ "atualizado": "2026-12-25 21:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24185",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 562,62",
+   "loja": "",
+   "preco": 562.62,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 62,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Bky14E",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-25 20:59:19"
+  },
   {
    "id": "p24184",
    "plataforma": "mercadolivre",
@@ -659,22 +675,6 @@
    "visto": "2026-12-25 11:21:21"
   },
   {
-   "id": "p20272",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 562,62",
-   "loja": "",
-   "preco": 562.62,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 62,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Bky14E",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-25 11:02:54"
-  },
-  {
    "id": "p24178",
    "plataforma": "mercadolivre",
    "produto": "Teclado Gamer Machenike K500b-b87, Switch Brown, Azul Branco Inglês Internacional - R$ 186",
@@ -1025,38 +1025,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_815123-MLA107346133129_022026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-24 21:21:21"
-  },
-  {
-   "id": "p20883",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Tcl 25g64 25 Full Hd Preto Preto Bivolt - R$ 1.186",
-   "loja": "",
-   "preco": 1186.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "MELIHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/1XeLUiB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_849770-MLB122508875277_112026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-24 21:00:19"
-  },
-  {
-   "id": "p24068",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Gamer Wells Preta Healer Preto Couro Sintético - R$ 350,07",
-   "loja": "",
-   "preco": 350.07,
-   "precoDe": 888.07,
-   "precoComCupom": null,
-   "desconto": 61,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2aiX5ST",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_766832-MLB119993303706_112026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-24 20:44:22"
   }
  ]
 }
