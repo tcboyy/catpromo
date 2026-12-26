@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-26 16:35:41",
+ "atualizado": "2026-12-26 17:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24168",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer HyperX Cloud III de 53mm com Microfone e Áudio DTS para PC, PS5 e Xbox - R$ 381,73",
+   "loja": "",
+   "preco": 381.73,
+   "precoDe": 419.0,
+   "precoComCupom": null,
+   "desconto": 9,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1UYJ1Aj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_938067-MLA95705632870_102025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-26 17:00:22"
+  },
+  {
+   "id": "p15246",
+   "plataforma": "mercadolivre",
+   "produto": "Attack Shark X Ajazz Ak820 Teclado Mecânico Com Fio - R$ 220,79",
+   "loja": "",
+   "preco": 220.79,
+   "precoDe": 319.99,
+   "precoComCupom": null,
+   "desconto": 31,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1JYnvHe",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871150-MLB118648310268_102026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-26 16:44:17"
+  },
   {
    "id": "p15476",
    "plataforma": "mercadolivre",
@@ -129,22 +161,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S6f608d62bc55456d941c8432f649f3fde.jpg",
    "emoji": "🖱️",
    "visto": "2026-12-26 15:16:42"
-  },
-  {
-   "id": "p15246",
-   "plataforma": "mercadolivre",
-   "produto": "Attack Shark X Ajazz Ak820 Teclado Mecânico Com Fio - R$ 220,79",
-   "loja": "",
-   "preco": 220.79,
-   "precoDe": 319.99,
-   "precoComCupom": null,
-   "desconto": 31,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1JYnvHe",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_871150-MLB118648310268_102026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-26 15:05:58"
   },
   {
    "id": "p19861",
@@ -1249,38 +1265,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-25 17:19:56"
-  },
-  {
-   "id": "p15284",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Gamer Titorion TM-002 60% com Switch Vermelho para PC - R$ 151,99",
-   "loja": "",
-   "preco": 151.99,
-   "precoDe": 249.9,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/1Znojaz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_738186-MLA99518020132_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-25 17:01:25"
-  },
-  {
-   "id": "p24150",
-   "plataforma": "mercadolivre",
-   "produto": "Water Cooler RGB 3 FAN GStorm Infinite HX700 360mm ARGB 320W Intel AMD AM4 AM5 LGA 1700 1851 Preto Gamer - R$ 272",
-   "loja": "",
-   "preco": 272.0,
-   "precoDe": 499.98,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/24cehYG",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841421-MLA119170677650_112026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-25 16:41:19"
   }
  ]
 }
