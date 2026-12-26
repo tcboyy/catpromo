@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-26 13:36:41",
+ "atualizado": "2026-12-26 14:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24163",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Gamer Mecânico Sem Fio Bluetooth Tri Mode 75% Led Rgb Hot Swappable Free Wolf F75 Black Reef - R$ 274,04",
+   "loja": "",
+   "preco": 274.04,
+   "precoDe": 314.99,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2j7aHzw",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_789198-MLA106134917268_022026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-26 14:00:24"
+  },
+  {
+   "id": "p6490",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Pad Gamer Profissional 90x40 Varias Estampas Qualidade - R$ 31,90",
+   "loja": "",
+   "preco": 31.9,
+   "precoDe": 39.99,
+   "precoComCupom": null,
+   "desconto": 20,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2VvafXj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_899815-MLB94676075101_102025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-26 13:50:18"
+  },
+  {
+   "id": "p20462",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra Luvinco Cor Cinza Escuro Com Suporte Lombar Estofado Mesh - R$ 486,98",
+   "loja": "",
+   "preco": 486.98,
+   "precoDe": 705.77,
+   "precoComCupom": null,
+   "desconto": 31,
+   "cupom": "LARCOMESTILO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2FHNfpR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_918014-MLA123821017059_122026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-26 13:44:18"
+  },
   {
    "id": "p6617",
    "plataforma": "mercadolivre",
@@ -1153,38 +1201,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_936866-MLA121990649830_122026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-25 14:21:18"
-  },
-  {
-   "id": "p22347",
-   "plataforma": "mercadolivre",
-   "produto": "Fonte Corsair Cx750 750w 80 Plus Bronze - Cp-9020279-br Cor Preto - R$ 443,90",
-   "loja": "",
-   "preco": 443.9,
-   "precoDe": 518.0,
-   "precoComCupom": null,
-   "desconto": 14,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2HwTbSM",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_800114-MLA99988741647_112025-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-25 14:01:42"
-  },
-  {
-   "id": "p19875",
-   "plataforma": "mercadolivre",
-   "produto": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g - R$ 39,90",
-   "loja": "",
-   "preco": 39.9,
-   "precoDe": 64.9,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1A5dB6K",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662415-MLA97812910758_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-25 13:42:26"
   }
  ]
 }
