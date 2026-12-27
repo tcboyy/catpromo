@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-27 09:35:41",
+ "atualizado": "2026-12-27 10:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15658",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Mecânico Aula F75 Layout 75 RGB Hot Swappable Switch Ash Wood V3 Formato US - R$ 342",
+   "loja": "",
+   "preco": 342.0,
+   "precoDe": 799.0,
+   "precoComCupom": 314.0,
+   "desconto": 57,
+   "cupom": "CORREAQUI",
+   "cupomTexto": "",
+   "url": "https://meli.la/2be1tde",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703337-MLA99974409173_112025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-27 10:00:19"
+  },
+  {
+   "id": "p20272",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 562,62",
+   "loja": "",
+   "preco": 562.62,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 62,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Bky14E",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-27 09:44:33"
+  },
   {
    "id": "p19326",
    "plataforma": "mercadolivre",
@@ -273,22 +305,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_704811-MLA118636981993_102026-P.webp",
    "emoji": "💻",
    "visto": "2026-12-26 22:14:18"
-  },
-  {
-   "id": "p24199",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 562,62",
-   "loja": "",
-   "preco": 562.62,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 62,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Bky14E",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-26 22:00:18"
   },
   {
    "id": "p22455",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_766832-MLB119993303706_112026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-26 11:36:08"
-  },
-  {
-   "id": "p24031",
-   "plataforma": "aliexpress",
-   "produto": "Teclado mecânico para jogos AJAZZ AK820 com fio Type-C e teclado sem fio Bluetooth 5.1 AK820Pro com botão, hot-swap e gasket",
-   "loja": "Stone's Store",
-   "preco": 257.55,
-   "precoDe": 536.58,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c4M4Vg4o",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S22b84400e497480ca7502ed3be67aa9aw.jpg",
-   "emoji": "⌨️",
-   "visto": "2026-12-26 11:31:42"
   }
  ]
 }
