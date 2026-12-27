@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-26 23:35:42",
+ "atualizado": "2026-12-27 00:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15291",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60% - R$ 222,54",
+   "loja": "",
+   "preco": 222.54,
+   "precoDe": 297.0,
+   "precoComCupom": null,
+   "desconto": 25,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2FifhyR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-26 23:56:33"
+  },
   {
    "id": "p20650",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_879080-MLA123233788651_122026-P.webp",
    "emoji": "💻",
    "visto": "2026-12-26 10:28:42"
-  },
-  {
-   "id": "p20654",
-   "plataforma": "mercadolivre",
-   "produto": "Luminária Barra Led Computador Monitor Rgb Tons Regulável Preto 12v - R$ 69,99",
-   "loja": "",
-   "preco": 69.99,
-   "precoDe": 112.84,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "LEVEAGORA25",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Tv1Fez",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-26 10:24:04"
   }
  ]
 }
