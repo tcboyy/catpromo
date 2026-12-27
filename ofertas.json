@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-27 20:06:42",
+ "atualizado": "2026-12-27 20:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24189",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Redragon Charge 650w 80+ Bronze Frc-650 Preto - R$ 278,91",
+   "loja": "",
+   "preco": 278.91,
+   "precoDe": 397.08,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1qmAvyc",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_851523-MLA105599734506_012026-P.webp",
+   "emoji": "🔌",
+   "visto": "2026-12-27 20:18:13"
+  },
+  {
+   "id": "p21657",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer ASUS TUF 23.8\", Full HD, 260Hz, 0.3ms, Fast IPS, VRR, G-Sync Comp, HDR10, Som Integrado, Preto - VG249QM5F",
+   "loja": "Kabum",
+   "preco": 988.22,
+   "precoDe": null,
+   "precoComCupom": 907.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/3VmwM6PrL8",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ak-muc6yp62upsacf",
+   "emoji": "🖥️",
+   "visto": "2026-12-27 20:12:58"
+  },
   {
    "id": "p19886",
    "plataforma": "shopee",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_781594-MLA95684168022_102025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-27 10:07:33"
-  },
-  {
-   "id": "p15658",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Aula F75 Layout 75 RGB Hot Swappable Switch Ash Wood V3 Formato US - R$ 342",
-   "loja": "",
-   "preco": 342.0,
-   "precoDe": 799.0,
-   "precoComCupom": 314.0,
-   "desconto": 57,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2be1tde",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_703337-MLA99974409173_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-27 10:00:19"
-  },
-  {
-   "id": "p19326",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Aula F75 RGB, Sem Fio, Bluetooth, Wireless 2.4ghz, Tri-Mode. Switch Leobog - R$ 336",
-   "loja": "",
-   "preco": 336.0,
-   "precoDe": 799.0,
-   "precoComCupom": null,
-   "desconto": 58,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2pJ3BxB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-27 09:31:10"
   }
  ]
 }
