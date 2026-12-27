@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-26 21:35:42",
+ "atualizado": "2026-12-26 22:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24199",
+   "plataforma": "mercadolivre",
+   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 562,62",
+   "loja": "",
+   "preco": 562.62,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 62,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Bky14E",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-26 22:00:18"
+  },
+  {
+   "id": "p22455",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR - R$ 587",
+   "loja": "",
+   "preco": 587.0,
+   "precoDe": 1121.0,
+   "precoComCupom": null,
+   "desconto": 48,
+   "cupom": "MELI5L",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Wq9MDj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 21:45:30"
+  },
   {
    "id": "p15445",
    "plataforma": "mercadolivre",
@@ -1155,22 +1187,6 @@
    "visto": "2026-12-26 10:28:42"
   },
   {
-   "id": "p20272",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 562,62",
-   "loja": "",
-   "preco": 562.62,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 62,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Bky14E",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-26 10:28:29"
-  },
-  {
    "id": "p20654",
    "plataforma": "mercadolivre",
    "produto": "Luminária Barra Led Computador Monitor Rgb Tons Regulável Preto 12v - R$ 69,99",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_856437-MLA116401728532_092026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-26 09:36:59"
-  },
-  {
-   "id": "p15308",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
-   "loja": "",
-   "preco": 529.99,
-   "precoDe": 906.53,
-   "precoComCupom": 500.0,
-   "desconto": 42,
-   "cupom": "MELI5L",
-   "cupomTexto": "",
-   "url": "https://meli.la/2u5Kb2m",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-26 09:32:24"
   }
  ]
 }
