@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-26 22:36:41",
+ "atualizado": "2026-12-26 23:05:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6824",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 921,90",
+   "loja": "",
+   "preco": 921.9,
+   "precoDe": 1499.0,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "MEL1POK",
+   "cupomTexto": "",
+   "url": "https://meli.la/1YuMraj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 23:01:19"
+  },
   {
    "id": "p20354",
    "plataforma": "mercadolivre",
@@ -16,7 +32,23 @@
    "url": "https://meli.la/1BCSh5V",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_693746-MLU70993657582_082023-P.webp",
    "emoji": "💻",
-   "visto": "2026-12-26 22:32:37"
+   "visto": "2026-12-26 23:00:18"
+  },
+  {
+   "id": "p23766",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Computador Gamer 9409 Madesa - Preto Preto - R$ 339,98",
+   "loja": "",
+   "preco": 339.98,
+   "precoDe": 399.98,
+   "precoComCupom": null,
+   "desconto": 15,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/11Tybpf",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_924413-MLB50137117266_052022-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-26 22:45:29"
   },
   {
    "id": "p19266",
@@ -755,22 +787,6 @@
    "visto": "2026-12-26 14:25:12"
   },
   {
-   "id": "p6824",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Com Tela De 27 165hz E Resolução Qhd+ Preto - R$ 915,04",
-   "loja": "",
-   "preco": 915.04,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "MEL1POK",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YuMraj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-26 14:14:17"
-  },
-  {
    "id": "p24163",
    "plataforma": "mercadolivre",
    "produto": "Teclado Gamer Mecânico Sem Fio Bluetooth Tri Mode 75% Led Rgb Hot Swappable Free Wolf F75 Black Reef - R$ 274,04",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_777661-MLA119851321069_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-26 10:01:05"
-  },
-  {
-   "id": "p6690",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G5 32\" QHD 165Hz 1Ms HDMI DP - R$ 1.144",
-   "loja": "",
-   "preco": 1144.0,
-   "precoDe": 1699.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1n4Jw6W",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-26 09:44:53"
   }
  ]
 }
