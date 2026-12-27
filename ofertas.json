@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-27 14:05:41",
+ "atualizado": "2026-12-27 14:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20994",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Sem Fio Gamer Magnético Rapid Trigger 0,01mm 8000hz Rgb Fire Phoenix Bk-x68 Preto Black Contour - R$ 208",
+   "loja": "",
+   "preco": 208.0,
+   "precoDe": 372.55,
+   "precoComCupom": 187.0,
+   "desconto": 44,
+   "cupom": "CORREAGORA",
+   "cupomTexto": "",
+   "url": "https://meli.la/31cfQ6p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_962317-MLA120692456748_112026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-27 14:33:12"
+  },
+  {
+   "id": "p15722",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira De Escritorio Ergonomica Nr17 Presidente Arcanis Marqs Home 180kg Resistente Reclinavel Giratoria Com Tecido Respirável Mesh Suporte",
+   "loja": "",
+   "preco": 459.9,
+   "precoDe": 799.9,
+   "precoComCupom": 419.0,
+   "desconto": 43,
+   "cupom": "MELI8W",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Jz2YQa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-27 14:18:08"
+  },
   {
    "id": "p22983",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_780134-MLB118940189861_102026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-26 17:16:16"
-  },
-  {
-   "id": "p24074",
-   "plataforma": "mercadolivre",
-   "produto": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador - R$ 59,96",
-   "loja": "",
-   "preco": 59.96,
-   "precoDe": 149.9,
-   "precoComCupom": null,
-   "desconto": 60,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2wSJuzu",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-26 17:11:20"
-  },
-  {
-   "id": "p24168",
-   "plataforma": "mercadolivre",
-   "produto": "Headset Gamer HyperX Cloud III de 53mm com Microfone e Áudio DTS para PC, PS5 e Xbox - R$ 381,73",
-   "loja": "",
-   "preco": 381.73,
-   "precoDe": 419.0,
-   "precoComCupom": null,
-   "desconto": 9,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1UYJ1Aj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_938067-MLA95705632870_102025-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-26 17:00:22"
   }
  ]
 }
