@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-26 20:35:42",
+ "atualizado": "2026-12-26 21:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20697",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16 - R$ 1.177",
+   "loja": "",
+   "preco": 1177.0,
+   "precoDe": 2100.0,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1uUtoQ3",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-26 21:00:18"
+  },
+  {
+   "id": "p21225",
+   "plataforma": "mercadolivre",
+   "produto": "Ryzen 7 5700x (4.6ghz Max) - Novo (sem Caixa Box Ou Cooler) - R$ 1.249",
+   "loja": "",
+   "preco": 1249.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "OFFHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2kbGURF",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_613774-MLB119159431545_102026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-26 20:45:18"
+  },
   {
    "id": "p23350",
    "plataforma": "mercadolivre",
@@ -81,22 +113,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-26 19:46:23"
-  },
-  {
-   "id": "p20697",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer 34\" Curvo 1ms, 165Hz, UltraWide (QHD) - 3440x1440 AMD FreeSync, HDMI, DP, HQ Premium HQ34C16 - R$ 1.177",
-   "loja": "",
-   "preco": 1177.0,
-   "precoDe": 2100.0,
-   "precoComCupom": null,
-   "desconto": 44,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/1uUtoQ3",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_949541-MLA99941683289_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-26 19:35:35"
   },
   {
    "id": "p19542",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmvn9irmqroa7",
    "emoji": "🖥️",
    "visto": "2026-12-26 09:06:01"
-  },
-  {
-   "id": "p19240",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 Nvme 512gb 2280 Keepdata Kdnv512g-j12 - R$ 599,90",
-   "loja": "",
-   "preco": 599.9,
-   "precoDe": null,
-   "precoComCupom": 539.0,
-   "desconto": null,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/19ajenx",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_985064-MLA108920329312_032026-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-26 09:00:40"
   }
  ]
 }
