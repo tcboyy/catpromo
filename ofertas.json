@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-26 22:06:41",
+ "atualizado": "2026-12-26 22:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20354",
+   "plataforma": "mercadolivre",
+   "produto": "Memória RAM Para Notebook DDR4 8gb 3200Mhz CL20 Kingston Fury Impact KF432S20IB/8 Gamer Sodimm Preto - R$ 293,37",
+   "loja": "",
+   "preco": 293.37,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "OFFPRATECHCASA",
+   "cupomTexto": "",
+   "url": "https://meli.la/1BCSh5V",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_693746-MLU70993657582_082023-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-26 22:32:37"
+  },
+  {
+   "id": "p19266",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Attack Shark X11 Branco 22000 Dpi Usb Bluetooth Branco - R$ 180,53",
+   "loja": "",
+   "preco": 180.53,
+   "precoDe": 329.0,
+   "precoComCupom": 153.0,
+   "desconto": 45,
+   "cupom": "MELIUM",
+   "cupomTexto": "",
+   "url": "https://meli.la/1DK5iet",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-26 22:31:18"
+  },
+  {
+   "id": "p21495",
+   "plataforma": "mercadolivre",
+   "produto": "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\" IPS Full HD Antirreflexo - Permite expansão de RAM e SSD - Cinza Grafite - ",
+   "loja": "",
+   "preco": 2799.0,
+   "precoDe": 3999.0,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/17TJTUm",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704811-MLA118636981993_102026-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-26 22:14:18"
+  },
   {
    "id": "p24199",
    "plataforma": "mercadolivre",
@@ -177,22 +225,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_938094-MLA96869129517_102025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-26 19:58:39"
-  },
-  {
-   "id": "p19266",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Attack Shark X11 Branco 22000 Dpi Usb Bluetooth Branco - R$ 180,53",
-   "loja": "",
-   "preco": 180.53,
-   "precoDe": 329.0,
-   "precoComCupom": 153.0,
-   "desconto": 45,
-   "cupom": "MELIUM",
-   "cupomTexto": "",
-   "url": "https://meli.la/1DK5iet",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-26 19:53:05"
   },
   {
    "id": "p19612",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_987462-MLA99509630578_112025-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-26 09:44:53"
-  },
-  {
-   "id": "p22549",
-   "plataforma": "mercadolivre",
-   "produto": "SSD Kingston NV3 de 2TB M.2 NVMe PCIe 4.0 para Notebook e PC - R$ 2.189",
-   "loja": "",
-   "preco": 2189.0,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "PROMOMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2FRFmbP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_854995-MLA99992587149_112025-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-26 09:37:04"
-  },
-  {
-   "id": "p24192",
-   "plataforma": "mercadolivre",
-   "produto": "Caixa de Som Portátil Eletro Mex Bluetooth Com LED RGB e Resistência IPX5 - R$ 49,90",
-   "loja": "",
-   "preco": 49.9,
-   "precoDe": 99.9,
-   "precoComCupom": null,
-   "desconto": 50,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2tfBDkk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_856437-MLA116401728532_092026-P.webp",
-   "emoji": "🎧",
-   "visto": "2026-12-26 09:36:59"
   }
  ]
 }
