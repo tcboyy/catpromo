@@ -1,7 +1,71 @@
 {
- "atualizado": "2026-12-27 18:36:43",
+ "atualizado": "2026-12-27 19:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p16254",
+   "plataforma": "mercadolivre",
+   "produto": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7'', Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dual Sim, Recursos IA -",
+   "loja": "",
+   "preco": 1275.0,
+   "precoDe": 2855.0,
+   "precoComCupom": 1169.0,
+   "desconto": 55,
+   "cupom": "MELIN27",
+   "cupomTexto": "",
+   "url": "https://meli.la/19xeuK4",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-27 19:03:20"
+  },
+  {
+   "id": "p20835",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Havit Fuxi H3 2.4g Bluetooth Usb Tipo C 7.1 Pr - R$ 249",
+   "loja": "",
+   "preco": 249.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "RELAMPAGO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2DkcQMa",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_839365-MLA115543587488_082026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-27 19:02:01"
+  },
+  {
+   "id": "p23404",
+   "plataforma": "mercadolivre",
+   "produto": "Kit Samsung Galaxy A17 Sm-a175f 256gb 8gb Ram Dual Sim Desbloqueado Galaxy Buds Core - R$ 1.398",
+   "loja": "",
+   "preco": 1398.0,
+   "precoDe": 1765.0,
+   "precoComCupom": 1298.0,
+   "desconto": 21,
+   "cupom": "MELIWE",
+   "cupomTexto": "",
+   "url": "https://meli.la/2zTVP4c",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-27 18:57:15"
+  },
+  {
+   "id": "p24213",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
+   "loja": "",
+   "preco": 703.9,
+   "precoDe": 999.0,
+   "precoComCupom": 550.0,
+   "desconto": 30,
+   "cupom": "MELI8W",
+   "cupomTexto": "",
+   "url": "https://meli.la/1sRDVdR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-27 18:45:21"
+  },
   {
    "id": "p20335",
    "plataforma": "mercadolivre",
@@ -643,22 +707,6 @@
    "visto": "2026-12-27 12:36:38"
   },
   {
-   "id": "p19381",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
-   "loja": "",
-   "preco": 703.9,
-   "precoDe": 999.0,
-   "precoComCupom": 550.0,
-   "desconto": 30,
-   "cupom": "MELI8W",
-   "cupomTexto": "",
-   "url": "https://meli.la/1sRDVdR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-27 12:31:36"
-  },
-  {
    "id": "p19441",
    "plataforma": "shopee",
    "produto": "Gabinete Gamer Aquário Pichau Atom, Mini-Tower, Lateral de Vidro, Com 1 Fan, Preto, PG-ATOM-BK",
@@ -963,22 +1011,6 @@
    "visto": "2026-12-27 10:13:46"
   },
   {
-   "id": "p23404",
-   "plataforma": "mercadolivre",
-   "produto": "Kit Samsung Galaxy A17 Sm-a175f 256gb 8gb Ram Dual Sim Desbloqueado Galaxy Buds Core - R$ 1.398",
-   "loja": "",
-   "preco": 1398.0,
-   "precoDe": 1765.0,
-   "precoComCupom": 1298.0,
-   "desconto": 21,
-   "cupom": "MELIWE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2zTVP4c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-27 10:09:21"
-  },
-  {
    "id": "p24204",
    "plataforma": "mercadolivre",
    "produto": "Câmera IP Wi-Fi Sem Fio Jortan Segurança Interna 3 Antenas HD Visão Noturna - R$ 72,60",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.webp",
    "emoji": "🖱️",
    "visto": "2026-12-26 22:31:18"
-  },
-  {
-   "id": "p21495",
-   "plataforma": "mercadolivre",
-   "produto": "Notebook VAIO FE16 AMD Ryzen 3-7330U Linux 8GB RAM 256GB SSD 16\" IPS Full HD Antirreflexo - Permite expansão de RAM e SSD - Cinza Grafite - ",
-   "loja": "",
-   "preco": 2799.0,
-   "precoDe": 3999.0,
-   "precoComCupom": null,
-   "desconto": 30,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/17TJTUm",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_704811-MLA118636981993_102026-P.webp",
-   "emoji": "💻",
-   "visto": "2026-12-26 22:14:18"
-  },
-  {
-   "id": "p22455",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR - R$ 587",
-   "loja": "",
-   "preco": 587.0,
-   "precoDe": 1121.0,
-   "precoComCupom": null,
-   "desconto": 48,
-   "cupom": "MELI5L",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Wq9MDj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-26 21:45:30"
   }
  ]
 }
