@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-27 22:05:41",
+ "atualizado": "2026-12-27 22:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20748",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer H510-pro Zeus Pro Sem Fio Preto Redragon Preto - R$ 283,55",
+   "loja": "",
+   "preco": 283.55,
+   "precoDe": 489.66,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2oP6HVf",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_951844-MLA80794876187_112024-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-27 22:31:22"
+  },
+  {
+   "id": "p21335",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer 27 Acer Nitro Kg270 P0bi Va Fhd 144hz 1ms Hdmi Preto 127/220v - R$ 698",
+   "loja": "",
+   "preco": 698.0,
+   "precoDe": 999.98,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/13AtS4U",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_619237-MLA107909923767_032026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-27 22:16:08"
+  },
   {
    "id": "p20026",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3makbdfc",
    "emoji": "💾",
    "visto": "2026-12-27 13:01:54"
-  },
-  {
-   "id": "p15610",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de Escritório Presidente Columbus Preto NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 336,99",
-   "loja": "",
-   "preco": 336.99,
-   "precoDe": 659.0,
-   "precoComCupom": null,
-   "desconto": 49,
-   "cupom": "MELI8T",
-   "cupomTexto": "",
-   "url": "https://meli.la/1THy99P",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-27 13:00:48"
-  },
-  {
-   "id": "p6415",
-   "plataforma": "mercadolivre",
-   "produto": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia Nimbo 110 Preto - R$ 108,99",
-   "loja": "",
-   "preco": 108.99,
-   "precoDe": 199.0,
-   "precoComCupom": null,
-   "desconto": 45,
-   "cupom": "W9MELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/2WiFmG2",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-27 12:46:17"
   }
  ]
 }
