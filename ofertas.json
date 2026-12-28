@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-28 20:05:42",
+ "atualizado": "2026-12-28 20:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24260",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer 27 1ms, 100hz, Ips, Freesync, Hq Hq27ip10 Preto - R$ 673,55",
+   "loja": "",
+   "preco": 673.55,
+   "precoDe": 709.0,
+   "precoComCupom": null,
+   "desconto": 5,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2vmHUKT",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_841924-MLB88573825541_072025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-28 20:35:55"
+  },
+  {
+   "id": "p24201",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Tcl 25 Polegadas Qled Mini Led Full Hd G64 300 Preto - R$ 1.239",
+   "loja": "",
+   "preco": 1239.0,
+   "precoDe": 2499.0,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/28m3hLD",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_994730-MLA115998386538_092026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-28 20:13:39"
+  },
   {
    "id": "p6415",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-28 12:30:09"
-  },
-  {
-   "id": "p24243",
-   "plataforma": "aliexpress",
-   "produto": "Luminária de Teto para Monitor com 3 Temperaturas de Cor 5W USB 4800mAh Sem Reflexo na Tela Ajuste de Brilho Toque para PC",
-   "loja": "BEUTECH Store",
-   "preco": 59.09,
-   "precoDe": 65.66,
-   "precoComCupom": null,
-   "desconto": 10,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c2uPOhOs",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/A5be82fd14fea48418398662c8beb01e5j.jpg",
-   "emoji": "🖥️",
-   "visto": "2026-12-28 12:25:54"
-  },
-  {
-   "id": "p19540",
-   "plataforma": "shopee",
-   "produto": "Cadeira de Escritório Ergonômica Giratória Presidente com Apoio Lombar, Braços Ajustáveis e Tecido Mesh- LARUNO",
-   "loja": "LARUNO",
-   "preco": 399.9,
-   "precoDe": 1211.82,
-   "precoComCupom": null,
-   "desconto": 67,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/7AgFnK5WSz",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mtdzril7oa2r94",
-   "emoji": "🪑",
-   "visto": "2026-12-28 12:21:03"
   }
  ]
 }
