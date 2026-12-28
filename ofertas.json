@@ -1,22 +1,38 @@
 {
- "atualizado": "2026-12-28 08:36:42",
+ "atualizado": "2026-12-28 09:05:41",
  "janelaHoras": 24,
  "ofertas": [
   {
-   "id": "p24078",
+   "id": "p24218",
    "plataforma": "mercadolivre",
-   "produto": "Placa De Video Nvidia Gtx 1060 6gb 192bits Gddr5 Hdmi Gamer - R$ 1.107",
+   "produto": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% Tela Tft Preto Estrelado Qwerty - R$ 298,76",
    "loja": "",
-   "preco": 1107.0,
-   "precoDe": 1410.0,
-   "precoComCupom": null,
-   "desconto": 21,
-   "cupom": "",
+   "preco": 298.76,
+   "precoDe": 388.0,
+   "precoComCupom": 273.0,
+   "desconto": 23,
+   "cupom": "MILIKBS",
    "cupomTexto": "",
-   "url": "https://meli.la/1dtkw3A",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_697629-MLB122507924852_122026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-28 08:36:38"
+   "url": "https://meli.la/2xtxLDN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954975-MLB116694936956_092026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-28 09:00:17"
+  },
+  {
+   "id": "p24154",
+   "plataforma": "shopee",
+   "produto": "Suporte North Bayou NB F80 Mesa P/ TV/Monitor 17 a 30\" Pistão a Gás",
+   "loja": "Mixtou",
+   "preco": 89.99,
+   "precoDe": 195.63,
+   "precoComCupom": 83.0,
+   "desconto": 54,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/3VmvdkNaSx",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmvn9irmqroa7",
+   "emoji": "🖥️",
+   "visto": "2026-12-28 08:51:36"
   },
   {
    "id": "p16333",
@@ -32,7 +48,23 @@
    "url": "https://meli.la/2BiVPuk",
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.webp",
    "emoji": "🖥️",
-   "visto": "2026-12-28 08:29:36"
+   "visto": "2026-12-28 08:48:17"
+  },
+  {
+   "id": "p24078",
+   "plataforma": "mercadolivre",
+   "produto": "Placa De Video Nvidia Gtx 1060 6gb 192bits Gddr5 Hdmi Gamer - R$ 1.107",
+   "loja": "",
+   "preco": 1107.0,
+   "precoDe": 1410.0,
+   "precoComCupom": null,
+   "desconto": 21,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1dtkw3A",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_697629-MLB122507924852_122026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-28 08:36:38"
   },
   {
    "id": "p23984",
@@ -1027,22 +1059,6 @@
    "visto": "2026-12-27 19:46:01"
   },
   {
-   "id": "p24218",
-   "plataforma": "mercadolivre",
-   "produto": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% Tela Tft Preto Estrelado Qwerty - R$ 298,76",
-   "loja": "",
-   "preco": 298.76,
-   "precoDe": 388.0,
-   "precoComCupom": 273.0,
-   "desconto": 23,
-   "cupom": "MILIKBS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2xtxLDN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_954975-MLB116694936956_092026-P.webp",
-   "emoji": "⌨️",
-   "visto": "2026-12-27 19:41:40"
-  },
-  {
    "id": "p24217",
    "plataforma": "mercadolivre",
    "produto": "Monitor Gamer Acer Nitro Portátil 16\" WUXGA LED IPS 144 Hz 5ms - R$ 506,42",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_839365-MLA115543587488_082026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-27 19:02:01"
-  },
-  {
-   "id": "p23404",
-   "plataforma": "mercadolivre",
-   "produto": "Kit Samsung Galaxy A17 Sm-a175f 256gb 8gb Ram Dual Sim Desbloqueado Galaxy Buds Core - R$ 1.398",
-   "loja": "",
-   "preco": 1398.0,
-   "precoDe": 1765.0,
-   "precoComCupom": 1298.0,
-   "desconto": 21,
-   "cupom": "MELIWE",
-   "cupomTexto": "",
-   "url": "https://meli.la/2zTVP4c",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-27 18:57:15"
   }
  ]
 }
