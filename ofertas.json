@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-27 22:35:41",
+ "atualizado": "2026-12-27 23:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15354",
+   "plataforma": "mercadolivre",
+   "produto": "Fone Bluetooth Samsung Galaxy Buds Core Preto - R$ 207,09",
+   "loja": "",
+   "preco": 207.09,
+   "precoDe": 390.0,
+   "precoComCupom": null,
+   "desconto": 47,
+   "cupom": "OFFHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1u9Vz1k",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_862678-MLA121771434751_112026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-27 22:59:20"
+  },
+  {
+   "id": "p22015",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode - R$ 174,01",
+   "loja": "",
+   "preco": 174.01,
+   "precoDe": 208.67,
+   "precoComCupom": null,
+   "desconto": 17,
+   "cupom": "MELIF8",
+   "cupomTexto": "",
+   "url": "https://meli.la/29nYGiV",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_692594-MLA115302567291_072026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-27 22:45:49"
+  },
   {
    "id": "p20748",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-27 13:21:12"
-  },
-  {
-   "id": "p24207",
-   "plataforma": "mercadolivre",
-   "produto": "Placa De Vídeo Soyo Radeon Rx580 8gb 256bit Gddr5 Hdmi Gamer - R$ 992",
-   "loja": "",
-   "preco": 992.0,
-   "precoDe": 1699.0,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1j3xggh",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_829393-MLA122404314308_122026-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-27 13:15:18"
-  },
-  {
-   "id": "p20366",
-   "plataforma": "shopee",
-   "produto": "MEMÓRIA RAM HYPERX DDR4 8G 3200MHz HYPERX KINGSTON HX432C16FB3/8 DESKTOP",
-   "loja": "KEYNES IMPORT",
-   "preco": 399.0,
-   "precoDe": null,
-   "precoComCupom": 365.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/AKdCksNoWU",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3makbdfc",
-   "emoji": "💾",
-   "visto": "2026-12-27 13:01:54"
   }
  ]
 }
