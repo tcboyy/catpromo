@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-29 01:35:41",
+ "atualizado": "2026-12-29 07:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15398",
+   "plataforma": "mercadolivre",
+   "produto": "Basike Fone De Ouvido Sem Fio Bluetooth 5.3 Com Microfone - R$ 66,79",
+   "loja": "",
+   "preco": 66.79,
+   "precoDe": 99.7,
+   "precoComCupom": null,
+   "desconto": 33,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/16N9HoE",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-29 07:16:11"
+  },
   {
    "id": "p24129",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_658115-MLA118603152228_102026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-28 16:40:22"
-  },
-  {
-   "id": "p21412",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Sem Fio Logitech G Series Lightspeed G305 Preto - R$ 205,11",
-   "loja": "",
-   "preco": 205.11,
-   "precoDe": 334.37,
-   "precoComCupom": null,
-   "desconto": 39,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1KMSdUK",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939616-MLU69348111837_052023-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-28 16:35:51"
   }
  ]
 }
