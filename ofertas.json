@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-28 21:35:43",
+ "atualizado": "2026-12-28 22:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23741",
+   "plataforma": "mercadolivre",
+   "produto": "Memória Ram Gamer 8gb Ddr4 3200mhz Memtech Udimm Para Pc - R$ 479,19",
+   "loja": "",
+   "preco": 479.19,
+   "precoDe": 548.9,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/324vuPb",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-28 21:45:13"
+  },
   {
    "id": "p6644",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_609882-MLA115340112212_082026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-28 13:36:18"
-  },
-  {
-   "id": "p19612",
-   "plataforma": "mercadolivre",
-   "produto": "Creatina Monohidratada 1kg 100% Pura - Dark Lab - R$ 78,90",
-   "loja": "",
-   "preco": 78.9,
-   "precoDe": 159.9,
-   "precoComCupom": 63.0,
-   "desconto": 51,
-   "cupom": "MELISUPERCLUB",
-   "cupomTexto": "",
-   "url": "https://meli.la/2cmVvuj",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-28 13:26:05"
   }
  ]
 }
