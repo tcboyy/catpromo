@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-29 07:36:42",
+ "atualizado": "2026-12-29 08:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15308",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 529,99",
+   "loja": "",
+   "preco": 529.99,
+   "precoDe": 906.53,
+   "precoComCupom": 500.0,
+   "desconto": 42,
+   "cupom": "MELI5L",
+   "cupomTexto": "",
+   "url": "https://meli.la/2u5Kb2m",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-29 08:26:08"
+  },
   {
    "id": "p15398",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-28 16:40:31"
-  },
-  {
-   "id": "p24248",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Presidente Ergonômica Sweet Studio Preta 507 com Apoio Lombar e Encosto Mesh Premium - R$ 278,73",
-   "loja": "",
-   "preco": 278.73,
-   "precoDe": 782.0,
-   "precoComCupom": null,
-   "desconto": 64,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/11Q5Txh",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_658115-MLA118603152228_102026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-28 16:40:22"
   }
  ]
 }
