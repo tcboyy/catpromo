@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-28 22:36:41",
+ "atualizado": "2026-12-28 23:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19345",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de Escritório Presidente Columbus Cinza NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 379",
+   "loja": "",
+   "preco": 379.0,
+   "precoDe": 589.98,
+   "precoComCupom": null,
+   "desconto": 36,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/326r78p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-28 23:03:55"
+  },
+  {
+   "id": "p15317",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Para Pc Gamer Industrial 150cm Com Estrutura Em Aço Preto - R$ 244,99",
+   "loja": "",
+   "preco": 244.99,
+   "precoDe": 299.99,
+   "precoComCupom": null,
+   "desconto": 18,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/16xpyYq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981733-MLB111909240059_052026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-28 22:45:59"
+  },
   {
    "id": "p24263",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_981755-MLB101180850130_122025-P.webp",
    "emoji": "📦",
    "visto": "2026-12-28 14:23:57"
-  },
-  {
-   "id": "p19266",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer Attack Shark X11 Branco 22000 Dpi Usb Bluetooth Branco - R$ 219",
-   "loja": "",
-   "preco": 219.0,
-   "precoDe": 329.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "MELIUM",
-   "cupomTexto": "",
-   "url": "https://meli.la/1DK5iet",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-28 14:17:57"
-  },
-  {
-   "id": "p23170",
-   "plataforma": "aliexpress",
-   "produto": "Controle de Jogos Móvel GameSir X5 Lite para Android e iPhone 16/15, Joystick com Efeito Hall, Gamepad Portátil",
-   "loja": "Stone's Store",
-   "preco": 103.09,
-   "precoDe": 214.77,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "TDP1",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c3qWdHpe",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Scb185a263fab478ca3473f03b79a787ew.png",
-   "emoji": "📱",
-   "visto": "2026-12-28 14:17:52"
   }
  ]
 }
