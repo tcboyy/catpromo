@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-29 21:36:42",
+ "atualizado": "2026-12-29 22:05:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21624",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Aoc 27 Fhd 120hz Adaptive-sync Ips Hdmi Vga Preto - R$ 619",
+   "loja": "",
+   "preco": 619.0,
+   "precoDe": 1099.0,
+   "precoComCupom": null,
+   "desconto": 44,
+   "cupom": "CASAINTELIGENTE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1gN8oQo",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_657437-MLB91329801123_082025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-29 22:00:23"
+  },
+  {
+   "id": "p24289",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCI",
+   "loja": "",
+   "preco": 583.65,
+   "precoDe": 1220.0,
+   "precoComCupom": null,
+   "desconto": 52,
+   "cupom": "MELI3E",
+   "cupomTexto": "",
+   "url": "https://meli.la/1SXEFQz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-29 21:46:09"
+  },
   {
    "id": "p19875",
    "plataforma": "mercadolivre",
@@ -867,22 +899,6 @@
    "visto": "2026-12-29 15:49:34"
   },
   {
-   "id": "p6692",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCI",
-   "loja": "",
-   "preco": 583.65,
-   "precoDe": 1220.0,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "MELI3E",
-   "cupomTexto": "",
-   "url": "https://meli.la/1SXEFQz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-29 15:30:19"
-  },
-  {
    "id": "p23341",
    "plataforma": "mercadolivre",
    "produto": "Teclado Mecanico Mancer Shade Mk3, Rainbow, Branco - R$ 137,14",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_937136-MLA120871154033_112026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-29 13:23:20"
-  },
-  {
-   "id": "p6615",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer LG UltraGear 24”IPS Full HD 180Hz 1ms (GtG) NVIDIA G-SYNC AMD FreeSync HDR10 sRGB 99% HDMI DisplayPort, Preto- 24GS60F - R$ 76",
-   "loja": "",
-   "preco": 760.0,
-   "precoDe": 950.0,
-   "precoComCupom": null,
-   "desconto": 20,
-   "cupom": "AQUITEMPROMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/12eY4zB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-29 13:18:36"
   }
  ]
 }
