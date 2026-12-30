@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-29 23:05:41",
+ "atualizado": "2026-12-29 23:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20619",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asrock B450m-hdv R4.0 B450 Amd Am4 Matx Ddr4 Preto - R$ 398,97",
+   "loja": "",
+   "preco": 398.97,
+   "precoDe": 499.0,
+   "precoComCupom": null,
+   "desconto": 20,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/2qqAJYq",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_807217-MLA99527550222_122025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-29 23:24:21"
+  },
+  {
+   "id": "p16334",
+   "plataforma": "mercadolivre",
+   "produto": "Roteador Huawei AX2S WiFi 6 Mesh+ Banda Dupla AX1500 com Controle Parental e 4 Antenas Externas - R$ 169",
+   "loja": "",
+   "preco": 169.0,
+   "precoDe": 499.0,
+   "precoComCupom": null,
+   "desconto": 66,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2wGkife",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_761101-MLA114281663137_072026-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-29 23:12:23"
+  },
   {
    "id": "p21611",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_766832-MLB119993303706_112026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-29 14:10:21"
-  },
-  {
-   "id": "p20578",
-   "plataforma": "mercadolivre",
-   "produto": "Kit 4 Falantes 6 Polegadas Jbl 6trfx55 Triaxial 220w 4 Ohms Cor Preto - R$ 289,69",
-   "loja": "",
-   "preco": 289.69,
-   "precoDe": 334.9,
-   "precoComCupom": null,
-   "desconto": 13,
-   "cupom": "TUDODEBOM",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Tf2fbu",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_780135-MLA99450208864_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-29 14:10:17"
-  },
-  {
-   "id": "p22743",
-   "plataforma": "shopee",
-   "produto": "Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Preto - GK360",
-   "loja": "Kabum",
-   "preco": 222.21,
-   "precoDe": null,
-   "precoComCupom": 206.0,
-   "desconto": null,
-   "cupom": "4FFD3Z3MBR0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/1LiUYfFBpF",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-muc74aih4fey06",
-   "emoji": "📦",
-   "visto": "2026-12-29 14:05:28"
   }
  ]
 }
