@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-30 01:05:41",
+ "atualizado": "2026-12-30 01:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19381",
+   "plataforma": "mercadolivre",
+   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
+   "loja": "",
+   "preco": 703.9,
+   "precoDe": 999.0,
+   "precoComCupom": 550.0,
+   "desconto": 30,
+   "cupom": "MELI8W",
+   "cupomTexto": "",
+   "url": "https://meli.la/1sRDVdR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-30 01:26:47"
+  },
   {
    "id": "p24273",
    "plataforma": "mercadolivre",
@@ -977,22 +993,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mu2l7tdrbgna4a",
    "emoji": "🖥️",
    "visto": "2026-12-29 17:06:38"
-  },
-  {
-   "id": "p19381",
-   "plataforma": "mercadolivre",
-   "produto": "Placa Mãe Asus Tuf Gaming B550m-plus Ddr4 AMD Am4 mATX RGB - R$ 703,90",
-   "loja": "",
-   "preco": 703.9,
-   "precoDe": 999.0,
-   "precoComCupom": 550.0,
-   "desconto": 30,
-   "cupom": "MELI8W",
-   "cupomTexto": "",
-   "url": "https://meli.la/1sRDVdR",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-29 17:00:22"
   },
   {
    "id": "p19822",
