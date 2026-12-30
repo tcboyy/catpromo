@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-29 23:35:41",
+ "atualizado": "2026-12-30 00:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24076",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Gamer Mecânico Attack Shark X68 HE com Switches Magnéticos e RGB - R$ 295",
+   "loja": "",
+   "preco": 295.0,
+   "precoDe": 435.0,
+   "precoComCupom": null,
+   "desconto": 32,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2YxWjZ8",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_666202-MLA91890593419_092025-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-29 23:48:21"
+  },
+  {
+   "id": "p15773",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Havit Fuxi H3 Bluetooth 5.2 Gamer Sem Fio – Áudio Imersivo, Microfone e Baixa Latência - R$ 196,42",
+   "loja": "",
+   "preco": 196.42,
+   "precoDe": 339.99,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "HORABLACK",
+   "cupomTexto": "",
+   "url": "https://meli.la/28pJh17",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_970987-MLA99507080258_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-29 23:40:07"
+  },
   {
    "id": "p20619",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_688379-MLB118205018580_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-29 14:19:26"
-  },
-  {
-   "id": "p19806",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer 27\" Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisio",
-   "loja": "",
-   "preco": 629.11,
-   "precoDe": 1159.0,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "RNMELI",
-   "cupomTexto": "",
-   "url": "https://meli.la/18kNMPd",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774819-MLA118112177575_092026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-29 14:14:53"
-  },
-  {
-   "id": "p24068",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Gamer Wells Preta Healer - R$ 386,11",
-   "loja": "",
-   "preco": 386.11,
-   "precoDe": 888.07,
-   "precoComCupom": null,
-   "desconto": 57,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2aiX5ST",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_766832-MLB119993303706_112026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-29 14:10:21"
   }
  ]
 }
