@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-29 21:06:42",
+ "atualizado": "2026-12-29 21:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19875",
+   "plataforma": "mercadolivre",
+   "produto": "Growth Supplements Creatina Monohidratada 100% Pura Pó 250g - R$ 37,90",
+   "loja": "",
+   "preco": 37.9,
+   "precoDe": 64.9,
+   "precoComCupom": null,
+   "desconto": 42,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1A5dB6K",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662415-MLA97812910758_112025-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-29 21:24:21"
+  },
+  {
+   "id": "p6611",
+   "plataforma": "mercadolivre",
+   "produto": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe 6000 MB/s - R$ 1.225",
+   "loja": "",
+   "preco": 1225.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELI3E",
+   "cupomTexto": "",
+   "url": "https://meli.la/2e3v5bC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-29 21:12:05"
+  },
   {
    "id": "p20185",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-P.webp",
    "emoji": "🖥️",
    "visto": "2026-12-29 13:18:36"
-  },
-  {
-   "id": "p20180",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça - R$ 529,99",
-   "loja": "",
-   "preco": 529.99,
-   "precoDe": 705.77,
-   "precoComCupom": null,
-   "desconto": 25,
-   "cupom": "LARDECORADO",
-   "cupomTexto": "",
-   "url": "https://meli.la/13gM4u4",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-29 13:13:14"
-  },
-  {
-   "id": "p24275",
-   "plataforma": "mercadolivre",
-   "produto": "Mini Compressor de Ar Digital B&G Portátil para Carro, Moto e Bicicleta com Power Bank - R$ 167,99",
-   "loja": "",
-   "preco": 167.99,
-   "precoDe": 259.99,
-   "precoComCupom": 150.0,
-   "desconto": 35,
-   "cupom": "MEGADESCONTO",
-   "cupomTexto": "",
-   "url": "https://meli.la/2L75bfw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_632733-MLA116076712096_092026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-29 12:56:39"
   }
  ]
 }
