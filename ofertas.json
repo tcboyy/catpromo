@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-30 00:35:41",
+ "atualizado": "2026-12-30 01:05:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24273",
+   "plataforma": "mercadolivre",
+   "produto": "Microfone Mads Com Fio Preto Warrior - Ph690 - R$ 29,95",
+   "loja": "",
+   "preco": 29.95,
+   "precoDe": 97.04,
+   "precoComCupom": null,
+   "desconto": 69,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Rc4yxx",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_678589-MLA83560940081_042025-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-30 00:51:33"
+  },
   {
    "id": "p15291",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mwu0yb8gsyyvfb",
    "emoji": "🖥️",
    "visto": "2026-12-29 14:37:39"
-  },
-  {
-   "id": "p24105",
-   "plataforma": "shopee",
-   "produto": "Kit 3 Ventoinha Cooler Fan ARGB Estilo Ring Anel 120mm Gabinete PC Gamer 5V 3 Pinos Aura Sync 1300 RPM Silencioso",
-   "loja": "BuddyShopping",
-   "preco": 69.89,
-   "precoDe": 279.56,
-   "precoComCupom": 64.0,
-   "desconto": 75,
-   "cupom": "4FFD3Z3MBR0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/3g6PMpqFru",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mnem5dqk581sbd",
-   "emoji": "📦",
-   "visto": "2026-12-29 14:32:53"
   }
  ]
 }
