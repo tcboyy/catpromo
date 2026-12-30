@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-30 01:35:41",
+ "atualizado": "2026-12-30 07:35:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24293",
+   "plataforma": "shopee",
+   "produto": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
+   "loja": "Magalu",
+   "preco": 4599.0,
+   "precoDe": null,
+   "precoComCupom": 4226.0,
+   "desconto": null,
+   "cupom": "4FFD3Z3MBR0",
+   "cupomTexto": "",
+   "url": "https://s.shopee.com.br/4B2eCKAB9j",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mu2kyq1gpkhwfe",
+   "emoji": "🎮",
+   "visto": "2026-12-30 07:32:12"
+  },
   {
    "id": "p19381",
    "plataforma": "mercadolivre",
@@ -49,22 +65,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-30 00:31:20"
-  },
-  {
-   "id": "p21681",
-   "plataforma": "shopee",
-   "produto": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
-   "loja": "Magalu",
-   "preco": 4599.0,
-   "precoDe": null,
-   "precoComCupom": 4226.0,
-   "desconto": null,
-   "cupom": "4FFD3Z3MBR0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/4B2eCKAB9j",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mu2kyq1gpkhwfe",
-   "emoji": "🎮",
-   "visto": "2026-12-30 00:24:42"
   },
   {
    "id": "p24292",
