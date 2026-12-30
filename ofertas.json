@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-30 14:05:41",
+ "atualizado": "2026-12-30 14:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15301",
+   "plataforma": "mercadolivre",
+   "produto": "SSD SanDisk SN3000 500GB WDS500G4G0E - Western Digital - R$ 629,87",
+   "loja": "",
+   "preco": 629.87,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELIMAISTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Xgmn7Q",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-30 14:24:54"
+  },
+  {
+   "id": "p21933",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira Gamer Lancer Preta E Branca Healer - R$ 423,79",
+   "loja": "",
+   "preco": 423.79,
+   "precoDe": 899.9,
+   "precoComCupom": 389.0,
+   "desconto": 53,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/2ZMn4K5",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_652717-MLB115897776883_082026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-30 14:11:18"
+  },
   {
    "id": "p24307",
    "plataforma": "mercadolivre",
@@ -1155,22 +1187,6 @@
    "visto": "2026-12-29 22:37:12"
   },
   {
-   "id": "p15301",
-   "plataforma": "mercadolivre",
-   "produto": "SSD SanDisk SN3000 500GB WDS500G4G0E - Western Digital - R$ 629,87",
-   "loja": "",
-   "preco": 629.87,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "MELIMAISTECH",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Xgmn7Q",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-29 22:24:21"
-  },
-  {
    "id": "p24291",
    "plataforma": "mercadolivre",
    "produto": "Mesa Para Pc Gamer Industrial 150cm Com Estrutura Em Aço - R$ 244,99",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_836376-MLA99418800236_112025-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-29 21:04:54"
-  },
-  {
-   "id": "p20473",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Usb Preto Com 7 Botoes - Havit Ms966se - R$ 124,69",
-   "loja": "",
-   "preco": 124.69,
-   "precoDe": 169.0,
-   "precoComCupom": null,
-   "desconto": 26,
-   "cupom": "COMPRANOML",
-   "cupomTexto": "",
-   "url": "https://meli.la/11SEiXn",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_977867-MLA95162581028_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-29 21:01:28"
   }
  ]
 }
