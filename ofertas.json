@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-30 08:05:42",
+ "atualizado": "2026-12-30 08:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15688",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc - R$ 229",
+   "loja": "",
+   "preco": 229.0,
+   "precoDe": 299.99,
+   "precoComCupom": null,
+   "desconto": 24,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nGFgbN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-30 08:27:57"
+  },
+  {
+   "id": "p6643",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível - R$ 145,99",
+   "loja": "",
+   "preco": 145.99,
+   "precoDe": 209.0,
+   "precoComCupom": null,
+   "desconto": 30,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1V3jrUp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-30 08:07:50"
+  },
   {
    "id": "p6415",
    "plataforma": "mercadolivre",
@@ -803,22 +835,6 @@
    "visto": "2026-12-29 19:00:19"
   },
   {
-   "id": "p15688",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc - R$ 229",
-   "loja": "",
-   "preco": 229.0,
-   "precoDe": 299.99,
-   "precoComCupom": null,
-   "desconto": 24,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nGFgbN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-29 18:36:18"
-  },
-  {
    "id": "p19479",
    "plataforma": "mercadolivre",
    "produto": "SSD M.2 2280 2TB Sandisk Plus NVMe Pcie Gen3 SDSSDA3N-2T00-G26 Velocidade até 3200MB/s - R$ 1.899",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_639844-MLA108660253190_032026-P.webp",
    "emoji": "🎧",
    "visto": "2026-12-29 14:46:49"
-  },
-  {
-   "id": "p21141",
-   "plataforma": "shopee",
-   "produto": "Dissipador SSD M.2 2280 NVMe Delta-CN510 ARGB 5V 3 Pinos Aura Sync",
-   "loja": "Belin Life",
-   "preco": 40.99,
-   "precoDe": 132.23,
-   "precoComCupom": 35.0,
-   "desconto": 69,
-   "cupom": "4FFD3Z3MBR0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/907vjHOf48",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mou0986n2qyt11",
-   "emoji": "💾",
-   "visto": "2026-12-29 14:42:15"
   }
  ]
 }
