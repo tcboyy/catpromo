@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-31 20:05:42",
+ "atualizado": "2026-12-31 20:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24337",
+   "plataforma": "mercadolivre",
+   "produto": "Kysona Jupiter Ultra Mouse Gamer Sensor Paw3950 Taxa 8000hz - R$ 411,39",
+   "loja": "",
+   "preco": 411.39,
+   "precoDe": 499.0,
+   "precoComCupom": null,
+   "desconto": 18,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1Ap2qJo",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_646446-MLB117924301540_102026-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-31 20:24:21"
+  },
+  {
+   "id": "p23149",
+   "plataforma": "mercadolivre",
+   "produto": "Memória RAM CryoStorm Core S3200 8GB DDR4 3200MHz CL19 Desktop Preto - R$ 487,99",
+   "loja": "",
+   "preco": 487.99,
+   "precoDe": 788.46,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://meli.la/16yYvyE",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685563-MLA120883122904_112026-P.webp",
+   "emoji": "💾",
+   "visto": "2026-12-31 20:13:19"
+  },
   {
    "id": "p6611",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-31 10:21:04"
-  },
-  {
-   "id": "p22429",
-   "plataforma": "mercadolivre",
-   "produto": "iPhone 17 Pro 1TB - Laranja-cósmico - Distribuidor Autorizado - R$ 9.699",
-   "loja": "",
-   "preco": 9699.0,
-   "precoDe": 14499.0,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "CONECTAML",
-   "cupomTexto": "",
-   "url": "https://meli.la/1cAtZgB",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_645436-MLA94698803490_102025-P.webp",
-   "emoji": "📱",
-   "visto": "2026-12-31 10:16:22"
-  },
-  {
-   "id": "p19212",
-   "plataforma": "mercadolivre",
-   "produto": "Controle Gamesir T4 Nova Lite Sem Fio Para Pc Switch Android Ios Steam Hall Effect Cor Space Purple - R$ 173,20",
-   "loja": "",
-   "preco": 173.2,
-   "precoDe": 299.0,
-   "precoComCupom": null,
-   "desconto": 42,
-   "cupom": "HOJEMESMO",
-   "cupomTexto": "",
-   "url": "https://meli.la/14edBkq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_628100-MLA99480320238_112025-P.webp",
-   "emoji": "🎮",
-   "visto": "2026-12-31 10:12:24"
   }
  ]
 }
