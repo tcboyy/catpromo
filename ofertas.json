@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-31 19:05:42",
+ "atualizado": "2026-12-31 19:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p22455",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Gigabyte 24.5 GS25F14 SS IPS 144Hz 1ms Full HD HDMI Display Port FreeSync HDR - R$ 587",
+   "loja": "",
+   "preco": 587.0,
+   "precoDe": 1121.0,
+   "precoComCupom": null,
+   "desconto": 48,
+   "cupom": "MELI5L",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Wq9MDj",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_791341-MLA118780704983_102026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-31 19:24:25"
+  },
+  {
+   "id": "p20651",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd M.2 500gb Wd Green Sn350 2280 Nvme Pcie Gen 3.0 Wds500g2g0c Velocidade De Leitura 2400mb/s Para Pc E Notebook Cor Verde - R$ 617,40",
+   "loja": "",
+   "preco": 617.4,
+   "precoDe": 649.89,
+   "precoComCupom": null,
+   "desconto": 5,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/13v8FF1",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-31 19:11:20"
+  },
   {
    "id": "p19856",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_715921-MLA109035229828_032026-P.webp",
    "emoji": "📱",
    "visto": "2026-12-31 09:55:45"
-  },
-  {
-   "id": "p22015",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse sem fio Redragon King Ultra M999 preto com base de carregamento Tri-mode - R$ 175,31",
-   "loja": "",
-   "preco": 175.31,
-   "precoDe": 208.67,
-   "precoComCupom": null,
-   "desconto": 16,
-   "cupom": "MELIF8",
-   "cupomTexto": "",
-   "url": "https://meli.la/29nYGiV",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_692594-MLA115302567291_072026-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-31 09:50:54"
-  },
-  {
-   "id": "p20272",
-   "plataforma": "mercadolivre",
-   "produto": "Processador Amd Ryzen 5 5500, 6-cores, 12-threads, 3.6ghz - R$ 593,87",
-   "loja": "",
-   "preco": 593.87,
-   "precoDe": 1499.0,
-   "precoComCupom": null,
-   "desconto": 60,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Bky14E",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-31 09:47:26"
   }
  ]
 }
