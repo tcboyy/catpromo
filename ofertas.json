@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-30 23:05:41",
+ "atualizado": "2026-12-30 23:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6644",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG UltraGear™ 24G411A-B 24\",FHD, 144Hz, 1ms (MBR), NVIDIA G-SYNC, AMD FreeSync, HDR10 - R$ 649",
+   "loja": "",
+   "preco": 649.0,
+   "precoDe": 749.0,
+   "precoComCupom": 609.0,
+   "desconto": 13,
+   "cupom": "MELI5L",
+   "cupomTexto": "",
+   "url": "https://meli.la/172uBzF",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-30 23:24:19"
+  },
+  {
+   "id": "p24322",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer sem fio Logitech G309 LIGHTSPEED com Switches LIGHTFORCE, Sensor HERO 25K, 6 botões programáveis - Branco - R$ 329,71",
+   "loja": "",
+   "preco": 329.71,
+   "precoDe": 499.9,
+   "precoComCupom": null,
+   "desconto": 34,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1i9aQu9",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_707519-MLA99501049632_112025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2026-12-30 23:12:22"
+  },
   {
    "id": "p21018",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134201-820m6-muwxwa39gl4z0a",
    "emoji": "📦",
    "visto": "2026-12-30 12:30:37"
-  },
-  {
-   "id": "p24298",
-   "plataforma": "shopee",
-   "produto": "Suporte Porta Jogos Playstation PS5 PS4 PS3 Organizador Case Até 10 Jogos",
-   "loja": "3DFLAMEZ",
-   "preco": 27.66,
-   "precoDe": 43.9,
-   "precoComCupom": null,
-   "desconto": 37,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/qmFS7VTmx",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvvifup45ededa",
-   "emoji": "🎮",
-   "visto": "2026-12-30 12:30:35"
-  },
-  {
-   "id": "p24297",
-   "plataforma": "shopee",
-   "produto": "Apple iPhone 18 Pro de 256 GB — Preto",
-   "loja": "NegociuN",
-   "preco": 9624.9,
-   "precoDe": 14154.26,
-   "precoComCupom": null,
-   "desconto": 32,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/5VY50S6EKs",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mty85btrg6io83",
-   "emoji": "📱",
-   "visto": "2026-12-30 12:27:02"
   }
  ]
 }
