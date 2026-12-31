@@ -1,7 +1,87 @@
 {
- "atualizado": "2026-12-31 01:06:43",
+ "atualizado": "2026-12-31 01:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p21681",
+   "plataforma": "shopee",
+   "produto": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
+   "loja": "Magalu",
+   "preco": 4599.0,
+   "precoDe": null,
+   "precoComCupom": 4148.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/LpzcsiUeI",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mu2kyq1gpkhwfe",
+   "emoji": "🎮",
+   "visto": "2026-12-31 01:11:48"
+  },
+  {
+   "id": "p20360",
+   "plataforma": "shopee",
+   "produto": "Nintendo Switch 2 lcd 256gb novo",
+   "loja": "AmandaImports8",
+   "preco": 3999.0,
+   "precoDe": null,
+   "precoComCupom": 3596.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/2BHdqdqWcG",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m3-mw8vt5wxv6kgc0",
+   "emoji": "📦",
+   "visto": "2026-12-31 01:11:43"
+  },
+  {
+   "id": "p24324",
+   "plataforma": "shopee",
+   "produto": "Smartphone Xiaomi Redmi NOTE 17 256GB-128GB 4GB-6GB-8GB 7700mAh 2027 Lacrado + Nota Fiscal",
+   "loja": "TECH TUDO",
+   "preco": 1549.99,
+   "precoDe": null,
+   "precoComCupom": 1343.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/4VfYe2kZJx",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-msyr0ni76iv863",
+   "emoji": "📱",
+   "visto": "2026-12-31 01:11:37"
+  },
+  {
+   "id": "p24013",
+   "plataforma": "shopee",
+   "produto": "Monitor Philips Gamer Evnia 24 LED 24M2N3200NF/57 / IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
+   "loja": "TNTinfoLoja",
+   "preco": 616.9,
+   "precoDe": 771.12,
+   "precoComCupom": 539.0,
+   "desconto": 20,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/Lpzg6hF86",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-mu3zg5su6whzd5",
+   "emoji": "🖥️",
+   "visto": "2026-12-31 01:11:32"
+  },
+  {
+   "id": "p24325",
+   "plataforma": "shopee",
+   "produto": "Máquina de Lavar Electrolux Efficient 13kg Branca Compacta, Econômica e Pré-diluição (LET13)",
+   "loja": "Electrolux",
+   "preco": 1749.0,
+   "precoDe": 1803.09,
+   "precoComCupom": 1526.0,
+   "desconto": 3,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/5AvFS4kF97",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82586-mramwu05cm4se2",
+   "emoji": "📦",
+   "visto": "2026-12-31 01:07:40"
+  },
   {
    "id": "p20730",
    "plataforma": "shopee",
@@ -33,22 +113,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdvw-lypfdk9qhe6e38",
    "emoji": "🪑",
    "visto": "2026-12-31 01:00:08"
-  },
-  {
-   "id": "p24324",
-   "plataforma": "shopee",
-   "produto": "Smartphone Xiaomi Redmi NOTE 17 256GB-128GB 4GB-6GB-8GB 7700mAh 2027 Lacrado + Nota Fiscal",
-   "loja": "TECH TUDO",
-   "preco": 1549.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/4VfYe2kZJx",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-msyr0ni76iv863",
-   "emoji": "📱",
-   "visto": "2026-12-31 00:55:55"
   },
   {
    "id": "p21382",
@@ -97,22 +161,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
    "emoji": "🖥️",
    "visto": "2026-12-31 00:51:57"
-  },
-  {
-   "id": "p24013",
-   "plataforma": "shopee",
-   "produto": "Monitor Philips Gamer Evnia 24 LED 24M2N3200NF/57 / IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
-   "loja": "TNTinfoLoja",
-   "preco": 616.9,
-   "precoDe": 771.12,
-   "precoComCupom": 539.0,
-   "desconto": 20,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/Lpzg6hF86",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-mu3zg5su6whzd5",
-   "emoji": "🖥️",
-   "visto": "2026-12-31 00:51:51"
   },
   {
    "id": "p22184",
@@ -227,22 +275,6 @@
    "visto": "2026-12-31 00:43:43"
   },
   {
-   "id": "p20360",
-   "plataforma": "shopee",
-   "produto": "Nintendo Switch 2 lcd 256gb novo",
-   "loja": "AmandaImports8",
-   "preco": 3999.0,
-   "precoDe": null,
-   "precoComCupom": 3596.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/2BHdqdqWcG",
-   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m3-mw8vt5wxv6kgc0",
-   "emoji": "📦",
-   "visto": "2026-12-31 00:39:42"
-  },
-  {
    "id": "p24057",
    "plataforma": "shopee",
    "produto": "Placa de Vídeo ASUS NVIDIA GeForce RTX 5060 Ti Dual OC Edition, 8GB GDDR7 - 128Bits 90YV0MP2-M0NA00",
@@ -337,22 +369,6 @@
    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mp1myzowcef76f",
    "emoji": "🪑",
    "visto": "2026-12-31 00:09:07"
-  },
-  {
-   "id": "p21681",
-   "plataforma": "shopee",
-   "produto": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony",
-   "loja": "Magalu",
-   "preco": 4599.0,
-   "precoDe": null,
-   "precoComCupom": 4148.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/LpzcsiUeI",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mu2kyq1gpkhwfe",
-   "emoji": "🎮",
-   "visto": "2026-12-31 00:04:53"
   },
   {
    "id": "p20335",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_711194-MLA111943986483_052026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-30 15:42:01"
-  },
-  {
-   "id": "p19448",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto - R$ 72,12",
-   "loja": "",
-   "preco": 72.12,
-   "precoDe": 143.43,
-   "precoComCupom": null,
-   "desconto": 50,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1i9Nz7C",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-30 15:36:20"
   }
  ]
 }
