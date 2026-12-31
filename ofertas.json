@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-31 03:05:43",
+ "atualizado": "2026-12-31 08:36:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15479",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto - R$ 496,62",
+   "loja": "",
+   "preco": 496.62,
+   "precoDe": 899.0,
+   "precoComCupom": 446.0,
+   "desconto": 45,
+   "cupom": "VADSJYE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1WJT8En",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-31 08:34:46"
+  },
+  {
+   "id": "p22774",
+   "plataforma": "mercadolivre",
+   "produto": "Smartphone Motorola Moto G06 - 64GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI, Bateria de 5200 mAh e Tela 6.9\" - Laranja - R$ 698,40",
+   "loja": "",
+   "preco": 698.4,
+   "precoDe": 1599.0,
+   "precoComCupom": null,
+   "desconto": 56,
+   "cupom": "OFERTABF20",
+   "cupomTexto": "",
+   "url": "https://meli.la/2t4d5Xn",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_770686-MLA116321303142_092026-P.webp",
+   "emoji": "📱",
+   "visto": "2026-12-31 08:27:13"
+  },
   {
    "id": "p23981",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_731011-MLA99850412233_112025-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-30 16:01:20"
-  },
-  {
-   "id": "p15308",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira Escritório Ergonômica Genebra B500 NR-17 Luvinco Cor Preto Com Suporte Lombar Estofado Mesh - R$ 467,04",
-   "loja": "",
-   "preco": 467.04,
-   "precoDe": 906.53,
-   "precoComCupom": null,
-   "desconto": 48,
-   "cupom": "MELI5L",
-   "cupomTexto": "",
-   "url": "https://meli.la/2u5Kb2m",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-30 15:51:59"
-  },
-  {
-   "id": "p15317",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Para Pc Gamer Industrial 150cm Com Estrutura Em Aço - R$ 244,99",
-   "loja": "",
-   "preco": 244.99,
-   "precoDe": 299.99,
-   "precoComCupom": null,
-   "desconto": 18,
-   "cupom": "MELIGARANTEHOJE",
-   "cupomTexto": "",
-   "url": "https://meli.la/16xpyYq",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_981733-MLB111909240059_052026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-30 15:48:19"
   }
  ]
 }
