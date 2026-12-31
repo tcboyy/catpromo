@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-31 12:06:44",
+ "atualizado": "2026-12-31 12:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19345",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de Escritório Presidente Columbus Cinza NR17 120kg Ergonômica Giratória com Tela Mesh HomeNow - R$ 339",
+   "loja": "",
+   "preco": 339.0,
+   "precoDe": 594.0,
+   "precoComCupom": null,
+   "desconto": 43,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/326r78p",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-31 12:32:56"
+  },
+  {
+   "id": "p15688",
+   "plataforma": "mercadolivre",
+   "produto": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc - R$ 229",
+   "loja": "",
+   "preco": 229.0,
+   "precoDe": 299.99,
+   "precoComCupom": null,
+   "desconto": 24,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/1nGFgbN",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-31 12:24:21"
+  },
+  {
+   "id": "p6643",
+   "plataforma": "mercadolivre",
+   "produto": "Headset Gamer Redragon Zeus Lite Preto Drivers 53mm com Microfone Removível - R$ 129,73",
+   "loja": "",
+   "preco": 129.73,
+   "precoDe": 209.0,
+   "precoComCupom": null,
+   "desconto": 38,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1V3jrUp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_743438-MLA105468591979_012026-P.webp",
+   "emoji": "🎧",
+   "visto": "2026-12-31 12:15:00"
+  },
   {
    "id": "p6611",
    "plataforma": "mercadolivre",
@@ -129,22 +177,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_741089-MLA99926481507_112025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-31 11:22:33"
-  },
-  {
-   "id": "p15688",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc - R$ 229",
-   "loja": "",
-   "preco": 229.0,
-   "precoDe": 299.99,
-   "precoComCupom": null,
-   "desconto": 24,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/1nGFgbN",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-31 11:18:56"
   },
   {
    "id": "p23028",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_771166-MLB119659685824_112026-P.webp",
    "emoji": "💾",
    "visto": "2026-12-30 21:11:32"
-  },
-  {
-   "id": "p24089",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Pad Gamer Apex Control Profissional 49x42 Void - R$ 67,80",
-   "loja": "",
-   "preco": 67.8,
-   "precoDe": 99.9,
-   "precoComCupom": null,
-   "desconto": 32,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1iXLpBz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_876819-MLA122979379799_122026-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-30 21:00:18"
-  },
-  {
-   "id": "p19785",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd 1tb Western Digital Green Sn350 Nvme, Gen3, M.2 2280 Azul - R$ 1.044",
-   "loja": "",
-   "preco": 1044.0,
-   "precoDe": 1099.0,
-   "precoComCupom": null,
-   "desconto": 5,
-   "cupom": "CORREAQUI",
-   "cupomTexto": "",
-   "url": "https://meli.la/1rpqUZP",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-30 20:52:01"
   }
  ]
 }
