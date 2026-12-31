@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-31 01:36:42",
+ "atualizado": "2026-12-31 03:05:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23981",
+   "plataforma": "mercadolivre",
+   "produto": "Placa-mãe Asus Tuf Gaming A620am-plus Wifi Am5 Ddr5 M-atx - R$ 579",
+   "loja": "",
+   "preco": 579.0,
+   "precoDe": 1285.0,
+   "precoComCupom": null,
+   "desconto": 55,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2nMi3E2",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_754966-MLA110577830586_052026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-31 02:39:11"
+  },
   {
    "id": "p21681",
    "plataforma": "shopee",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_981733-MLB111909240059_052026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-30 15:48:19"
-  },
-  {
-   "id": "p24309",
-   "plataforma": "mercadolivre",
-   "produto": "Water Cooler Machenike Lc360w 360mm Branco - R$ 124,56",
-   "loja": "",
-   "preco": 124.56,
-   "precoDe": 359.0,
-   "precoComCupom": null,
-   "desconto": 65,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/18dTQBs",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_711194-MLA111943986483_052026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-30 15:42:01"
   }
  ]
 }
