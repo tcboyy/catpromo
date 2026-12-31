@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-31 15:06:42",
+ "atualizado": "2026-12-31 15:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15506",
+   "plataforma": "mercadolivre",
+   "produto": "Akko Tac75 He Teclado Magnético Rapid Trigger 75% Rgb Preto - R$ 329,73",
+   "loja": "",
+   "preco": 329.73,
+   "precoDe": 379.0,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/1yJRuXx",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_779595-MLA116996889213_082026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-31 15:24:44"
+  },
+  {
+   "id": "p24305",
+   "plataforma": "mercadolivre",
+   "produto": "SSD 480GB SATA III 2.5 Interno para Notebook PC Westgatte - R$ 349",
+   "loja": "",
+   "preco": 349.0,
+   "precoDe": 422.0,
+   "precoComCupom": null,
+   "desconto": 17,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1ds1Anw",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956651-MLB120452662482_112026-P.webp",
+   "emoji": "💻",
+   "visto": "2026-12-31 15:11:18"
+  },
   {
    "id": "p24189",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_961037-MLA110648330254_052026-P.webp",
    "emoji": "🎮",
    "visto": "2026-12-30 23:35:59"
-  },
-  {
-   "id": "p24322",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer sem fio Logitech G309 LIGHTSPEED com Switches LIGHTFORCE, Sensor HERO 25K, 6 botões programáveis - Branco - R$ 329,71",
-   "loja": "",
-   "preco": 329.71,
-   "precoDe": 499.9,
-   "precoComCupom": null,
-   "desconto": 34,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1i9aQu9",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_707519-MLA99501049632_112025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-30 23:12:22"
-  },
-  {
-   "id": "p21018",
-   "plataforma": "mercadolivre",
-   "produto": "Mesa Escritório Industrial Reforçado Ferro Homeoffice 150x60 - R$ 218,41",
-   "loja": "",
-   "preco": 218.41,
-   "precoDe": 346.4,
-   "precoComCupom": null,
-   "desconto": 37,
-   "cupom": "OFERTAML",
-   "cupomTexto": "",
-   "url": "https://meli.la/1et4cVL",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_762999-MLB110276049903_042026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-30 22:59:20"
   }
  ]
 }
