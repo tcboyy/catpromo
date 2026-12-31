@@ -1,7 +1,55 @@
 {
- "atualizado": "2026-12-31 14:06:41",
+ "atualizado": "2026-12-31 14:36:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6692",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCI",
+   "loja": "",
+   "preco": 583.65,
+   "precoDe": 1220.0,
+   "precoComCupom": null,
+   "desconto": 52,
+   "cupom": "MELI3E",
+   "cupomTexto": "",
+   "url": "https://meli.la/1SXEFQz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-31 14:24:53"
+  },
+  {
+   "id": "p24237",
+   "plataforma": "mercadolivre",
+   "produto": "Tênis Vans Ultrarange Vr3 Neo True White Unissex - R$ 108,99",
+   "loja": "",
+   "preco": 108.99,
+   "precoDe": 431.0,
+   "precoComCupom": null,
+   "desconto": 75,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2nyCv7a",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712152-MLB113397433771_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2026-12-31 14:13:55"
+  },
+  {
+   "id": "p15240",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v - R$ 539,10",
+   "loja": "",
+   "preco": 539.1,
+   "precoDe": 999.98,
+   "precoComCupom": null,
+   "desconto": 46,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ZWDB42",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774386-MLA109634002575_032026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2026-12-31 14:10:03"
+  },
   {
    "id": "p6644",
    "plataforma": "mercadolivre",
@@ -385,22 +433,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_652950-MLA99480452550_112025-P.webp",
    "emoji": "⌨️",
    "visto": "2026-12-31 11:03:35"
-  },
-  {
-   "id": "p6692",
-   "plataforma": "mercadolivre",
-   "produto": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCI",
-   "loja": "",
-   "preco": 583.65,
-   "precoDe": 1220.0,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "MELI3E",
-   "cupomTexto": "",
-   "url": "https://meli.la/1SXEFQz",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
-   "emoji": "📦",
-   "visto": "2026-12-31 10:48:20"
   },
   {
    "id": "p15722",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_700512-MLB119356118709_102026-P.webp",
    "emoji": "🪑",
    "visto": "2026-12-30 22:24:18"
-  },
-  {
-   "id": "p19551",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Samsung Odyssey G5 34 Uwqhd - R$ 1.655",
-   "loja": "",
-   "preco": 1655.0,
-   "precoDe": 1799.0,
-   "precoComCupom": null,
-   "desconto": 8,
-   "cupom": "SUPEROFF",
-   "cupomTexto": "",
-   "url": "https://meli.la/1F77Ckv",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_902685-MLB94087280447_102025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-30 22:11:59"
-  },
-  {
-   "id": "p23980",
-   "plataforma": "shopee",
-   "produto": "[Ship from Brazi] Memória Kingston DDR4 HYPERX16GB DDR4 3200MHZ (1x16GB) KINGSTON FURY DESKTOP",
-   "loja": "QSK-Memory",
-   "preco": 791.39,
-   "precoDe": 899.31,
-   "precoComCupom": 701.0,
-   "desconto": 12,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/115gI4jXvN",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mqpyfmxmyz2b69",
-   "emoji": "💾",
-   "visto": "2026-12-30 22:07:56"
   }
  ]
 }
