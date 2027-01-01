@@ -1,7 +1,71 @@
 {
- "atualizado": "2027-01-01 08:36:42",
+ "atualizado": "2027-01-01 09:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20714",
+   "plataforma": "mercadolivre",
+   "produto": "Mouse Gamer Attack Shark R1 18000 Dpi Sem Fio Usb Bluetooth Branco - R$ 134,99",
+   "loja": "",
+   "preco": 134.99,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "HOJENOMELI10",
+   "cupomTexto": "",
+   "url": "https://meli.la/11f89qC",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_881989-MLA98962709113_112025-P.webp",
+   "emoji": "🖱️",
+   "visto": "2027-01-01 09:01:16"
+  },
+  {
+   "id": "p23901",
+   "plataforma": "shopee",
+   "produto": "Monitor LG Full HD IPS 27\" 144Hz 1ms 27U411B-B",
+   "loja": "NegociuN",
+   "preco": 756.9,
+   "precoDe": 1129.7,
+   "precoComCupom": 604.0,
+   "desconto": 33,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/7AgLwr1WKF",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mus53knb64n785",
+   "emoji": "🖥️",
+   "visto": "2027-01-01 08:56:44"
+  },
+  {
+   "id": "p22188",
+   "plataforma": "shopee",
+   "produto": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore, Bluetooth, Cancelamento de Ruído, PC - ZWE1L",
+   "loja": "Kabum",
+   "preco": 836.07,
+   "precoDe": null,
+   "precoComCupom": 677.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/60UOCJql5n",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-muazuuf0qr5s8f",
+   "emoji": "🎧",
+   "visto": "2027-01-01 08:47:35"
+  },
+  {
+   "id": "p24372",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
+   "loja": "Magalu",
+   "preco": 759.05,
+   "precoDe": null,
+   "precoComCupom": 606.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/2BHfOyFb1I",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825az-mvgb1ri5iuiyaa",
+   "emoji": "🖥️",
+   "visto": "2027-01-01 08:37:41"
+  },
   {
    "id": "p24371",
    "plataforma": "shopee",
@@ -419,22 +483,6 @@
    "visto": "2027-01-01 03:34:11"
   },
   {
-   "id": "p22188",
-   "plataforma": "shopee",
-   "produto": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore, Bluetooth, Cancelamento de Ruído, PC - ZWE1L",
-   "loja": "Kabum",
-   "preco": 836.07,
-   "precoDe": null,
-   "precoComCupom": 677.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/60UOCJql5n",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-muazuuf0qr5s8f",
-   "emoji": "🎧",
-   "visto": "2027-01-01 03:30:41"
-  },
-  {
    "id": "p21339",
    "plataforma": "shopee",
    "produto": "Fonte Gamer Rise Mode Elektra, 650W, Bronze, Full Modular, PFC Ativo, Branco - RM-PSU-ELKM-650-W",
@@ -657,22 +705,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d2-mh7w5g5c49aifd",
    "emoji": "⌨️",
    "visto": "2027-01-01 02:45:44"
-  },
-  {
-   "id": "p21890",
-   "plataforma": "shopee",
-   "produto": "Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
-   "loja": "Magalu",
-   "preco": 759.05,
-   "precoDe": null,
-   "precoComCupom": 606.0,
-   "desconto": null,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://s.shopee.com.br/2BHfOyFb1I",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825az-mvgb1ri5iuiyaa",
-   "emoji": "🖥️",
-   "visto": "2027-01-01 02:45:40"
   },
   {
    "id": "p24355",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b0-mt5nmmypaqyt52",
    "emoji": "🎮",
    "visto": "2027-01-01 00:58:20"
-  },
-  {
-   "id": "p23894",
-   "plataforma": "shopee",
-   "produto": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 9000 Btus Frio As-09tw2rurck00 Inverter 220v",
-   "loja": "Engage Eletro",
-   "preco": 1619.57,
-   "precoDe": 3239.14,
-   "precoComCupom": 1407.0,
-   "desconto": 50,
-   "cupom": "B3MV1ND02027",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/8KsInrrJzg",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mtqxqzkqa1hk31",
-   "emoji": "📦",
-   "visto": "2027-01-01 00:54:18"
-  },
-  {
-   "id": "p20305",
-   "plataforma": "shopee",
-   "produto": "Placa de Vídeo PELADN RTX 5060, 8GB, GDDR7, 128-bit, RTX 5060 8GD7 ARMOUR",
-   "loja": "SETUP NINJA",
-   "preco": 3899.0,
-   "precoDe": 4873.75,
-   "precoComCupom": 3393.0,
-   "desconto": 20,
-   "cupom": "B3MV1ND02027",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/1qep3eDzsd",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mwnmra0qd1qb4e",
-   "emoji": "🎮",
-   "visto": "2027-01-01 00:50:18"
   }
  ]
 }
