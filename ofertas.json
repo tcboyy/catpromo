@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-31 23:35:42",
+ "atualizado": "2027-01-01 00:06:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23231",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer Samsung 27'' FHD 120Hz 5ms HDMI - LS27F320GALM",
+   "loja": "Inpower",
+   "preco": 729.9,
+   "precoDe": 999.86,
+   "precoComCupom": 579.0,
+   "desconto": 27,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/9KkpwMwCQr",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ae-mtpchbktnxu251",
+   "emoji": "🖥️",
+   "visto": "2027-01-01 00:05:43"
+  },
+  {
+   "id": "p21890",
+   "plataforma": "shopee",
+   "produto": "Monitor Gamer LG 25G523B-B.AWZM 25\" Full HD Preto UltraGear Bivolt",
+   "loja": "Magalu",
+   "preco": 759.05,
+   "precoDe": null,
+   "precoComCupom": 606.0,
+   "desconto": null,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/2BHfOyFb1I",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825az-mvgb1ri5iuiyaa",
+   "emoji": "🖥️",
+   "visto": "2027-01-01 00:02:25"
+  },
   {
    "id": "p24274",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-31 12:24:21"
-  },
-  {
-   "id": "p24268",
-   "plataforma": "mercadolivre",
-   "produto": "Ssd M.2 Nvme 1tb 2280 Nv3 Kingston - R$ 1.139",
-   "loja": "",
-   "preco": 1139.0,
-   "precoDe": 1199.0,
-   "precoComCupom": null,
-   "desconto": 5,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1hyvWkw",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_691724-MLB82137203105_012025-P.webp",
-   "emoji": "💾",
-   "visto": "2026-12-31 12:00:23"
-  },
-  {
-   "id": "p15244",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F Preto - R$ 697,74",
-   "loja": "",
-   "preco": 697.74,
-   "precoDe": 749.0,
-   "precoComCupom": null,
-   "desconto": 7,
-   "cupom": "VEMPROMP",
-   "cupomTexto": "",
-   "url": "https://meli.la/1Ewb4me",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_748152-MLA96322082514_102025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2026-12-31 11:56:58"
   }
  ]
 }
