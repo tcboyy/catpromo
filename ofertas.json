@@ -1,7 +1,23 @@
 {
- "atualizado": "2027-01-01 19:05:42",
+ "atualizado": "2027-01-01 19:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19461",
+   "plataforma": "mercadolivre",
+   "produto": "Ssd Kingston Nv3 500gb M.2 2280 Nvme Pcie 4.0 5000mb/s - R$ 689",
+   "loja": "",
+   "preco": 689.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/2rpxZ7E",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_619509-MLA118552449350_102026-P.webp",
+   "emoji": "💾",
+   "visto": "2027-01-01 19:19:52"
+  },
   {
    "id": "p23720",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S788c1f2bcd3b48119ce5eae1cd019ef2s.jpg",
    "emoji": "🖥️",
    "visto": "2027-01-01 13:37:39"
-  },
-  {
-   "id": "p24385",
-   "plataforma": "aliexpress",
-   "produto": "EKSA G19BT Fone de ouvido gamer sem fio 2,4 GHz com microfone, Bluetooth 5.4, latência de 30 ms, driver de 40 mm, 35 h de autonomia para PC,",
-   "loja": "EKSA Official Store",
-   "preco": 174.69,
-   "precoDe": 469.62,
-   "precoComCupom": 139.0,
-   "desconto": 62,
-   "cupom": "EKSAG19BT04",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c2uuxTAU",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S1e2de5c419c847989263fe7444f1d3efR.jpg",
-   "emoji": "🎧",
-   "visto": "2027-01-01 13:37:30"
   }
  ]
 }
