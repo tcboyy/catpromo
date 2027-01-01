@@ -1,7 +1,39 @@
 {
- "atualizado": "2026-12-31 22:36:42",
+ "atualizado": "2026-12-31 23:05:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p19269",
+   "plataforma": "mercadolivre",
+   "produto": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6 - R$ 1.894",
+   "loja": "",
+   "preco": 1894.0,
+   "precoDe": null,
+   "precoComCupom": null,
+   "desconto": null,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/2SaaVPA",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-P.webp",
+   "emoji": "🎮",
+   "visto": "2026-12-31 23:00:25"
+  },
+  {
+   "id": "p23802",
+   "plataforma": "mercadolivre",
+   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 199",
+   "loja": "",
+   "preco": 199.0,
+   "precoDe": 399.0,
+   "precoComCupom": null,
+   "desconto": 50,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2Sb3Js6",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
+   "emoji": "🪑",
+   "visto": "2026-12-31 22:43:21"
+  },
   {
    "id": "p23766",
    "plataforma": "mercadolivre",
@@ -97,22 +129,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.webp",
    "emoji": "💾",
    "visto": "2026-12-31 21:48:38"
-  },
-  {
-   "id": "p23802",
-   "plataforma": "mercadolivre",
-   "produto": "Cadeira de escritório Diretor com Encosto de Cabeça Flink Healer - R$ 199",
-   "loja": "",
-   "preco": 199.0,
-   "precoDe": 399.0,
-   "precoComCupom": null,
-   "desconto": 50,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/2Sb3Js6",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.webp",
-   "emoji": "🪑",
-   "visto": "2026-12-31 21:48:20"
   },
   {
    "id": "p24339",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_710372-MLA124787767687_122026-P.webp",
    "emoji": "📦",
    "visto": "2026-12-31 11:38:58"
-  },
-  {
-   "id": "p20307",
-   "plataforma": "mercadolivre",
-   "produto": "Mousepad Gamer Fallen Super Eco Pantera Estendido 90x40cm Preto Liso Clássico - R$ 116",
-   "loja": "",
-   "preco": 116.0,
-   "precoDe": 239.9,
-   "precoComCupom": null,
-   "desconto": 52,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1YADukK",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_784658-MLA110400902962_052026-P.webp",
-   "emoji": "🖱️",
-   "visto": "2026-12-31 11:31:19"
   }
  ]
 }
