@@ -1,7 +1,23 @@
 {
- "atualizado": "2027-01-01 18:05:41",
+ "atualizado": "2027-01-01 18:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p23944",
+   "plataforma": "mercadolivre",
+   "produto": "Fonte Msi Mpg A750bn Pcie5, 750w, 80 Plus Bronze - R$ 433,59",
+   "loja": "",
+   "preco": 433.59,
+   "precoDe": 499.9,
+   "precoComCupom": null,
+   "desconto": 13,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/28ZBrjW",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_867661-MLA93267411418_092025-P.webp",
+   "emoji": "🔌",
+   "visto": "2027-01-01 18:20:53"
+  },
   {
    "id": "p15284",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821cx-mgr3y5j3v30o19",
    "emoji": "📦",
    "visto": "2027-01-01 13:20:14"
-  },
-  {
-   "id": "p19448",
-   "plataforma": "mercadolivre",
-   "produto": "Mouse Gamer M711 Cobra Chroma Redragon Com fio Para Jogos 12.400 DPI Com Led RGB Preto - R$ 68,11",
-   "loja": "",
-   "preco": 68.11,
-   "precoDe": 143.43,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://meli.la/1i9Nz7C",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_898286-MLA95664298408_102025-P.webp",
-   "emoji": "🖱️",
-   "visto": "2027-01-01 13:16:49"
   }
  ]
 }
