@@ -1,7 +1,23 @@
 {
- "atualizado": "2026-12-31 21:05:42",
+ "atualizado": "2026-12-31 21:35:43",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p15291",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Magnético Monsgeek Akko Fun60 Pro RGB 60% - R$ 219,12",
+   "loja": "",
+   "preco": 219.12,
+   "precoDe": 249.0,
+   "precoComCupom": null,
+   "desconto": 12,
+   "cupom": "LARCONECTADO",
+   "cupomTexto": "",
+   "url": "https://meli.la/2FifhyR",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2026-12-31 21:24:21"
+  },
   {
    "id": "p24258",
    "plataforma": "mercadolivre",
@@ -1265,22 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_748029-MLA91977009475_092025-P.webp",
    "emoji": "📱",
    "visto": "2026-12-31 10:28:20"
-  },
-  {
-   "id": "p15409",
-   "plataforma": "mercadolivre",
-   "produto": "Carregador Portátil Power Bank I2go 10000mah 1 Saída USB-C e 2 USB - R$ 69,90",
-   "loja": "",
-   "preco": 69.9,
-   "precoDe": 149.9,
-   "precoComCupom": null,
-   "desconto": 53,
-   "cupom": "FULL2409",
-   "cupomTexto": "",
-   "url": "https://meli.la/1H71XeE",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-P.webp",
-   "emoji": "🔌",
-   "visto": "2026-12-31 10:28:12"
   }
  ]
 }
