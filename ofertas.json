@@ -1,7 +1,39 @@
 {
- "atualizado": "2027-01-01 22:36:42",
+ "atualizado": "2027-01-01 23:06:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24438",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Superframe Crystal de 27\" QHD IPS, 300Hz e 1ms, Branco - R$ 1.474",
+   "loja": "",
+   "preco": 1474.0,
+   "precoDe": 1799.0,
+   "precoComCupom": null,
+   "desconto": 18,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/34eRXdv",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_674077-MLA121692013861_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2027-01-01 23:00:21"
+  },
+  {
+   "id": "p6553",
+   "plataforma": "mercadolivre",
+   "produto": "Fone De Ouvido Preto Havit Gamenote Fuxi-h6 - Black - R$ 208,90",
+   "loja": "",
+   "preco": 208.9,
+   "precoDe": null,
+   "precoComCupom": 188.0,
+   "desconto": null,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/22z7dKT",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_947213-MLA99416728000_112025-P.webp",
+   "emoji": "🎧",
+   "visto": "2027-01-01 22:45:58"
+  },
   {
    "id": "p20335",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mu2ft8jklte2f5",
    "emoji": "📦",
    "visto": "2027-01-01 15:41:40"
-  },
-  {
-   "id": "p24403",
-   "plataforma": "shopee",
-   "produto": "Micro-ondas Electrolux 31L Branco com Painel Integrado e Display Econômico (MI41T)",
-   "loja": "Electrolux",
-   "preco": 599.0,
-   "precoDe": null,
-   "precoComCupom": 486.0,
-   "desconto": null,
-   "cupom": "1D01S0N4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/6AnpCKuXY6",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfhh-m9yiuq8n0gixdf",
-   "emoji": "📦",
-   "visto": "2027-01-01 15:34:33"
-  },
-  {
-   "id": "p22516",
-   "plataforma": "shopee",
-   "produto": "basike Caixa de Som Sem Fio Basike 160W Bluetooth 5.4 RGB Bateria 10000mAh TWS IPX6",
-   "loja": "Astgn X Basike",
-   "preco": 445.99,
-   "precoDe": 991.09,
-   "precoComCupom": 357.0,
-   "desconto": 55,
-   "cupom": "1D01S0N4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/30qnQ30qgV",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mtexhnckuyv726",
-   "emoji": "🎧",
-   "visto": "2027-01-01 15:27:43"
   }
  ]
 }
