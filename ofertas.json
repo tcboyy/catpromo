@@ -1,7 +1,39 @@
 {
- "atualizado": "2027-01-01 22:05:42",
+ "atualizado": "2027-01-01 22:36:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p20335",
+   "plataforma": "mercadolivre",
+   "produto": "Teclado Magnético Gamer 60% 8000hz Rt0,01 | Switch Huano Preto Português Brasil - R$ 290,90",
+   "loja": "",
+   "preco": 290.9,
+   "precoDe": 399.9,
+   "precoComCupom": null,
+   "desconto": 27,
+   "cupom": "MELIGARANTEHOJE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1UQmKqh",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_756229-MLA108699529971_032026-P.webp",
+   "emoji": "⌨️",
+   "visto": "2027-01-01 22:30:22"
+  },
+  {
+   "id": "p22943",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor LG FHD Gamer & Office com telaIPS 24”, 1ms (MBR), 144Hz nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI, Black Stabi",
+   "loja": "",
+   "preco": 531.96,
+   "precoDe": 659.0,
+   "precoComCupom": null,
+   "desconto": 19,
+   "cupom": "VADSJYE",
+   "cupomTexto": "",
+   "url": "https://meli.la/1J8B8oH",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2027-01-01 22:14:40"
+  },
   {
    "id": "p19542",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259g-mtexhnckuyv726",
    "emoji": "🎧",
    "visto": "2027-01-01 15:27:43"
-  },
-  {
-   "id": "p23569",
-   "plataforma": "shopee",
-   "produto": "Water Cooler Gigabyte Eagle 360 Ice ARGB 360MM Branco",
-   "loja": "Kabum",
-   "preco": 359.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "1D01S0N4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/1qeq1fbgBs",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258b-muc74270lm9x95",
-   "emoji": "📦",
-   "visto": "2027-01-01 15:24:20"
-  },
-  {
-   "id": "p22824",
-   "plataforma": "shopee",
-   "produto": "Fonte XPG Kyber 750W 80 Plus Gold PFC Ativo Cabo Fixo Preta - KYBER750G-BKCBR",
-   "loja": "TNTinfoLoja",
-   "preco": 388.9,
-   "precoDe": 563.62,
-   "precoComCupom": 302.0,
-   "desconto": 31,
-   "cupom": "1D01S0N4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/30qnPL9p8e",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82596-mumeifxp6n7m16",
-   "emoji": "🔌",
-   "visto": "2027-01-01 15:17:25"
   }
  ]
 }
