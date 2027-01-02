@@ -1,7 +1,39 @@
 {
- "atualizado": "2027-01-01 23:06:41",
+ "atualizado": "2027-01-01 23:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p6692",
+   "plataforma": "mercadolivre",
+   "produto": "Processador AMD Ryzen 5 5500 Boxed 100-100000457BOX AM4 Zen 3 6 Núcleos 12 Threads 3,6GHz Boost 4,2GHz Cache 19MB TDP 65W DDR4 3200 MT/s PCI",
+   "loja": "",
+   "preco": 594.87,
+   "precoDe": 1220.0,
+   "precoComCupom": null,
+   "desconto": 51,
+   "cupom": "MELI3E",
+   "cupomTexto": "",
+   "url": "https://meli.la/1SXEFQz",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_956174-MLA122186941244_122026-P.webp",
+   "emoji": "📦",
+   "visto": "2027-01-01 23:24:20"
+  },
+  {
+   "id": "p21402",
+   "plataforma": "mercadolivre",
+   "produto": "Console Nintendo Switch Oled + Super Mario Wonder + 3m Onlin - R$ 1.829",
+   "loja": "",
+   "preco": 1829.0,
+   "precoDe": 2029.0,
+   "precoComCupom": null,
+   "desconto": 10,
+   "cupom": "PROMOCOMTECH",
+   "cupomTexto": "",
+   "url": "https://meli.la/19GtHbE",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_958318-MLA115597217459_082026-P.webp",
+   "emoji": "🎮",
+   "visto": "2027-01-01 23:12:38"
+  },
   {
    "id": "p24438",
    "plataforma": "mercadolivre",
@@ -1249,38 +1281,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_959775-MLA94699343638_102025-P.webp",
    "emoji": "📱",
    "visto": "2027-01-01 15:45:01"
-  },
-  {
-   "id": "p24240",
-   "plataforma": "shopee",
-   "produto": "Controle Sem Fio Xbox - Edição Especial Storm Breaker",
-   "loja": "NegociuN",
-   "preco": 511.9,
-   "precoDe": 787.54,
-   "precoComCupom": 419.0,
-   "desconto": 35,
-   "cupom": "1D01S0N4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/8VBjz7Lw53",
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mv6gibb1fny950",
-   "emoji": "🎮",
-   "visto": "2027-01-01 15:41:44"
-  },
-  {
-   "id": "p22361",
-   "plataforma": "shopee",
-   "produto": "Water Cooler MSI MAG Coreliquid A12 ARGB 360MM Intel AMD",
-   "loja": "Kabum",
-   "preco": 355.54,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "1D01S0N4SH0",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/9KkqxDxFjG",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mu2ft8jklte2f5",
-   "emoji": "📦",
-   "visto": "2027-01-01 15:41:40"
   }
  ]
 }
