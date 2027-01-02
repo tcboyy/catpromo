@@ -1,7 +1,71 @@
 {
- "atualizado": "2027-01-02 14:06:41",
+ "atualizado": "2027-01-02 14:35:41",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24013",
+   "plataforma": "shopee",
+   "produto": "Monitor Philips Gamer Evnia 24 LED 24M2N3200NF/57 / IPS / HDMI / DISPLAY PORT / VESA / 144HZ / 0.5 MS",
+   "loja": "TNTinfoLoja",
+   "preco": 616.9,
+   "precoDe": 771.12,
+   "precoComCupom": 535.0,
+   "desconto": 20,
+   "cupom": "",
+   "cupomTexto": "Cupom aplicado no anúncio",
+   "url": "https://s.shopee.com.br/20yFoumPEs",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82587-mu3zg5su6whzd5",
+   "emoji": "🖥️",
+   "visto": "2027-01-02 14:33:55"
+  },
+  {
+   "id": "p24237",
+   "plataforma": "mercadolivre",
+   "produto": "Tênis Vans Ultrarange Vr3 Neo True White Unissex - R$ 108,99",
+   "loja": "",
+   "preco": 108.99,
+   "precoDe": 431.0,
+   "precoComCupom": null,
+   "desconto": 75,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2nyCv7a",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_712152-MLB113397433771_062026-P.webp",
+   "emoji": "📦",
+   "visto": "2027-01-02 14:31:56"
+  },
+  {
+   "id": "p16333",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Portátil 15.6 1080p Fhd Ips Com Hdmi Usb - R$ 357,19",
+   "loja": "",
+   "preco": 357.19,
+   "precoDe": 699.0,
+   "precoComCupom": null,
+   "desconto": 49,
+   "cupom": "TECHMELIMAIS",
+   "cupomTexto": "",
+   "url": "https://meli.la/2BiVPuk",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2027-01-02 14:18:20"
+  },
+  {
+   "id": "p15240",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v - R$ 539,10",
+   "loja": "",
+   "preco": 539.1,
+   "precoDe": 999.98,
+   "precoComCupom": null,
+   "desconto": 46,
+   "cupom": "MELIMAISTEMTEC",
+   "cupomTexto": "",
+   "url": "https://meli.la/2ZWDB42",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774386-MLA109634002575_032026-P.webp",
+   "emoji": "🖥️",
+   "visto": "2027-01-02 14:15:20"
+  },
   {
    "id": "p22557",
    "plataforma": "shopee",
@@ -129,22 +193,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_959775-MLA94699343638_102025-P.webp",
    "emoji": "📱",
    "visto": "2027-01-02 13:28:29"
-  },
-  {
-   "id": "p15240",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v - R$ 539,10",
-   "loja": "",
-   "preco": 539.1,
-   "precoDe": 999.98,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "MELIMAISTEMTEC",
-   "cupomTexto": "",
-   "url": "https://meli.la/2ZWDB42",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_774386-MLA109634002575_032026-P.webp",
-   "emoji": "🖥️",
-   "visto": "2027-01-02 13:25:06"
   },
   {
    "id": "p19772",
@@ -673,22 +721,6 @@
    "imagem": "https://http2.mlstatic.com/D_NQ_NP_984099-MLA99993479459_112025-P.webp",
    "emoji": "🎮",
    "visto": "2027-01-02 11:30:37"
-  },
-  {
-   "id": "p16333",
-   "plataforma": "mercadolivre",
-   "produto": "Monitor Gamer Portátil 15.6 1080p Fhd Ips Com Hdmi Usb - R$ 375,99",
-   "loja": "",
-   "preco": 375.99,
-   "precoDe": 699.0,
-   "precoComCupom": null,
-   "desconto": 46,
-   "cupom": "TECHMELIMAIS",
-   "cupomTexto": "",
-   "url": "https://meli.la/2BiVPuk",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.webp",
-   "emoji": "🖥️",
-   "visto": "2027-01-02 11:17:28"
   },
   {
    "id": "p20202",
@@ -1249,38 +1281,6 @@
    "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S9f492594c4564570aa85d3665f6e39b6t.jpg",
    "emoji": "💻",
    "visto": "2027-01-02 00:01:50"
-  },
-  {
-   "id": "p24439",
-   "plataforma": "aliexpress",
-   "produto": "Controlador de Jogo Sem Fio EasySMX X05 para PC/Steam/Telefone/Switch/TV, Gamepad de Modo Duplo 2.4G e Bluetooth com Função Turbo",
-   "loja": "EasySMX BR Store",
-   "preco": 397.73,
-   "precoDe": null,
-   "precoComCupom": 311.0,
-   "desconto": null,
-   "cupom": "11AE02",
-   "cupomTexto": "",
-   "url": "https://s.click.aliexpress.com/e/_c4e7b7H2",
-   "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Sd0b778e970be4603993cd5205ea579c0R.jpg",
-   "emoji": "🎧",
-   "visto": "2027-01-01 23:58:08"
-  },
-  {
-   "id": "p23149",
-   "plataforma": "mercadolivre",
-   "produto": "Memória RAM CryoStorm Core S3200 8GB DDR4 3200MHz CL19 Desktop Preto - R$ 487,99",
-   "loja": "",
-   "preco": 487.99,
-   "precoDe": 788.46,
-   "precoComCupom": null,
-   "desconto": 38,
-   "cupom": "",
-   "cupomTexto": "Cupom aplicado no anúncio",
-   "url": "https://meli.la/16yYvyE",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_685563-MLA120883122904_112026-P.webp",
-   "emoji": "💾",
-   "visto": "2027-01-01 23:48:19"
   }
  ]
 }
