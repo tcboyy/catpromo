@@ -1,7 +1,39 @@
 {
- "atualizado": "2027-01-02 09:06:42",
+ "atualizado": "2027-01-02 09:35:42",
  "janelaHoras": 24,
  "ofertas": [
+  {
+   "id": "p24145",
+   "plataforma": "mercadolivre",
+   "produto": "Placa-mãe Gigabyte B550m H Argb Am4 Ddr4 3200mhz preta - R$ 574",
+   "loja": "",
+   "preco": 574.0,
+   "precoDe": 883.0,
+   "precoComCupom": null,
+   "desconto": 35,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/1GBkk4j",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_609882-MLA115340112212_082026-P.webp",
+   "emoji": "📦",
+   "visto": "2027-01-02 09:24:19"
+  },
+  {
+   "id": "p21517",
+   "plataforma": "mercadolivre",
+   "produto": "Monitor Aoc 27'' 120hz 1ms Gaming Ips Adaptive-sync 27b35h - R$ 728,10",
+   "loja": "",
+   "preco": 728.1,
+   "precoDe": 1027.0,
+   "precoComCupom": null,
+   "desconto": 29,
+   "cupom": "",
+   "cupomTexto": "",
+   "url": "https://meli.la/2SKnhUp",
+   "imagem": "https://http2.mlstatic.com/D_NQ_NP_799590-MLB96641552429_102025-P.webp",
+   "emoji": "🖥️",
+   "visto": "2027-01-02 09:12:20"
+  },
   {
    "id": "p20553",
    "plataforma": "shopee",
@@ -1249,38 +1281,6 @@
    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259w-mxdfjs3nwgsj44",
    "emoji": "📦",
    "visto": "2027-01-01 16:20:07"
-  },
-  {
-   "id": "p24411",
-   "plataforma": "shopee",
-   "produto": "Kit com 4 Energético Red Bull Sugar Free 250ml",
-   "loja": "Chegô",
-   "preco": 37.99,
-   "precoDe": 56.7,
-   "precoComCupom": null,
-   "desconto": 33,
-   "cupom": "",
-   "cupomTexto": "",
-   "url": "https://s.shopee.com.br/8KsJpReSX9",
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825at-mxc03yiilgd139",
-   "emoji": "📦",
-   "visto": "2027-01-01 16:20:05"
-  },
-  {
-   "id": "p19219",
-   "plataforma": "mercadolivre",
-   "produto": "Memória Gamer Fury Beast 16gb Ddr4 Cl16 Kingston - R$ 899,99",
-   "loja": "",
-   "preco": 899.99,
-   "precoDe": null,
-   "precoComCupom": null,
-   "desconto": null,
-   "cupom": "DESCONTOS",
-   "cupomTexto": "",
-   "url": "https://meli.la/13qCZ79",
-   "imagem": "https://http2.mlstatic.com/D_NQ_NP_676684-MLA99937677583_112025-P.webp",
-   "emoji": "💾",
-   "visto": "2027-01-01 16:16:41"
   }
  ]
 }
